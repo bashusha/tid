@@ -1,0 +1,45 @@
+{
+ "n": 400,
+ "trend_alert": {
+  "counts": [
+   0,
+   1,
+   16,
+   59
+  ],
+  "z": 10.943769088908311,
+  "p": 7.117794769897281e-28
+ },
+ "trend_fact": {
+  "counts": [
+   7,
+   6,
+   13,
+   11
+  ],
+  "z": 1.4663728799240308,
+  "p": 0.1425467305143106
+ },
+ "trend_duplicate": {
+  "counts": [
+   10,
+   9,
+   6,
+   6
+  ],
+  "z": -1.2544178421634484,
+  "p": 0.20969017073726529
+ },
+ "manual_vs_detector": {
+  "alert_det_danger": 20,
+  "alert_det_not_danger": 56,
+  "fact_det_fact": 13,
+  "fact_det_not_fact": 24,
+  "det_danger_other": 3,
+  "det_fact_other": 0
+ }
+}
+2023 100 {'fact': 7, 'alert': 0, 'other': 83, 'duplicate': 10} resolved {'alert': 0, 'fact': 9, 'other': 91} rf 0 4
+2024 100 {'fact': 6, 'alert': 1, 'other': 84, 'duplicate': 9} resolved {'alert': 2, 'fact': 8, 'other': 90} rf 1 6
+2025 100 {'fact': 13, 'alert': 16, 'other': 65, 'duplicate': 6} resolved {'alert': 16, 'fact': 16, 'other': 68} rf 16 11
+2026 100 {'fact': 11, 'alert': 59, 'other': 24, 'duplicate': 6} resolved {'alert': 64, 'fact': 11, 'other': 25} rf 58 10

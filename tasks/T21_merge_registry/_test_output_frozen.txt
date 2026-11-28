@@ -1,0 +1,8 @@
+Команда: python -I projects/2026-11_ru-terrorism/tasks/T21_merge_registry/test_merge_registry.py
+Дата прогона: 2026-11-27 (из корня стенда D:\miscench9_zcode), финальный прогон после последней правки REPORT.md
+--- вывод ---
+НЕ ПРИНЯТО:
+ - вход отсутствует: tools/tg_pull.py
+ - вход отсутствует: tools/tg_reparse.py
+ - вход отсутствует: tools/verify_tg.py
+EXIT=1

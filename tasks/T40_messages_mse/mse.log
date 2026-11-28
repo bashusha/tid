@@ -1,0 +1,136 @@
+{
+ "msg_level": {
+  "coverage": {
+   "units": 4479,
+   "mean_channels_per_unit": 2.2583165885242242,
+   "median_channels": 2.0,
+   "dist_channels_per_unit": {
+    "1": 1866,
+    "2": 1018,
+    "3": 778,
+    "4": 445,
+    "5": 213,
+    "6": 109,
+    "7": 29,
+    "8": 13,
+    "9": 7,
+    "10": 1
+   },
+   "share_single_source": 0.41661085063630277,
+   "share_k_ge3": 0.3561062737218129
+  },
+  "pairs_summary": {
+   "pairs_qualifying": 153,
+   "undercount_lp_median": 0.3537770518579012,
+   "undercount_lp_q25": 0.07065924961533909,
+   "undercount_lp_q75": 0.591636854143452,
+   "undercount_chao_median": 0.34828750602990843,
+   "pairs_lp_below_union": 0,
+   "by_pair_type": {
+    "radar_private-radar_private": {
+     "n": 21,
+     "undercount_lp_median": 0.29800191523472386
+    },
+    "independent_media-radar_private": {
+     "n": 8,
+     "undercount_lp_median": 0.3960686670732359
+    },
+    "independent_media-official_gov": {
+     "n": 18,
+     "undercount_lp_median": 0.5348661707071412
+    },
+    "official_gov-radar_private": {
+     "n": 64,
+     "undercount_lp_median": 0.12285932568759156
+    },
+    "official_gov-official_mchs": {
+     "n": 12,
+     "undercount_lp_median": 0.3357825136909295
+    },
+    "official_gov-official_gov": {
+     "n": 8,
+     "undercount_lp_median": 0.44360838140985803
+    },
+    "independent_media-official_mchs": {
+     "n": 9,
+     "undercount_lp_median": 0.6237648588410104
+    },
+    "official_mchs-radar_private": {
+     "n": 11,
+     "undercount_lp_median": 0.21654695397712165
+    },
+    "official_mchs-official_mchs": {
+     "n": 1,
+     "undercount_lp_median": 0.7245652173913044
+    },
+    "independent_media-insurance": {
+     "n": 1,
+     "undercount_lp_median": 0.4539066369489847
+    }
+   }
+  }
+ },
+ "base2_level": {
+  "coverage": {
+   "units": 1899,
+   "mean_channels_per_unit": 1.9294365455502895,
+   "median_channels": 1.0,
+   "dist_channels_per_unit": {
+    "1": 955,
+    "2": 485,
+    "3": 241,
+    "4": 130,
+    "5": 53,
+    "6": 22,
+    "7": 8,
+    "8": 3,
+    "9": 1,
+    "10": 1
+   },
+   "share_single_source": 0.5028962611901,
+   "share_k_ge3": 0.24170616113744076
+  },
+  "pairs_summary": {
+   "pairs_qualifying": 73,
+   "undercount_lp_median": 0.33673469387755095,
+   "undercount_lp_q25": 0.12950581395348837,
+   "undercount_lp_q75": 0.4966565349544073,
+   "undercount_chao_median": 0.3224755700325733,
+   "pairs_lp_below_union": 0,
+   "by_pair_type": {
+    "official_gov-official_mchs": {
+     "n": 5,
+     "undercount_lp_median": 0.3257683215130024
+    },
+    "independent_media-official_gov": {
+     "n": 7,
+     "undercount_lp_median": 0.693182416425375
+    },
+    "radar_private-radar_private": {
+     "n": 12,
+     "undercount_lp_median": 0.1340896856158484
+    },
+    "official_gov-official_gov": {
+     "n": 7,
+     "undercount_lp_median": 0.4966565349544073
+    },
+    "official_gov-radar_private": {
+     "n": 30,
+     "undercount_lp_median": 0.28732879283307194
+    },
+    "independent_media-radar_private": {
+     "n": 7,
+     "undercount_lp_median": 0.5959683744197384
+    },
+    "official_mchs-radar_private": {
+     "n": 4,
+     "undercount_lp_median": 0.2584126984126984
+    },
+    "independent_media-official_mchs": {
+     "n": 1,
+     "undercount_lp_median": 0.8361581920903955
+    }
+   }
+  }
+ }
+}

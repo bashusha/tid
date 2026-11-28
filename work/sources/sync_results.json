@@ -1,0 +1,58 @@
+{
+ "acled": {
+  "window": [
+   "2021-11-20",
+   "2026-11-14"
+  ],
+  "n": 261,
+  "sum": 53826,
+  "structures": [
+   {
+    "structure": "two_lines",
+    "logml": -1517.46,
+    "weight": 1.0,
+    "tau": "2025-11-08"
+   },
+   {
+    "structure": "hinge",
+    "logml": -1536.55,
+    "weight": 0.0,
+    "tau": "2026-04-18"
+   },
+   {
+    "structure": "line",
+    "logml": -1550.64,
+    "weight": 0.0,
+    "tau": null
+   }
+  ]
+ },
+ "energy": {
+  "window": [
+   "2022-04",
+   "2026-09"
+  ],
+  "n": 54,
+  "sum": 440,
+  "structures": [
+   {
+    "structure": "two_lines",
+    "logml": -181.08,
+    "weight": 0.9989,
+    "tau": "2025-08"
+   },
+   {
+    "structure": "hinge",
+    "logml": -190.6,
+    "weight": 0.001,
+    "tau": "2024-10"
+   },
+   {
+    "structure": "line",
+    "logml": -193.74,
+    "weight": 0.0001,
+    "tau": null
+   }
+  ]
+ }
+}

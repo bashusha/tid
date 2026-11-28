@@ -1,0 +1,30 @@
+[21:52:24] T44 start
+[21:52:24] pin base2_day.csv: OK
+[21:52:24] pin base2_week.csv: OK
+[21:52:24] pin sync_weekly.csv: OK
+[21:52:24] pin territories.py: OK
+[21:52:24] data: 36 territories x 204 weeks, 17432 events
+[21:52:24] adjacency: 39 land edges, 41 documented links
+[21:52:24] analysis nodes: 34 (excluded 2)
+[21:52:24] contagion lag 0: rN=0.3572 rNN=0.2878 diff=+0.0694 p=0.2765
+[21:52:24] contagion lag 1: rN=0.3308 rNN=0.2767 diff=+0.0542 p=0.3083
+[21:52:25] contagion lag 2: rN=0.3251 rNN=0.2718 diff=+0.0533 p=0.3147
+[21:52:25] contagion lag 3: rN=0.3179 rNN=0.2686 diff=+0.0493 p=0.3119
+[21:52:25] contagion lag 4: rN=0.3015 rNN=0.2572 diff=+0.0442 p=0.3329
+[21:52:26] share lag 0: rN=0.1660 rNN=0.1327 diff=+0.0333 p=0.2416
+[21:52:26] share lag 1: rN=0.0222 rNN=-0.0070 diff=+0.0291 p=0.0404
+[21:52:26] share lag 2: rN=0.0311 rNN=-0.0092 diff=+0.0404 p=0.0088
+[21:52:26] share lag 3: rN=0.0629 rNN=0.0395 diff=+0.0234 p=0.1266
+[21:52:26] share lag 4: rN=0.0504 rNN=0.0375 diff=+0.0129 p=0.2511
+[21:52:27] connected control lag0: diff=+0.1866 p=0.0255
+[21:52:27] connected control lag1: diff=+0.1625 p=0.0445
+[21:52:28] panel rows: 6902
+[21:52:28] activation nbr: beta=1.1138 OR=3.046
+[21:52:29] placebo permutations (100)...
+[21:53:03] placebo: obs=1.1138 mean=0.0189 sd=0.3195 p=0.0099
+[post] REPORT.md — 8 разделов, включая ограничения и не проверенное
+[post] check_t44.py: 17/17 OK (np.corrcoef по парам, другой старт логистики, max|grad| 3.5e-14)
+[post] найдено и исправлено по ходу: ap в perm_diff был int -> c[ap] позиционная индексация, все p-значения перестановок были мусором; corr_lag переведён на Пирсона по перекрытию (раньше ненулевое среднее завышало r)
+[post] добавлено сверх ТЗ: контроль долей недельного итога (мультипликативный общий фактор), контроль d1 vs d2+, активация без приграничных фокальных, плацебо перестановкой меток
+[post] итог: кластеризация есть (d1 vs d2+ +0.187 p=0.026), передачи нет (prewhitening -0.019 p=0.73), активация OR 3.05, без приграничных 1.83 (ns)
+[post] пины входов: 4/4 OK при каждом прогоне (inputs.pin_check)

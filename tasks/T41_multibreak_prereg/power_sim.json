@@ -1,0 +1,193 @@
+{
+ "registration_date": "2026-11-28",
+ "design": {
+  "target": "sync_weekly events (complete ISO weeks; partial last week dropped)",
+  "data_cutoff_week": "2026W047",
+  "indicator_primary": "ACLED Russia relevant weekly (Battles/Expl/Remote/VAC), log1p",
+  "transform": "log1p уровня; в модель входит недельный прирост log1p (первая разность)",
+  "lags": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "lag_aggregation": "равные веса по лагам 1-8, один коэффициент (устойчивость к коллинеарности)",
+  "collinearity_probe": {
+   "r_level_lag1": 0.937,
+   "r_level_lag8": 0.891,
+   "r2_last_window_8lags": 1.0,
+   "note": "уровневые лаги 1-8 вырождены; поэтому прирост"
+  },
+  "model": "NB2 GLM log-link: intercept + log1p(y_t) + b*mean_{L=1..8} dlog1p(x_{t-L}); alpha by moments; ridge 1e-3",
+  "baseline": "intercept + log1p(y_t), same estimator",
+  "evaluation_origins": {
+   "count": 26,
+   "first": "2026W049",
+   "last": "2027W022",
+   "outcomes_through": "2027W026"
+  },
+  "criterion_primary": {
+   "metric": "mean log-score at h=4",
+   "delta_rel_pct_min": 0.9,
+   "rule": "delta_rel >= X; p-value не входит в основной критерий"
+  },
+  "secondary": "S1 h=1; S2 h=2; S3 CRPS h=4; S4 energy h=4; Holm alpha=0.05 по p из нулевой симуляции",
+  "null_simulation": {
+   "reps": 300,
+   "seed": 20261128,
+   "pseudo_origins": [
+    "2026W018",
+    "2026W043"
+   ],
+   "path": "y*_w ~ NB2(mu_w, alpha_path), mu_w=exp(b0+b1*log1p(y_{w-1})), y_{w-1} фактический",
+   "note": "реальные исходы не используются"
+  },
+  "conditional_power": {
+   "reps": 60,
+   "seed": 20261129,
+   "alpha_dgp": 0.08,
+   "path": "log mu_w = EWMA_0.8(log1p(y)) + delta*std(mean_{L=1..8} dlog1p(x_{w-4-L})); история пересимулируется, модели переобучаются",
+   "results": {
+    "0.00": {
+     "mean_rel_pct": -1.323546204674457,
+     "sd": 1.2686570827409307,
+     "q05": -2.621498617925815,
+     "q95": -0.18832291928009273
+    },
+    "0.10": {
+     "mean_rel_pct": -0.34728948512790764,
+     "sd": 0.8489686418891054,
+     "q05": -1.3740749653281872,
+     "q95": 0.9295692612434429
+    },
+    "0.20": {
+     "mean_rel_pct": 1.3818342776261678,
+     "sd": 1.3202618335889005,
+     "q05": -0.2972751476916439,
+     "q95": 3.3230159884680885
+    }
+   }
+  }
+ },
+ "input": {
+  "sync_weekly.csv": {
+   "md5": "77c9f013fda55911f6a2396dbd82b0b3",
+   "sha256": "2b197cbaa3844c61b9b29cd528e1b6ce0dba1bec8f59ca1b4f2fc5232620fe9f"
+  },
+  "base2_day.csv": {
+   "md5": "2129de4b1c12e0af88c2c40a63924a49",
+   "sha256": "107b01b58ff84e093f43822c143872082ec0e14b22bcb0e90d0dfa0ad465eb88"
+  },
+  "acled_relevant_weekly.csv": {
+   "md5": "27ccf0b3d6604819a225faebfebe4557",
+   "sha256": "ae5d61733e47ad28ea617cf55dca4e6c23e7689850768315379547b044c5c395"
+  },
+  "energy_monthly.csv": {
+   "md5": "f59d1d0e4fb4077bbcc8c36f2c33872a",
+   "sha256": "5da107713df65844dcc507ff9f9f5fbfd30baa35564e5c8cb6fc5e86a8041d2e"
+  }
+ },
+ "hypotheses": [
+  {
+   "id": "H1",
+   "role": "primary",
+   "indicator": "acled",
+   "h": 4,
+   "metric": "logscore",
+   "n_origins": 26,
+   "null_rel_pct": {
+    "mean": -0.8301909017757745,
+    "sd": 1.1648216453204259,
+    "q95": 0.8809197532769015,
+    "cond_q95": -0.18832291928009273
+   },
+   "x_rel_pct": 0.9,
+   "x_abs": 0.05230581711539211,
+   "null_share_ge_X": 0.04666666666666667,
+   "power": {
+    "0.10": {
+     "share_ge_X": 0.06666666666666667,
+     "share_ge_0": 0.3333333333333333,
+     "mean_rel_pct": -0.34728948512790764
+    },
+    "0.20": {
+     "share_ge_X": 0.6666666666666666,
+     "share_ge_0": 0.8833333333333333,
+     "mean_rel_pct": 1.3818342776261678
+    }
+   }
+  },
+  {
+   "id": "S1",
+   "role": "secondary",
+   "indicator": "acled",
+   "h": 1,
+   "metric": "logscore",
+   "n_origins": 26,
+   "null_rel_pct": {
+    "mean": -0.6591149785177621,
+    "sd": 0.8541042910230825,
+    "q95": 0.8325081578813118,
+    "cond_q95": -0.18832291928009273
+   },
+   "x_rel_pct": 0.9,
+   "x_abs": 0.0437283373945879,
+   "null_share_ge_X": 0.03333333333333333
+  },
+  {
+   "id": "S2",
+   "role": "secondary",
+   "indicator": "acled",
+   "h": 2,
+   "metric": "logscore",
+   "n_origins": 26,
+   "null_rel_pct": {
+    "mean": -0.2317217353420848,
+    "sd": 0.9243129420645608,
+    "q95": 1.2661932963160354,
+    "cond_q95": -0.18832291928009273
+   },
+   "x_rel_pct": 1.3,
+   "x_abs": 0.0734593759550994,
+   "null_share_ge_X": 0.04666666666666667
+  },
+  {
+   "id": "S3",
+   "role": "secondary",
+   "indicator": "acled",
+   "h": 4,
+   "metric": "crps",
+   "n_origins": 26,
+   "null_rel_pct": {
+    "mean": -10.709375109053678,
+    "sd": 7.0819035719434495,
+    "q95": 0.047474867832094966,
+    "cond_q95": 0.047474867832094966
+   },
+   "x_rel_pct": 0.1,
+   "x_abs": 0.019446962413345564,
+   "null_share_ge_X": 0.05
+  },
+  {
+   "id": "S4",
+   "role": "secondary",
+   "indicator": "energy",
+   "h": 4,
+   "metric": "logscore",
+   "n_origins": 26,
+   "null_rel_pct": {
+    "mean": -1.341994027944151,
+    "sd": 0.40898480676103266,
+    "q95": -0.6769871114161765,
+    "cond_q95": -0.18832291928009273
+   },
+   "x_rel_pct": 0.1,
+   "x_abs": -0.039564683481650494,
+   "null_share_ge_X": 0.0
+  }
+ ]
+}

@@ -1,0 +1,571 @@
+{
+  "task": "T42",
+  "script": "projects\\2026-11_ru-terrorism\\tasks\\T42_exposure_severity\\t42_exposure_severity.py",
+  "inputs": {
+    "favt": {
+      "path": "projects\\2026-11_ru-airspace\\survey\\raw_2026-11-14\\favt_telegram_restrictions.csv",
+      "sha256": "25f109bb97fc967a95fa2b463d801b92d5d3944c11215134fe301d96a9ad73c0",
+      "md5": "2b5d366321a0bec8441efdf4e0882acb",
+      "size": 708155
+    },
+    "energy": {
+      "path": "projects\\2026-11_ru-terrorism\\work\\russia\\energy_russia_2022-2026.csv",
+      "sha256": "731a4d555acc32f193f51fa9268b3d8e23269d3d7bb9b2df5487f804cfce2584",
+      "md5": "a078a6414e399b9c3a715652b0b2b6e0",
+      "size": 111646
+    },
+    "base2": {
+      "path": "projects\\2026-11_ru-terrorism\\work\\index2\\base2_day.csv",
+      "sha256": "107b01b58ff84e093f43822c143872082ec0e14b22bcb0e90d0dfa0ad465eb88",
+      "md5": "2129de4b1c12e0af88c2c40a63924a49",
+      "size": 307753
+    },
+    "ukr_objects": {
+      "path": "projects\\2026-11_ru-terrorism\\work\\sources\\ukr_objects_list.csv",
+      "sha256": "76576e84aff580e9856e49982e3ff1cdbd9693390a963517168c8b1935cff80b",
+      "md5": "ba7b939f8a4fa52a7dcf0761ccf2be08",
+      "size": 1267010
+    },
+    "t37_rate": {
+      "path": "projects\\2026-11_ru-terrorism\\tasks\\T37_airports_real\\airports_episode_rate_real.csv",
+      "sha256": "31fb1ed717d1730e487449cebe021bc03b8876c1d5b252af73493d133dbc4772",
+      "md5": "b01e0d0c461f84c314ad4d570af7819d",
+      "size": 1778
+    },
+    "territories.py": {
+      "path": "tdlib\\territories.py",
+      "sha256": "888913b50f96e5c073ce5573eaf0d308a2bddfed9817fab0b310492c214af818",
+      "md5": "e189d680079fb3ff2dc91e3b2e8b924a",
+      "size": 11829
+    },
+    "script": {
+      "path": "projects\\2026-11_ru-terrorism\\tasks\\T42_exposure_severity\\t42_exposure_severity.py",
+      "sha256": "52281b98a76bef5e528d470f21988f12dffedbae3adf7fe6d6c433f39fde066c",
+      "md5": "ab09174bed86ed96540cb7775420fa85",
+      "size": 76549
+    }
+  },
+  "pins": {
+    "favt_rows": 4891,
+    "favt_starts": 4567,
+    "favt_removal_only": 318,
+    "favt_ongoing_starts": 354,
+    "energy_rows": 440,
+    "ukr_rows": 5565,
+    "t37_rate_rows": 152,
+    "base2_sha256_prefix": "107b01b5",
+    "base2_sha256": "107b01b58ff84e093f43822c143872082ec0e14b22bcb0e90d0dfa0ad465eb88"
+  },
+  "counts": {
+    "episodes_total": 4567,
+    "observed": 4213,
+    "censored_ongoing": 354,
+    "removal_only_excluded": 318,
+    "dups_removed": 6,
+    "airports": 57,
+    "energy_events": 440,
+    "energy_mapped": 428,
+    "energy_undefined_events": 12,
+    "territories_in_exposure": 65
+  },
+  "duration_airports": {
+    "unit": "minutes",
+    "total": {
+      "n": 4213,
+      "median": 207.0,
+      "q90": 674.8,
+      "q99": 2477.3,
+      "max": 2877,
+      "mean": 326.3,
+      "share_gt_6h": 0.2822,
+      "share_gt_24h": 0.0323
+    },
+    "by_year": {
+      "2023": {
+        "n": 2,
+        "median": 138.5,
+        "q90": 145.3,
+        "q99": 146.8,
+        "max": 147,
+        "mean": 138.5,
+        "share_gt_6h": 0.0,
+        "share_gt_24h": 0.0
+      },
+      "2024": {
+        "n": 8,
+        "median": 84.5,
+        "q90": 2527.3,
+        "q99": 2817.7,
+        "max": 2850,
+        "mean": 876.9,
+        "share_gt_6h": 0.375,
+        "share_gt_24h": 0.375
+      },
+      "2025": {
+        "n": 503,
+        "median": 231.0,
+        "q90": 1460.8,
+        "q99": 2852.9,
+        "max": 2877,
+        "mean": 511.3,
+        "share_gt_6h": 0.3638,
+        "share_gt_24h": 0.1054
+      },
+      "2026": {
+        "n": 3700,
+        "median": 204.5,
+        "q90": 629.2,
+        "q99": 1897.4,
+        "max": 2865,
+        "mean": 300.0,
+        "share_gt_6h": 0.2711,
+        "share_gt_24h": 0.0216
+      }
+    },
+    "by_year_kind": {
+      "2023/restricted": {
+        "n": 2,
+        "median": 138.5,
+        "q90": 145.3,
+        "q99": 146.8,
+        "max": 147,
+        "mean": 138.5,
+        "share_gt_6h": 0.0,
+        "share_gt_24h": 0.0
+      },
+      "2024/restricted": {
+        "n": 8,
+        "median": 84.5,
+        "q90": 2527.3,
+        "q99": 2817.7,
+        "max": 2850,
+        "mean": 876.9,
+        "share_gt_6h": 0.375,
+        "share_gt_24h": 0.375
+      },
+      "2025/partial": {
+        "n": 14,
+        "median": 57.0,
+        "q90": 741.7,
+        "q99": 2421.8,
+        "max": 2667,
+        "mean": 360.8,
+        "share_gt_6h": 0.2857,
+        "share_gt_24h": 0.0714
+      },
+      "2025/restricted": {
+        "n": 489,
+        "median": 234.0,
+        "q90": 1462.8,
+        "q99": 2853.1,
+        "max": 2877,
+        "mean": 515.6,
+        "share_gt_6h": 0.3661,
+        "share_gt_24h": 0.1063
+      },
+      "2026/partial": {
+        "n": 617,
+        "median": 148.0,
+        "q90": 623.2,
+        "q99": 2110.4,
+        "max": 2578,
+        "mean": 278.2,
+        "share_gt_6h": 0.2642,
+        "share_gt_24h": 0.0211
+      },
+      "2026/restricted": {
+        "n": 3083,
+        "median": 215.0,
+        "q90": 628.4,
+        "q99": 1835.4,
+        "max": 2865,
+        "mean": 304.4,
+        "share_gt_6h": 0.2725,
+        "share_gt_24h": 0.0217
+      }
+    },
+    "wave_level": {
+      "n": 3858,
+      "median": 212.0,
+      "q90": 690.0,
+      "q99": 2524.6,
+      "max": 2877,
+      "mean": 337.3,
+      "share_gt_6h": 0.2919,
+      "share_gt_24h": 0.035
+    },
+    "n_waves": 3858,
+    "bounded_support": {
+      "max_minutes": 2877,
+      "share_ge_2400min": 0.0109,
+      "n_ge_2400min": 46
+    },
+    "censoring_note": "354 эпизода ongoing (без end_msk) исключены из распределения: это цензурирование справа, самые длинные эпизоды недоучтены"
+  },
+  "energy_repair": {
+    "n_filled": 1,
+    "n_total": 440,
+    "rows": [
+      {
+        "date": "2025-01-24",
+        "facility": "Ryazan oil refinery",
+        "low": "18",
+        "high": "18"
+      }
+    ],
+    "fit": "не оценивается: n=1"
+  },
+  "tail_fit_airports": {
+    "status": "estimated",
+    "clauset": {
+      "xmin": 338.0,
+      "alpha": 2.6805,
+      "n_tail": 1305,
+      "ks": 0.1847,
+      "p_value": 0.002,
+      "bootstrap": 500,
+      "seed": 42,
+      "n_below": 2908
+    },
+    "hill": [
+      {
+        "k": 25,
+        "alpha": 26.813,
+        "se": 5.1626,
+        "threshold": 2708.0
+      },
+      {
+        "k": 50,
+        "alpha": 8.5203,
+        "se": 1.0635,
+        "threshold": 2340.0
+      },
+      {
+        "k": 100,
+        "alpha": 4.0093,
+        "se": 0.3009,
+        "threshold": 1621.0
+      },
+      {
+        "k": 200,
+        "alpha": 3.3685,
+        "se": 0.1675,
+        "threshold": 1150.0
+      },
+      {
+        "k": 400,
+        "alpha": 2.7652,
+        "se": 0.0883,
+        "threshold": 690.0
+      },
+      {
+        "k": 421,
+        "alpha": 2.7856,
+        "se": 0.087,
+        "threshold": 675.0
+      }
+    ],
+    "fixed_xmin": {
+      "q90": {
+        "xmin": 674.8,
+        "alpha": 2.7889,
+        "n_tail": 422,
+        "ks": 0.2505
+      },
+      "q95": {
+        "xmin": 1076.0,
+        "alpha": 3.1508,
+        "n_tail": 211,
+        "ks": 0.2547
+      },
+      "q99": {
+        "xmin": 2477.3,
+        "alpha": 11.7242,
+        "n_tail": 43,
+        "ks": 0.265
+      }
+    },
+    "n": 4213,
+    "max": 2877,
+    "n_distinct": 954
+  },
+  "scenario_order": {
+    "formula": "median_minutes/60 * exposure_objects",
+    "median_all_min": 207.0,
+    "median_2026_min": 204.5,
+    "unit": "часы ограничений на территорию при одном «типовом» событии на каждый известный объект; порядок величины, не деньги"
+  },
+  "correlations": {
+    "all_base2_territories": {
+      "n": 36,
+      "x": "exposure_objects",
+      "y": "base2_events",
+      "spearman": 0.4123,
+      "spearman_p_perm": 0.0134,
+      "pearson_log1p": 0.4349,
+      "pearson_log1p_p_perm": 0.0086,
+      "note": "все территории base2, нули экспозиции включены"
+    },
+    "base2_with_exposure": {
+      "n": 27,
+      "x": "exposure_objects",
+      "y": "base2_events",
+      "spearman": 0.3872,
+      "spearman_p_perm": 0.0462,
+      "pearson_log1p": 0.3907,
+      "pearson_log1p_p_perm": 0.0446,
+      "note": "только территории base2 с объектами > 0"
+    },
+    "airports_only": {
+      "n": 27,
+      "x": "airports_n",
+      "y": "base2_events",
+      "spearman": -0.3025,
+      "spearman_p_perm": 0.1285,
+      "pearson_log1p": -0.3368,
+      "pearson_log1p_p_perm": 0.0897,
+      "note": "экспозиция = только аэропорты"
+    },
+    "energy_objects": {
+      "n": 27,
+      "x": "energy_objects",
+      "y": "base2_events",
+      "spearman": 0.4141,
+      "spearman_p_perm": 0.0334,
+      "pearson_log1p": 0.4209,
+      "pearson_log1p_p_perm": 0.0296,
+      "note": "экспозиция = только энергообъекты"
+    },
+    "energy_objects_fac": {
+      "n": 27,
+      "x": "energy_objects_fac",
+      "y": "base2_events",
+      "spearman": 0.3233,
+      "spearman_p_perm": 0.1013,
+      "pearson_log1p": 0.3466,
+      "pearson_log1p_p_perm": 0.076,
+      "note": "энергообъекты, ключ = название объекта"
+    },
+    "energy_objects_loc": {
+      "n": 27,
+      "x": "energy_objects_loc",
+      "y": "base2_events",
+      "spearman": 0.4539,
+      "spearman_p_perm": 0.0201,
+      "pearson_log1p": 0.4939,
+      "pearson_log1p_p_perm": 0.0108,
+      "note": "энергообъекты, ключ = локация"
+    }
+  },
+  "mapping": {
+    "airport_codes": 57,
+    "energy_alias_rules": 200,
+    "energy_undefined_strings": 9,
+    "energy_undefined_events": 12,
+    "policy": "спорные/мультирегиональные строки -> «не определено»; правило деталей в mapping_city_region.csv"
+  },
+  "ukr_objects": {
+    "rows": 5565,
+    "distinct_labels": 29,
+    "exact_labels": [
+      [
+        "склад_база",
+        1427
+      ],
+      [
+        "нпз",
+        1240
+      ],
+      [
+        "завод",
+        993
+      ],
+      [
+        "аэродром",
+        618
+      ],
+      [
+        "энергетика",
+        595
+      ],
+      [
+        "нпз/завод",
+        193
+      ],
+      [
+        "склад_база/аэродром",
+        117
+      ],
+      [
+        "склад_база/завод",
+        70
+      ],
+      [
+        "нпз/склад_база",
+        54
+      ],
+      [
+        "энергетика/склад_база",
+        41
+      ],
+      [
+        "энергетика/завод",
+        37
+      ],
+      [
+        "нпз/склад_база/завод",
+        35
+      ],
+      [
+        "нпз/энергетика",
+        31
+      ],
+      [
+        "нпз/склад_база/аэродром",
+        18
+      ],
+      [
+        "нпз/энергетика/завод",
+        16
+      ],
+      [
+        "аэродром/завод",
+        13
+      ],
+      [
+        "нпз/энергетика/склад_база",
+        13
+      ],
+      [
+        "нпз/аэродром",
+        10
+      ],
+      [
+        "энергетика/склад_база/завод",
+        8
+      ],
+      [
+        "энергетика/аэродром",
+        7
+      ],
+      [
+        "нпз/энергетика/склад_база/завод",
+        5
+      ],
+      [
+        "нпз/энергетика/склад_база/аэродром",
+        5
+      ],
+      [
+        "нпз/аэродром/завод",
+        4
+      ],
+      [
+        "нпз/склад_база/аэродром/завод",
+        4
+      ],
+      [
+        "нпз/энергетика/аэродром",
+        4
+      ],
+      [
+        "энергетика/склад_база/аэродром",
+        3
+      ],
+      [
+        "нпз/энергетика/склад_база/аэродром/завод",
+        2
+      ],
+      [
+        "склад_база/аэродром/завод",
+        1
+      ],
+      [
+        "нпз/энергетика/аэродром/завод",
+        1
+      ]
+    ],
+    "exploded": [
+      [
+        "склад_база",
+        1803
+      ],
+      [
+        "нпз",
+        1635
+      ],
+      [
+        "завод",
+        1382
+      ],
+      [
+        "аэродром",
+        807
+      ],
+      [
+        "энергетика",
+        768
+      ]
+    ],
+    "latlon_rows": 14,
+    "years": [
+      [
+        "2022",
+        1
+      ],
+      [
+        "2023",
+        293
+      ],
+      [
+        "2024",
+        711
+      ],
+      [
+        "2025",
+        1617
+      ],
+      [
+        "2026",
+        2943
+      ]
+    ]
+  },
+  "energy_x_base2": {
+    "hit": 161,
+    "miss": 267,
+    "share_hit_pct": 37.62,
+    "by_year": {
+      "2022": {
+        "hit": 0,
+        "miss": 16
+      },
+      "2023": {
+        "hit": 8,
+        "miss": 23
+      },
+      "2024": {
+        "hit": 22,
+        "miss": 41
+      },
+      "2025": {
+        "hit": 60,
+        "miss": 78
+      },
+      "2026": {
+        "hit": 71,
+        "miss": 109
+      }
+    },
+    "note": "совпадение (территория, дата), не идентификация события"
+  },
+  "notes_unverified": [
+    "длительности favt — объявленные окна ограничений, не фактические часы закрытия; источник не различает",
+    "распределение длительностей обрезано протоколом связи (~48 ч): многосуточные закрытия в favt-telegram не попадают",
+    "сроки ремонта энергообъектов: поле заполнено 1/440 — распределение не построено",
+    "ukr_objects — упоминания объектов, не уникальные объекты и не атаки; lat/lon заполнены 14/5565; в экспозицию не включены",
+    "маппинг энергообъектов — по тексту location, без геокодирования; часть строк «не определено»",
+    "корреляции описательные, причинности не устанавливают; территории без покрытия base2 дают нули, а не измеренный ноль",
+    "Парето-хвост: нет доказательства степенного закона; p-value полупараметрический при фиксированном xmin (упрощение)"
+  ]
+}

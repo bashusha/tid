@@ -1,0 +1,411 @@
+{
+  "model": "Hierarchical Gamma-Poisson (empirical Bayes, partial pooling): log mu_it = log lambda + d1*1[t>=2024-08-01] + d2*1[t>=2026-05-30] + log theta_i, theta_i ~ Gamma(a, rate=a); exposure = 1 на строку выгрузки (день наблюдения)",
+  "model_short": "hier",
+  "date": "2026-11-28",
+  "input_sha": "107b01b58ff84e093f43822c143872082ec0e14b22bcb0e90d0dfa0ad465eb88",
+  "input_sha_all": {
+    "work/index2/base2_day.csv": "107b01b58ff84e093f43822c143872082ec0e14b22bcb0e90d0dfa0ad465eb88",
+    "work/index2/base2_week.csv": "18a1f4fe356215a12f90c72ca74cf70a6695fa097b665b9112645f507e0da56a",
+    "work/index2/sync_weekly.csv": "2b197cbaa3844c61b9b29cd528e1b6ce0dba1bec8f59ca1b4f2fc5232620fe9f"
+  },
+  "params": {
+    "hyper": {
+      "lambda": 1.791557293251023,
+      "lambda_note": "базовый уровень: ожидаемое число событий на день наблюдения при theta=1",
+      "d1": -0.2384920946450878,
+      "d1_exp": 0.7878149161890416,
+      "regime_2024_08": "2024-08-01",
+      "d2": 0.41572932667416396,
+      "d2_exp": 1.5154756145258126,
+      "regime_2026_05_30": "2026-05-30",
+      "a": 4.472547841071846,
+      "a_note": "форма Gamma-приора theta_i ~ Gamma(a, rate=a); E[theta]=1, Var[theta]=1/a",
+      "tau2": 0.22358620534293713,
+      "nll": 160.8864260788679,
+      "converged": true,
+      "n_territories": 36
+    },
+    "n_obs": 6443,
+    "n_territories": 36,
+    "total_events": 17432,
+    "exposure": "1 на строку выгрузки (день наблюдения территории); файл содержит только строки с событиями (и единичные явные нули), поэтому экспозиция — число дней с сообщением, а не календарных дней",
+    "shrinkage": {
+      "w_definition": "w_i = m_i/(a+m_i) — вес собственных данных в апостериорном среднем E[theta_i|Y_i]=(a+Y_i)/(a+m_i); 1-w_i — вес общего уровня",
+      "w_min": 0.2398749725149318,
+      "w_q25": 0.43032943054527273,
+      "w_median": 0.9359546851829189,
+      "w_max": 0.9977924200419713,
+      "n_w_lt_0.5": 10,
+      "n_total": 36,
+      "theta_post_min": 0.6039736061773346,
+      "theta_post_max": 2.8566063143984497,
+      "n_zero_event_territories": 1
+    },
+    "region_effects": [
+      {
+        "territory": "Белгородская область",
+        "events": 5783,
+        "exposure_days": 1228.0,
+        "expected_m": 2021.5233055846775,
+        "own_rate": 2.8607139893088718,
+        "theta_post": 2.8566063143984497,
+        "shrink_w": 0.9977924200419713
+      },
+      {
+        "territory": "Курская область",
+        "events": 3992,
+        "exposure_days": 951.0,
+        "expected_m": 1522.9810849476203,
+        "own_rate": 2.621175035891727,
+        "theta_post": 2.6164280617439495,
+        "shrink_w": 0.9970718928908459
+      },
+      {
+        "territory": "Воронежская область",
+        "events": 1436,
+        "exposure_days": 792.0,
+        "expected_m": 1283.9696156152925,
+        "own_rate": 1.1184065281107551,
+        "theta_post": 1.1179955055001243,
+        "shrink_w": 0.9965287166409753
+      },
+      {
+        "territory": "Москва",
+        "events": 1215,
+        "exposure_days": 272.0,
+        "expected_m": 481.12748656784055,
+        "own_rate": 2.525318203429396,
+        "theta_post": 2.5112694840012773,
+        "shrink_w": 0.9907896467789259
+      },
+      {
+        "territory": "Крым и Севастополь",
+        "events": 863,
+        "exposure_days": 444.0,
+        "expected_m": 758.0129399295215,
+        "own_rate": 1.1385029918885554,
+        "theta_post": 1.1376905682197922,
+        "shrink_w": 0.9941342518476659
+      },
+      {
+        "territory": "Тульская область",
+        "events": 667,
+        "exposure_days": 406.0,
+        "expected_m": 687.4237802153465,
+        "own_rate": 0.9702893894520954,
+        "theta_post": 0.9704814444199781,
+        "shrink_w": 0.9935358121445224
+      },
+      {
+        "territory": "Краснодарский край",
+        "events": 656,
+        "exposure_days": 312.0,
+        "expected_m": 520.0901684938098,
+        "own_rate": 1.2613197474964533,
+        "theta_post": 1.2590916724997,
+        "shrink_w": 0.9914737595681188
+      },
+      {
+        "territory": "Калужская область",
+        "events": 613,
+        "exposure_days": 384.0,
+        "expected_m": 659.892113029768,
+        "own_rate": 0.92893972801937,
+        "theta_post": 0.9294181105775517,
+        "shrink_w": 0.9932679323502708
+      },
+      {
+        "territory": "Брянская область",
+        "events": 554,
+        "exposure_days": 344.0,
+        "expected_m": 610.3181957063236,
+        "own_rate": 0.9077232235536639,
+        "theta_post": 0.9083945288743893,
+        "shrink_w": 0.9927250891656811
+      },
+      {
+        "territory": "Ростовская область",
+        "events": 543,
+        "exposure_days": 414.0,
+        "expected_m": 683.1017960257445,
+        "own_rate": 0.7949034875316527,
+        "theta_post": 0.7962376035763162,
+        "shrink_w": 0.9934951792762962
+      },
+      {
+        "territory": "Орловская область",
+        "events": 288,
+        "exposure_days": 209.0,
+        "expected_m": 298.787269139764,
+        "own_rate": 0.9638964900652509,
+        "theta_post": 0.9644289532086419,
+        "shrink_w": 0.9852517623811846
+      },
+      {
+        "territory": "Ставропольский край",
+        "events": 237,
+        "exposure_days": 185.0,
+        "expected_m": 314.95060077154386,
+        "own_rate": 0.7524989614860681,
+        "theta_post": 0.7559644593382948,
+        "shrink_w": 0.9859980472282678
+      },
+      {
+        "territory": "Самарская область",
+        "events": 130,
+        "exposure_days": 105.0,
+        "expected_m": 195.4894033422555,
+        "own_rate": 0.6649976816001677,
+        "theta_post": 0.672490676577695,
+        "shrink_w": 0.9776330056062947
+      },
+      {
+        "territory": "Рязанская область",
+        "events": 78,
+        "exposure_days": 61.0,
+        "expected_m": 86.82389939119508,
+        "own_rate": 0.8983701555324302,
+        "theta_post": 0.9033489291347095,
+        "shrink_w": 0.9510107131584951
+      },
+      {
+        "territory": "Республика Дагестан",
+        "events": 76,
+        "exposure_days": 64.0,
+        "expected_m": 97.3241565550258,
+        "own_rate": 0.780895542177451,
+        "theta_post": 0.7905221325038961,
+        "shrink_w": 0.9560639230159272
+      },
+      {
+        "territory": "Республика Татарстан",
+        "events": 56,
+        "exposure_days": 49.0,
+        "expected_m": 78.6175163157029,
+        "own_rate": 0.7123094524523242,
+        "theta_post": 0.7277951756899831,
+        "shrink_w": 0.9461722904361584
+      },
+      {
+        "territory": "Республика Коми",
+        "events": 50,
+        "exposure_days": 43.0,
+        "expected_m": 68.41198012212634,
+        "own_rate": 0.7308661423151617,
+        "theta_post": 0.7473815000705889,
+        "shrink_w": 0.9386351539063245
+      },
+      {
+        "territory": "Нижегородская область",
+        "events": 49,
+        "exposure_days": 41.0,
+        "expected_m": 67.73906674578193,
+        "own_rate": 0.7233639663784002,
+        "theta_post": 0.7404978845439997,
+        "shrink_w": 0.9380633175610219
+      },
+      {
+        "territory": "Северный Кавказ (несколько субъектов)",
+        "events": 39,
+        "exposure_days": 37.0,
+        "expected_m": 63.13563021481665,
+        "own_rate": 0.6177177588519184,
+        "theta_post": 0.6430072380464851,
+        "shrink_w": 0.9338460528048159
+      },
+      {
+        "territory": "Саратовская область",
+        "events": 23,
+        "exposure_days": 23.0,
+        "expected_m": 35.503691728464496,
+        "own_rate": 0.647819955623379,
+        "theta_post": 0.6872219132388616,
+        "shrink_w": 0.8881198459576942
+      },
+      {
+        "territory": "Мурманская область",
+        "events": 21,
+        "exposure_days": 21.0,
+        "expected_m": 34.07049488327887,
+        "own_rate": 0.6163690921409654,
+        "theta_post": 0.6608857537077323,
+        "shrink_w": 0.8839596584769324
+      },
+      {
+        "territory": "Тамбовская область",
+        "events": 15,
+        "exposure_days": 13.0,
+        "expected_m": 20.183644604294884,
+        "own_rate": 0.7431759869973209,
+        "theta_post": 0.7897629726982047,
+        "shrink_w": 0.8186034664118503
+      },
+      {
+        "territory": "Волгоградская область",
+        "events": 13,
+        "exposure_days": 12.0,
+        "expected_m": 17.697270174806256,
+        "own_rate": 0.7345765686793172,
+        "theta_post": 0.788123196525923,
+        "shrink_w": 0.7982596051140973
+      },
+      {
+        "territory": "Чеченская Республика",
+        "events": 12,
+        "exposure_days": 11.0,
+        "expected_m": 22.801074172528676,
+        "own_rate": 0.5262909944154258,
+        "theta_post": 0.6039736061773346,
+        "shrink_w": 0.8360119591434712
+      },
+      {
+        "territory": "Московская область",
+        "events": 6,
+        "exposure_days": 6.0,
+        "expected_m": 10.683877426902539,
+        "own_rate": 0.5615938633750794,
+        "theta_post": 0.6909642383287042,
+        "shrink_w": 0.7049074724419111
+      },
+      {
+        "territory": "Республика Саха (Якутия)",
+        "events": 5,
+        "exposure_days": 4.0,
+        "expected_m": 7.861046309241697,
+        "own_rate": 0.6360476459885296,
+        "theta_post": 0.768028177806632,
+        "shrink_w": 0.6373686545411301
+      },
+      {
+        "territory": "Алтайский край",
+        "events": 2,
+        "exposure_days": 2.0,
+        "expected_m": 3.583114586502046,
+        "own_rate": 0.5581736089418412,
+        "theta_post": 0.803478037872693,
+        "shrink_w": 0.44479453039607636
+      },
+      {
+        "territory": "Кабардино-Балкарская Республика",
+        "events": 2,
+        "exposure_days": 2.0,
+        "expected_m": 2.8228311176608423,
+        "own_rate": 0.7085085563522175,
+        "theta_post": 0.8872120115602905,
+        "shrink_w": 0.38693413099286184
+      },
+      {
+        "territory": "Челябинская область",
+        "events": 2,
+        "exposure_days": 1.0,
+        "expected_m": 1.791557293251023,
+        "own_rate": 1.1163472178836824,
+        "theta_post": 1.033275735684393,
+        "shrink_w": 0.2860037076061439
+      },
+      {
+        "territory": "Калининградская область",
+        "events": 1,
+        "exposure_days": 1.0,
+        "expected_m": 1.4114155588304211,
+        "own_rate": 0.7085085563522175,
+        "theta_post": 0.9300784979666504,
+        "shrink_w": 0.2398749725149318
+      },
+      {
+        "territory": "Новгородская область",
+        "events": 1,
+        "exposure_days": 1.0,
+        "expected_m": 1.4114155588304211,
+        "own_rate": 0.7085085563522175,
+        "theta_post": 0.9300784979666504,
+        "shrink_w": 0.2398749725149318
+      },
+      {
+        "territory": "Новосибирская область",
+        "events": 1,
+        "exposure_days": 1.0,
+        "expected_m": 1.4114155588304211,
+        "own_rate": 0.7085085563522175,
+        "theta_post": 0.9300784979666504,
+        "shrink_w": 0.2398749725149318
+      },
+      {
+        "territory": "Оренбургская область",
+        "events": 1,
+        "exposure_days": 1.0,
+        "expected_m": 1.791557293251023,
+        "own_rate": 0.5581736089418412,
+        "theta_post": 0.8736360140391245,
+        "shrink_w": 0.2860037076061439
+      },
+      {
+        "territory": "Республика Башкортостан",
+        "events": 1,
+        "exposure_days": 1.0,
+        "expected_m": 1.4114155588304211,
+        "own_rate": 0.7085085563522175,
+        "theta_post": 0.9300784979666504,
+        "shrink_w": 0.2398749725149318
+      },
+      {
+        "territory": "Санкт-Петербург",
+        "events": 1,
+        "exposure_days": 1.0,
+        "expected_m": 1.4114155588304211,
+        "own_rate": 0.7085085563522175,
+        "theta_post": 0.9300784979666504,
+        "shrink_w": 0.2398749725149318
+      },
+      {
+        "territory": "Севастополь",
+        "events": 0,
+        "exposure_days": 1.0,
+        "expected_m": 1.791557293251023,
+        "own_rate": 0.0,
+        "theta_post": 0.713996292393856,
+        "shrink_w": 0.2860037076061439
+      }
+    ]
+  },
+  "sensitivity_full_grid": {
+    "note": "та же модель на полной сетке «дата × территория» (экспозиция 1426 дней у всех, как в T31a): усадка вырождается, w≈1 — при полной экспозиции данных достаточно для каждой территории и пулинг не нужен",
+    "a": 0.2574643969135479,
+    "w_min": 0.999468574969761,
+    "w_median": 0.999468574969761,
+    "w_max": 0.999468574969761,
+    "nll": 220.2828663571428,
+    "lambda": 0.2287946941757205,
+    "d1": 0.38582457858973745,
+    "d2": 0.7351755983721303
+  },
+  "backtest": {
+    "scheme": "rolling: train = годы < target, predict = target; 2024, 2025",
+    "pit_definition": "PIT по апостериорному предиктиву Γ-Пуассона: theta_i|train ~ Gamma(a+Y_i, rate a+m_i), y_i,target|theta ~ Poisson(theta*m_i,target); квантили — wxlib.evaluation.rolling_backtest, PIT — wxlib.pit",
+    "n_sim": 4000,
+    "rows": [
+      {
+        "year": 2024,
+        "predicted": 1302.563146845522,
+        "actual": 2440.0,
+        "pit": 1.0,
+        "q05": 1243.795,
+        "q95": 1360.105,
+        "a_train": 2155555364.847365,
+        "lambda_train": 1.1798579232073436
+      },
+      {
+        "year": 2025,
+        "predicted": 4623.2147742918805,
+        "actual": 5203.0,
+        "pit": 1.0,
+        "q05": 4426.5,
+        "q95": 4828.949500000001,
+        "a_train": 8.136466266348533,
+        "lambda_train": 1.2331989007305142
+      }
+    ]
+  },
+  "script": "tasks/T31e_model_hier/build_hier.py",
+  "script_restarted": "да (прогон 1 — отладка; прогоны 2 и 3 совпали побайтово)"
+}

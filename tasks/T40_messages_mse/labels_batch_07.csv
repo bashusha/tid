@@ -1,0 +1,51 @@
+sample_id;label;spec;underlying;mixed;unsure;geo;note
+S0301;other;0;;0;1;rf;bare settlement list, no danger words (implicit radar listing)
+S0302;duplicate;0;alert;0;0;rf;copy of same channel 2982 (5.75 h earlier): airports closed, kovior signal
+S0303;other;0;;0;0;rf;lift of attention
+S0304;alert;1;;0;0;rf;special attention, possible shootdowns (Yelets)
+S0305;other;0;;0;0;;drill notice, template previous day
+S0306;alert;0;;0;0;rf;many UAV trying to break through to Lipetsk, AD working
+S0307;other;0;;0;0;;
+S0308;fact;0;;0;0;ua;UA air force: 117 UAV shot down, hits recorded
+S0309;other;0;;0;0;rf;lift template
+S0310;alert;0;;0;0;rf;radar: UAV fixation (Armavir)
+S0311;alert;0;;0;0;rf;radar: UAV fixations (Roslavl)
+S0312;fact;0;;0;0;rf;3 UAV destroyed over Kaluga region, no damage
+S0313;fact;0;;0;0;rf;Kursk: UAV shootdown; template other day
+S0314;alert;0;;0;0;rf;radar: AD work on UAV, safety measures; ours first
+S0315;fact;0;;0;0;rf;strikes on enterprises in Syzran/Novokuibyshevsk, hit near maternity home
+S0316;alert;0;;0;0;rf;radar: UAV fixation (Paninsky)
+S0317;other;0;;0;0;;
+S0318;fact;0;;0;0;rf;UAV strike on Yekaterinburg, 44 flats damaged, 81 evacuated
+S0319;alert;0;;0;0;rf;UAV danger incl. jet-powered (Bryansk)
+S0320;other;0;;0;0;;
+S0321;alert;0;;0;0;rf;radar: groups of UAV fixed; ours first (copy 25 s later)
+S0322;alert;0;;0;0;rf;radar: UAV fixation toward Kazan
+S0323;alert;0;;0;0;rf;radar: AD work continues (Domodedovo); sim 0.79
+S0324;other;0;;0;0;;
+S0325;duplicate;0;other;0;0;rf;copy of same channel 67832 (8.5 h earlier): lift, several regions
+S0326;other;0;;0;0;;
+S0327;alert;1;;0;1;rf;partial lift: district clear, region danger persists
+S0328;other;0;;0;0;;planned fleet drills with shooting; ours first
+S0329;alert;0;;0;0;rf;attention UAV (Penza); template other region/day
+S0330;alert;0;;0;0;rf;radar: UAV fixation (Arzamas); sim 0.82 other district
+S0331;other;0;;0;0;rf;lift, sim 0.80
+S0332;alert;0;;0;0;rf;UAV danger (Ryazan region); template other day
+S0333;other;0;;0;0;;
+S0334;alert;0;;0;0;rf;radar: fixation of 2 UAV (Spas-Demensk)
+S0335;other;0;;0;0;;
+S0336;duplicate;0;alert;0;0;rf;copy of same channel 36291 (44 min earlier): UAV fixation
+S0337;alert;0;;0;0;rf;8 UAV to Krasnoselsky district, etc., SPb
+S0338;duplicate;0;alert;0;0;rf;copy of same channel 38152 (4.3 h earlier same night): UAV danger Kaluga
+S0339;alert;0;;0;0;rf;radar: fixation of 2 UAV (Voskresensk); sim 0.71
+S0340;alert;0;;0;0;rf;radar: UAV fixation (Voronezh districts); sim 0.76
+S0341;other;0;;0;0;rf;lift
+S0342;alert;1;;0;0;rf;expect new UAV wave from Kerch, Anapa-Sochi
+S0343;duplicate;0;alert;0;0;rf;copy of same channel 18561 (4 h earlier): rocket danger Ryilsk
+S0344;fact;0;;0;0;rf;Sobyanin: 8 UAV shot down heading to Moscow
+S0345;alert;0;;0;0;rf;rocket danger Oryol region; 31 h apart — template other day
+S0346;other;0;;0;0;rf;airport back to normal, restrictions lifted; ours first
+S0347;alert;0;;0;0;rf;rocket danger Moscow region; ours first
+S0348;fact;0;;1;0;rf;6 UAV destroyed, no damage; danger persists in region
+S0349;alert;0;;0;0;rf;radar: UAV fixation (Kasimov); sim 0.82 other district
+S0350;alert;0;;0;0;rf;radar: AD work on UAV (Shpakovsky)

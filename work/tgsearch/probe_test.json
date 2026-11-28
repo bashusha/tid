@@ -1,0 +1,38 @@
+[
+ {
+  "username": "tatar_opershtab",
+  "http": "200",
+  "exists": true,
+  "title": "Оперштаб Татарстана",
+  "desc": "Оперштаб Татарстана. Официальные новости Татарстана в этом канале.",
+  "subscribers": "5 687 subscribers",
+  "last_post": "2026-11-26",
+  "posts": 18,
+  "rkn": "нет",
+  "preview_http": "200"
+ },
+ {
+  "username": "opershtab_moskvy",
+  "http": "200",
+  "exists": false,
+  "title": "Telegram: Contact @opershtab_moskvy",
+  "desc": "If you have <strong>Telegram</strong>, you can contact <a class=\"tgme_username_link\" href=\"tg://resolve?domain=opershtab_moskvy\">@opershtab_moskvy</a> right away.",
+  "subscribers": "",
+  "last_post": "",
+  "posts": 0,
+  "rkn": "нет",
+  "preview_http": "200"
+ },
+ {
+  "username": "kovidrb",
+  "http": "200",
+  "exists": true,
+  "title": "Оперштаб Башкирии",
+  "desc": "Официальный канал оперативного штаба Республики Башкортостан",
+  "subscribers": "248 subscribers",
+  "last_post": "2023-03-19",
+  "posts": 20,
+  "rkn": "нет",
+  "preview_http": "200"
+ }
+]

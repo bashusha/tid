@@ -1,0 +1,20 @@
+# progress.log — T29 (контур events2)
+
+2026-11-28
+[1] Прочитан TASK.md (T29), test_events2.py, pin_calc_ital.py, pin_ital_out.txt,
+    tdlib/{__init__,channels,territories,detector,events}.py. Пины постановщика
+    зафиксированы: итог 19 530; msgs2 103 710; events2 62 051 / 69 terr;
+    base2 17 432 / 36 terr; Москва 1 215, МО 6.
+[2] Создан tdlib/events2.py: PAT_FACT/PAT_TARGET (re.I), kind2, load_messages2
+    (raw-скан 55 каналов, csv.DictReader, utf-8-sig, «;», danger + итог,
+    раздельные seen-множества как в pin_calc_ital), cluster2, base_events2.
+[3] Прогон test_events2.py: все пины сошлись; единственное расхождение —
+    хеш tdlib/territories.py в INPUT_HASHES теста (устаревший, см. REPORT).
+[4] Проверка блокера: sha256(territories.py без строк 33–64, блок «v2 27.11.2026»)
+    == 9d9c17dc… (пин теста). Файл на диске не менялся с 27.11 22:17 (mtime =
+    ctime = pyc). Правок в tdlib/*, work/series, тест не делал.
+[5] Выборка ложных срабатываний итог-класса (astrapress, operativno31,
+    mos_sobyanin, gubernator_46) — в REPORT.md.
+[6] REPORT.md написан. Финальный прогон теста после последней правки events2.py:
+    вывод «НЕ ПРИНЯТО: - вход изменён: tdlib/territories.py», exit=1; пинов
+    расхождений нет.

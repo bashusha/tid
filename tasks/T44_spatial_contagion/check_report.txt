@@ -1,0 +1,22 @@
+events total                                         OK   17432.00000000 vs 17432.00000000
+n territories                                        OK   36.00000000 vs 36.00000000
+Belgorod events                                      OK   5783.00000000 vs 5783.00000000
+2026 events (ISO year)                               OK   9409.00000000 vs 9409.00000000
+2026 border share A                                  OK   0.66308853 vs 0.66308853
+weeks                                                OK   204.00000000 vs 204.00000000
+panel total                                          OK   17432.00000000 vs 17432.00000000
+mean active/week                                     OK   8.94607843 vs 8.94607843
+last13 mean active                                   OK   13.53846154 vs 13.53846154
+lag0 mean r neighbor (np.corrcoef)                   OK   0.35720695 vs 0.35720695
+lag0 mean r non-neighbor                             OK   0.28779405 vs 0.28779405
+   n_pairs: nbr=39 non=522 (JSON 39/522)
+lag1 mean r neighbor (np.corrcoef)                   OK   0.33082188 vs 0.33082188
+lag1 mean r non-neighbor                             OK   0.27666519 vs 0.27666519
+   n_pairs: nbr=39 non=522 (JSON 39/522)
+logit: iters=8, max|grad|=3.464e-14
+logit nbr beta (other init)                          OK   1.11376431 vs 1.11376431
+logit own beta (other init)                          OK   3.61055074 vs 3.61055074
+logit n_obs                                          OK   6800.00000000 vs 6800.00000000
+logit n_weeks                                        OK   200.00000000 vs 200.00000000
+
+ИТОГ: 17/17 проверок OK

@@ -1,0 +1,14 @@
+count=49 value='текст сообщения' in_dict=True hex=d182d0b5d0bad181d18220d181d0bed0bed0b1d189d0b5d0bdd0b8d18f
+  dict_keys_match: ['текст сообщения']
+count=346 value='введение без близкого снятия' in_dict=False hex=d0b2d0b2d0b5d0b4d0b5d0bdd0b8d0b520d0b1d0b5d0b720d0b1d0bbd0b8d0b7d0bad0bed0b3d0be20d181d0bdd18fd182d0b8d18f
+  dict_keys_match: []
+count=3765 value='пара сообщений' in_dict=True hex=d0bfd0b0d180d0b020d181d0bed0bed0b1d189d0b5d0bdd0b8d0b9
+  dict_keys_match: ['пара сообщений']
+count=8 value='ещё не снято' in_dict=True hex=d0b5d189d19120d0bdd0b520d181d0bdd18fd182d0be
+  dict_keys_match: ['ещё не снято']
+count=405 value='смена режима' in_dict=True hex=d181d0bcd0b5d0bdd0b020d180d0b5d0b6d0b8d0bcd0b0
+  dict_keys_match: ['смена режима']
+count=261 value='снятие без введения' in_dict=True hex=d181d0bdd18fd182d0b8d0b520d0b1d0b5d0b720d0b2d0b2d0b5d0b4d0b5d0bdd0b8d18f
+  dict_keys_match: ['снятие без введения']
+count=57 value='снятие без близкого введения' in_dict=False hex=d181d0bdd18fd182d0b8d0b520d0b1d0b5d0b720d0b1d0bbd0b8d0b7d0bad0bed0b3d0be20d0b2d0b2d0b5d0b4d0b5d0bdd0b8d18f
+  dict_keys_match: []

@@ -1,0 +1,114 @@
+{
+ "data_end": "2026-11-27",
+ "breaks": {
+  "2024-08": {
+   "break_monday": "2024-08-12",
+   "week": "2024-W33",
+   "window": [
+    "2024-06-17",
+    "2024-10-07"
+   ],
+   "born": [
+    "mchs_volgograd"
+   ],
+   "born_n": 1,
+   "died": [
+    "mchs34"
+   ],
+   "died_n": 1,
+   "active_channels_pre": 46,
+   "active_channels_post": 45,
+   "weekly_base2_pre_mean": 49.75,
+   "weekly_base2_post_mean": 77.625,
+   "ratio_total": 1.5603015075376885,
+   "weekly_base2_oldonly_pre_mean": 49.75,
+   "weekly_base2_oldonly_post_mean": 77.5,
+   "ratio_oldonly": 1.5577889447236182,
+   "clusters_post_involving_new": 1,
+   "share_post_involving_new": 0.001610305958132045,
+   "pre_weeks": [
+    37,
+    36,
+    44,
+    32,
+    38,
+    46,
+    57,
+    108
+   ],
+   "post_weeks": [
+    119,
+    93,
+    54,
+    85,
+    81,
+    44,
+    67,
+    78
+   ]
+  },
+  "2026-W23": {
+   "break_monday": "2026-06-01",
+   "week": "2026-W23",
+   "window": [
+    "2026-04-06",
+    "2026-07-27"
+   ],
+   "born": [
+    "E_V_Kovalchuk",
+    "radarrussiia"
+   ],
+   "born_n": 2,
+   "died": [
+    "Klychkov_Andrey",
+    "gu_mchs_tambov",
+    "mchs40",
+    "mchs_64",
+    "mchs_bryansk",
+    "mchs_volgograd"
+   ],
+   "died_n": 6,
+   "active_channels_pre": 50,
+   "active_channels_post": 45,
+   "weekly_base2_pre_mean": 129.375,
+   "weekly_base2_post_mean": 282.25,
+   "ratio_total": 2.181642512077295,
+   "weekly_base2_oldonly_pre_mean": 112.125,
+   "weekly_base2_oldonly_post_mean": 245.0,
+   "ratio_oldonly": 2.1850613154960983,
+   "clusters_post_involving_new": 298,
+   "share_post_involving_new": 0.13197519929140833,
+   "pre_weeks": [
+    70,
+    69,
+    75,
+    91,
+    151,
+    202,
+    201,
+    176
+   ],
+   "post_weeks": [
+    288,
+    247,
+    265,
+    274,
+    281,
+    263,
+    307,
+    333
+   ]
+  }
+ },
+ "crosscheck_base2_week": {
+  "pin_total": 17432,
+  "computed_total": 17360,
+  "pin_weeks": 201,
+  "computed_weeks": 201,
+  "common_weeks": 201,
+  "only_pin": [],
+  "only_computed": [],
+  "sum_common_pin": 17432,
+  "sum_common_computed": 17360
+ }
+}

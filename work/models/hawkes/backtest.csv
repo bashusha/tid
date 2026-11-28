@@ -1,0 +1,5 @@
+﻿year;model;predicted;actual;pit
+2024;hawkes;623.0431;2440;1.0000
+2025;hawkes;3769.1385;5203;0.8070
+2024;fragments;115.3151;217;1.0000
+2025;fragments;165.7729;375;1.0000

@@ -1,0 +1,13 @@
+{
+ "messages_total": 479999,
+ "skipped_empty": 7591,
+ "detected_msgs": 75998,
+ "danger": 56468,
+ "ital": 19530,
+ "clusters": 60267,
+ "clusters_base2": 17360,
+ "weeks": 205,
+ "channel_week_units": 10599,
+ "min_t": "2022-12-30T10:04:34",
+ "max_t": "2026-11-27T08:35:26"
+}

@@ -1,0 +1,21 @@
+# окружение и кэш
+**/__pycache__/
+*.pyc
+**/to_delete/
+
+# тяжёлые сырые данные (локально, вне гита)
+data/
+input/
+survey/
+work/exogenous/
+work/unpacked/
+work/csv/
+work/ukrosint/
+work/series/
+work/notebook_s1/
+work/channels/pairs.csv
+notebook/DEMO/versions/
+
+# системный мусор
+.DS_Store
+Thumbs.db

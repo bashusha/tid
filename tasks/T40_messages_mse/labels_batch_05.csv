@@ -1,0 +1,51 @@
+sample_id;label;spec;underlying;mixed;unsure;geo;note
+S0201;fact;0;;1;0;rf;UAV suppressed, debris fire; mentions active regime
+S0202;other;0;;0;0;;
+S0203;other;0;;0;0;rf;lift template, another day — not duplicate
+S0204;other;0;;0;0;;
+S0205;other;0;;0;0;;
+S0206;other;0;;0;0;;
+S0207;duplicate;0;fact;0;0;rf;copy of Yuri_Slusar 1804 (47 min earlier): night UAV attack on Rostov region
+S0208;other;0;;0;0;;
+S0209;other;0;;0;0;;
+S0210;other;0;;0;0;;sim 0.80 only (fire death)
+S0211;other;0;;0;0;;
+S0212;other;0;;0;0;;
+S0213;other;0;;0;0;;
+S0214;other;0;;0;0;;bridge template, sim 0.62
+S0215;other;0;;0;0;;oil complex fire, cause not stated
+S0216;other;0;;0;0;rf;lift template, another day — not duplicate
+S0217;other;0;;0;0;rf;lift template, another day — not duplicate
+S0218;other;0;;0;0;;Krokus investigation statement
+S0219;other;0;;0;0;;
+S0220;other;0;;0;0;;
+S0221;alert;1;;0;0;rf;radar: preliminary UAV overflight (Turovo, MO)
+S0222;other;0;;0;0;;
+S0223;fact;0;;0;0;rf;UAV dropped explosive, teenager wounded (Borki)
+S0224;other;0;;0;0;;
+S0225;other;0;;0;0;;
+S0226;other;0;;0;0;;
+S0227;other;0;;0;0;;
+S0228;other;0;;0;0;;ours first, copy next day
+S0229;other;0;;0;0;;wind warning
+S0230;other;0;;0;0;;
+S0231;alert;1;;0;1;rf;radar: "possible detections", vague
+S0232;other;0;;0;0;;
+S0233;other;0;;0;0;;siren test, sim 0.72
+S0234;other;0;;0;0;;
+S0235;other;0;;0;0;;
+S0236;other;0;;0;0;;
+S0237;fact;0;;0;0;rf;MoD: 35 UAV shot down overnight
+S0238;other;0;;0;0;;
+S0239;other;0;;0;0;;
+S0240;alert;0;;0;0;rf;radar: "attention, UAV" (Pushkino)
+S0241;fact;0;;0;0;rf;two wounded by drone attacks, Kursk region
+S0242;other;0;;0;0;;
+S0243;other;0;;0;0;;power outage, works after MoD coordination
+S0244;other;0;;0;0;;
+S0245;fact;0;;0;0;ua;two civilians injured in shelling, Dnipropetrovsk
+S0246;other;0;;0;0;;ours first, copy 3.7 h later
+S0247;fact;0;;0;0;rf;attempted sabotage of Crimea bridge, no damage
+S0248;alert;0;;0;0;rf;radar: air defence working now (Podolsk)
+S0249;alert;0;;0;0;rf;rocket danger, Korenevsky district; template other day
+S0250;other;0;;0;0;;

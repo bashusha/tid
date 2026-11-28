@@ -1,0 +1,23 @@
+2026-11-28 T40 start.
+Step 1  labeling_criteria.md written BEFORE sampling (no message texts read yet).
+Step 2  t40_scan.py -> scan.json, scan.log: 479 999 rows / 55 channels; dated 2022..2026;
+        detector yields by year (danger 486/2 662/7 751/48 079; fact 1 664/3 138/6 059/9 221).
+Step 3  t40_sample.py -> sample_raw.csv (400 rows), sample_hints.csv, sample_detector.csv,
+        sample_view_01..08.txt; seed 20261128, 100 per year 2023-2026, frame 472 164.
+Step 4  manual annotation, one pass, one annotator: labels_batch_01..08.csv (50 each).
+        Rules unchanged after start; only attribute columns added (geo/note).
+Step 5  t40_labels.py -> labeled_sample.csv (400), label_summary.json, labels.log;
+        validation: 400/400 ids, no doubles, labels in vocab.
+        alert 0/1/16/59 by year; fact 7/6/13/11; duplicate 10/9/6/6; other 83/84/65/24.
+Step 6  t40_events.py -> channel_week_events.csv, channel_week_base2.csv, weekly_base2.csv,
+        clusters_base2.csv, events_meta.json: 75 998 detected msgs, 60 267 clusters,
+        17 360 base2 clusters (pin 17 432, delta 72 = "не определено" excluded).
+Step 7  t40_lifecycle.py -> channel_lifecycle.csv (55), break_capture.json, lifecycle.log:
+        2024-08 born 1/died 1, ratio 1.56 old-only 1.56; 2026-W23 born 2/died 6,
+        ratio 2.18 old-only 2.19; births do not explain either break.
+Step 8  t40_mse.py -> mse.json, mse_pairs.csv, mse.log: msgs 4 479 units / 153 pairs,
+        median undercount LP 35.4%; base2 1 899 units / 73 pairs, 33.7%.
+Step 9  t40_report_tables.py, t40_volume.py -> label_year_status.csv, input_md5.csv,
+        corpus_volume.csv: radar volume 0/870/14 462/156 870; pins sha256 verified.
+Step 10 REPORT.md written. Inputs read-only, nothing deleted.
+DONE - waiting for acceptance.

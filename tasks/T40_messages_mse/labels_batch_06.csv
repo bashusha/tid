@@ -1,0 +1,51 @@
+sample_id;label;spec;underlying;mixed;unsure;geo;note
+S0251;other;0;;0;0;;
+S0252;other;0;;0;0;;
+S0253;other;0;;0;0;;sim 0.76, foreign
+S0254;other;0;;0;0;;
+S0255;alert;0;;0;0;rf;radar: Domodedovo closed airspace (restriction as danger reaction)
+S0256;fact;0;;0;0;rf;19 UAV destroyed over Moscow region overnight
+S0257;alert;0;;0;0;rf;radar: Sheremetyevo closed airspace; same text other day — template
+S0258;other;0;;0;0;;sim 0.80 daily summary
+S0259;other;0;;0;0;;
+S0260;duplicate;0;fact;0;0;ua;copy of astrapress 88535 (6.5 h earlier): bridge strike, evacuation call
+S0261;other;0;;0;0;;memo how to act, not an alert
+S0262;other;0;;0;0;;
+S0263;other;0;;0;0;;
+S0264;fact;0;;0;0;ua;drone hit ambulance in Kupyansk, 2 wounded
+S0265;other;0;;0;0;;
+S0266;other;0;;0;0;;
+S0267;duplicate;0;other;0;0;;copy of mchs_volgograd 5874 (06:20)
+S0268;other;0;;0;0;;
+S0269;other;0;;0;0;;
+S0270;fact;0;;0;0;rf;air defence repelled massive attack, many districts; ours first
+S0271;other;0;;0;0;;
+S0272;alert;0;;0;0;rf;rocket danger Kursk region; template other day
+S0273;alert;0;;0;0;rf;UAV danger; template other day
+S0274;alert;0;;0;0;rf;RSChS: UAV attack danger
+S0275;other;0;;0;0;;
+S0276;other;0;;0;0;;
+S0277;other;0;;0;0;;
+S0278;duplicate;0;other;0;0;;copy of mchs_official 32866 (13:11)
+S0279;alert;0;;0;0;rf;radar: 30+ strike UAV launched via 3 regions
+S0280;other;0;;0;0;;
+S0281;other;0;;0;0;;
+S0282;alert;0;;0;1;rf;media report: drone-danger regime declared in Chelyabinsk
+S0283;other;0;;0;0;;
+S0284;duplicate;0;other;0;0;;copy of mchs_official 33346 (07:33)
+S0285;alert;0;;0;0;rf;radar: attention UAV, several axes of MO
+S0286;alert;0;;0;0;rf;radar: air defence and suppression working; template other day
+S0287;fact;0;;0;0;rf;attacks continue, two civilians injured
+S0288;other;0;;0;0;;
+S0289;duplicate;0;fact;0;0;rf;copy of Yuri_Slusar 3806 (1.8 h earlier): massive attack repelled
+S0290;other;0;;0;0;;fog warning
+S0291;other;0;;0;0;;
+S0292;other;0;;0;0;;
+S0293;alert;0;;0;0;rf;radar: UAV alarm, Azov region
+S0294;fact;0;;0;0;rf;5 UAV intercepted (Kursk/Belgorod/Crimea/Tatarstan)
+S0295;fact;0;;0;0;rf;27 UAV destroyed overnight, debris damage
+S0296;other;0;;0;0;rf;lift; ours first, copy next day
+S0297;other;0;;0;0;;
+S0298;other;0;;0;0;;sim 0.57
+S0299;fact;0;;0;0;rf;daily summary: 8 UAV shot down, child wounded
+S0300;alert;0;;0;0;rf;rocket danger; template other day

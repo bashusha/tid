@@ -1,0 +1,51 @@
+sample_id;label;spec;underlying;mixed;unsure;geo;note
+S0101;other;0;;0;0;;
+S0102;other;0;;0;0;;
+S0103;other;0;;0;0;;
+S0104;other;0;;0;0;;
+S0105;other;0;;0;0;;
+S0106;other;0;;0;0;;
+S0107;other;0;;0;0;;
+S0108;other;0;;0;0;;
+S0109;duplicate;0;other;0;0;;copy of mchs_official 15930 (10 min earlier)
+S0110;other;0;;0;0;;ours first; mchs40 copy 32 s later
+S0111;alert;0;;0;1;rf;siren sounded, instruction to act
+S0112;other;0;;0;0;;
+S0113;other;0;;0;0;;
+S0114;other;0;;0;0;;
+S0115;other;0;;0;0;;
+S0116;other;0;;0;0;;
+S0117;other;0;;0;0;;
+S0118;other;0;;0;0;;
+S0119;other;0;;0;0;;
+S0120;other;0;;0;0;;
+S0121;other;0;;0;0;;
+S0122;duplicate;0;other;0;0;rf;copy of same channel 1943 (11:57); lift without result
+S0123;other;0;;0;0;;
+S0124;duplicate;0;other;0;0;;copy of mchs_official 17148 (5 min earlier)
+S0125;other;0;;0;0;;Krokus aftermath, not attack fact
+S0126;other;0;;0;0;;
+S0127;other;0;;0;0;;
+S0128;other;0;;0;0;;
+S0129;other;0;;0;0;;
+S0130;other;0;;0;0;;
+S0131;other;0;;0;0;;
+S0132;duplicate;0;fact;0;0;rf;governor quote: 2 UAV destroyed; sim 0.89 with Yuri_Slusar 1313 (3 min earlier)
+S0133;fact;0;;0;0;rf;daily summary of VSU strikes, part 2
+S0134;other;0;;0;0;;daily bridge-queue template, different days — not duplicate
+S0135;other;0;;0;0;;
+S0136;other;0;;0;0;;
+S0137;other;0;;0;0;;
+S0138;fact;0;;0;0;rf;9 aerial bombs dropped on Belgorod region
+S0139;other;0;;0;0;;ours first; mchs_64 copy 15 s later
+S0140;other;0;;0;0;;
+S0141;other;0;;0;0;;sim 0.58 only
+S0142;fact;0;;0;0;rf;terrorist attack Derbent/Makhachkala (firearms), ongoing
+S0143;other;0;;0;0;;
+S0144;other;0;;0;0;;
+S0145;other;0;;0;0;;
+S0146;other;0;;0;0;;
+S0147;other;0;;0;0;;
+S0148;other;0;;0;0;;
+S0149;other;0;;0;0;;storm warning, not attack
+S0150;other;0;;0;0;;

@@ -1,0 +1,360 @@
+{
+  "model": "Trend forms on weekly total: linear / logarithmic / exponential + regime dummies",
+  "model_short": "trends",
+  "date": "2026-11-28",
+  "input_sha": "2b197cbaa3844c61b9b29cd528e1b6ce0dba1bec8f59ca1b4f2fc5232620fe9f",
+  "input_files": {
+    "work/index2/sync_weekly.csv": "2b197cbaa3844c61b9b29cd528e1b6ce0dba1bec8f59ca1b4f2fc5232620fe9f"
+  },
+  "params": {
+    "n_obs": 204,
+    "n_years": [
+      2023,
+      2024,
+      2025,
+      2026
+    ],
+    "t": "0..n-1 (недели от начала ряда)",
+    "log_t": "ln(1+t)",
+    "regime_dummies": {
+      "2024-08": "2024-08-01",
+      "2026-05-30": "2026-05-30"
+    },
+    "regime_rule": "неделя режимная, если её воскресенье >= даты режима",
+    "estimation": "Gaussian least squares на уровне y; AIC/BIC сравнимы (одна шкала)",
+    "aic_rule": "n*ln(RSS/n) + 2k, BIC = n*ln(RSS/n) + k*ln(n), k = p + 1",
+    "forms": {
+      "constant": {
+        "label": "constant + regime dummies",
+        "n_params": 3,
+        "k": 4,
+        "rss": 163550.36307231494,
+        "sigma2": 813.6833983697261,
+        "aic": 1372.0982768496162,
+        "bic": 1385.3707568249931,
+        "r2": 0.8770169703916503,
+        "adj_r2": 0.8757932586542538,
+        "coefficients": [
+          {
+            "name": "const",
+            "coef": 14.89024390243898,
+            "se": 3.150074328139187,
+            "t": 4.72695001810797
+          },
+          {
+            "name": "regime[2024-08]",
+            "coef": 83.58344030808729,
+            "se": 4.29977402623596,
+            "t": 19.43903093466904
+          },
+          {
+            "name": "regime[2026-05-30]",
+            "coef": 152.74853801169587,
+            "se": 6.2210538147273375,
+            "t": 24.553482827955683
+          }
+        ]
+      },
+      "linear": {
+        "label": "linear: mu = b0 + b1*t + gamma'D",
+        "n_params": 4,
+        "k": 5,
+        "rss": 130835.30112606288,
+        "sigma2": 654.1765056303144,
+        "aic": 1328.569213102763,
+        "bic": 1345.159813071984,
+        "r2": 0.9016173280820575,
+        "adj_r2": 0.9001415880032884,
+        "coefficients": [
+          {
+            "name": "const",
+            "coef": -6.3432597125452235,
+            "se": 4.122290233700013,
+            "t": -1.5387707689013814
+          },
+          {
+            "name": "t",
+            "coef": 0.5242840398761541,
+            "se": 0.0741378922910333,
+            "t": 7.071741907876767
+          },
+          {
+            "name": "regime[2024-08]",
+            "coef": 37.18430277904773,
+            "se": 7.610073698026964,
+            "t": 4.8861948326056766
+          },
+          {
+            "name": "regime[2026-05-30]",
+            "coef": 120.76721157925058,
+            "se": 7.181018944973571,
+            "t": 16.8175592495523
+          }
+        ]
+      },
+      "logarithmic": {
+        "label": "logarithmic: mu = b0 + b1*ln(1+t) + gamma'D",
+        "n_params": 4,
+        "k": 5,
+        "rss": 150242.22961201938,
+        "sigma2": 751.2111480600969,
+        "aic": 1356.784364727963,
+        "bic": 1373.3749646971842,
+        "r2": 0.8870241299028507,
+        "adj_r2": 0.8853294918513935,
+        "coefficients": [
+          {
+            "name": "const",
+            "coef": -31.662582538999082,
+            "se": 11.467006623859474,
+            "t": -2.7611898708699223
+          },
+          {
+            "name": "log1p_t",
+            "coef": 13.513908582184701,
+            "se": 3.210727258173792,
+            "t": 4.208986779484716
+          },
+          {
+            "name": "regime[2024-08]",
+            "coef": 64.67038502645495,
+            "se": 6.104103728807393,
+            "t": 10.594575043220983
+          },
+          {
+            "name": "regime[2026-05-30]",
+            "coef": 147.24693019200396,
+            "se": 6.118713662358386,
+            "t": 24.065014040099623
+          }
+        ]
+      },
+      "exponential": {
+        "label": "exponential: mu = exp(b0 + b1*t + gamma'D)",
+        "n_params": 4,
+        "k": 5,
+        "rss": 145434.4882330938,
+        "sigma2": 727.1724411654691,
+        "aic": 1350.149647603002,
+        "bic": 1366.740247572223,
+        "r2": 0.890639350249945,
+        "adj_r2": 0.8889989405036942,
+        "coefficients": [
+          {
+            "name": "const",
+            "coef": 2.5670437725861928,
+            "se": 0.1913612045395247,
+            "t": 13.414650993461857
+          },
+          {
+            "name": "t",
+            "coef": 0.004739645351687494,
+            "se": 0.0009537718430515964,
+            "t": 4.969370176124074
+          },
+          {
+            "name": "regime[2024-08]",
+            "coef": 1.409468465431311,
+            "se": 0.20710921749342726,
+            "t": 6.805435714014232
+          },
+          {
+            "name": "regime[2026-05-30]",
+            "coef": 0.6442351400312802,
+            "se": 0.06246644451746965,
+            "t": 10.313299324265374
+          }
+        ]
+      }
+    },
+    "best_by_aic": "linear",
+    "best_by_bic": "linear",
+    "delta_aic": {
+      "constant": 43.52906374685335,
+      "linear": 0.0,
+      "logarithmic": 28.21515162520018,
+      "exponential": 21.580434500239107
+    },
+    "delta_bic": {
+      "constant": 40.21094375300913,
+      "linear": 0.0,
+      "logarithmic": 28.21515162520018,
+      "exponential": 21.580434500239107
+    },
+    "annual_totals": {
+      "2023": 405.0,
+      "2024": 2382.0,
+      "2025": 5167.0,
+      "2026": 9405.0
+    },
+    "backtest": {
+      "scheme": "expanding window: train = годы < target, predict = target; 2024, 2025",
+      "pit": "доля симуляций предиктива (сумма недель года) <= факт; 4000 симуляций",
+      "by_form": {
+        "constant": [
+          {
+            "year": 2024,
+            "form": "constant",
+            "predicted": 405.0,
+            "actual": 2382.0,
+            "pit": 1.0,
+            "n_train_weeks": 52,
+            "n_test_weeks": 52,
+            "train_years": [
+              2023
+            ],
+            "dropped_columns": [
+              "regime[2024-08]",
+              "regime[2026-05-30]"
+            ],
+            "sigma2_train": 30.954374057315235,
+            "q05": 332.9447906774987,
+            "q95": 502.6322576359675
+          },
+          {
+            "year": 2025,
+            "form": "constant",
+            "predicted": 3701.4545454545455,
+            "actual": 5167.0,
+            "pit": 1.0,
+            "n_train_weeks": 104,
+            "n_test_weeks": 52,
+            "train_years": [
+              2023,
+              2024
+            ],
+            "dropped_columns": [
+              "regime[2026-05-30]"
+            ],
+            "sigma2_train": 215.46357767053604,
+            "q05": 3386.214992791468,
+            "q95": 4021.744521767351
+          }
+        ],
+        "linear": [
+          {
+            "year": 2024,
+            "form": "linear",
+            "predicted": 1095.139844617092,
+            "actual": 2382.0,
+            "pit": 1.0,
+            "n_train_weeks": 52,
+            "n_test_weeks": 52,
+            "train_years": [
+              2023
+            ],
+            "dropped_columns": [
+              "regime[2024-08]",
+              "regime[2026-05-30]"
+            ],
+            "sigma2_train": 16.31330572867754,
+            "q05": 919.256627563425,
+            "q95": 1276.3308907769458
+          },
+          {
+            "year": 2025,
+            "form": "linear",
+            "predicted": 4479.6050174145685,
+            "actual": 5167.0,
+            "pit": 1.0,
+            "n_train_weeks": 104,
+            "n_test_weeks": 52,
+            "train_years": [
+              2023,
+              2024
+            ],
+            "dropped_columns": [
+              "regime[2026-05-30]"
+            ],
+            "sigma2_train": 141.75960497659827,
+            "q05": 4170.681722403198,
+            "q95": 4789.46684200753
+          }
+        ],
+        "logarithmic": [
+          {
+            "year": 2024,
+            "form": "logarithmic",
+            "predicted": 696.1093114737581,
+            "actual": 2382.0,
+            "pit": 1.0,
+            "n_train_weeks": 52,
+            "n_test_weeks": 52,
+            "train_years": [
+              2023
+            ],
+            "dropped_columns": [
+              "regime[2024-08]",
+              "regime[2026-05-30]"
+            ],
+            "sigma2_train": 17.35760915121888,
+            "q05": 595.6267700960611,
+            "q95": 799.3757010033145
+          },
+          {
+            "year": 2025,
+            "form": "logarithmic",
+            "predicted": 3859.0683403767534,
+            "actual": 5167.0,
+            "pit": 1.0,
+            "n_train_weeks": 104,
+            "n_test_weeks": 52,
+            "train_years": [
+              2023,
+              2024
+            ],
+            "dropped_columns": [
+              "regime[2026-05-30]"
+            ],
+            "sigma2_train": 160.11398421644748,
+            "q05": 3590.5953985048154,
+            "q95": 4138.003405097076
+          }
+        ],
+        "exponential": [
+          {
+            "year": 2024,
+            "form": "exponential",
+            "predicted": 1580.3263466221085,
+            "actual": 2382.0,
+            "pit": 0.9282111543082929,
+            "n_train_weeks": 52,
+            "n_test_weeks": 52,
+            "train_years": [
+              2023
+            ],
+            "dropped_columns": [
+              "regime[2024-08]",
+              "regime[2026-05-30]"
+            ],
+            "sigma2_train": 19.2919609887727,
+            "q05": 1013.4373760994432,
+            "q95": 2519.5155052678574
+          },
+          {
+            "year": 2025,
+            "form": "exponential",
+            "predicted": 6474.067180683836,
+            "actual": 5167.0,
+            "pit": 0.0644523247377861,
+            "n_train_weeks": 104,
+            "n_test_weeks": 52,
+            "train_years": [
+              2023,
+              2024
+            ],
+            "dropped_columns": [
+              "regime[2026-05-30]"
+            ],
+            "sigma2_train": 184.49661411224253,
+            "q05": 5065.437122776298,
+            "q95": 8198.089735625637
+          }
+        ]
+      },
+      "best_form": "linear"
+    }
+  },
+  "script": "tasks/T31f_model_trends/build_trends.py",
+  "script_restarted": "да (прогон 1 и повторный прогон совпали побайтово)"
+}

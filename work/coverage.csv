@@ -1,0 +1,10 @@
+﻿source;grain;period_start;period_end;rows_total;russia;severity_fields;role
+ACLED aggregated;week x admin1 x event_type;2017-12-30;2026-11-14;131335;2018-2026: 77 000+;fatalities, population_exposure;базис
+ACLED events weekly;event;2025-11-22;2026-11-14;17505;3 169 строк / 29 422 события;fatalities;подтверждение (12 мес)
+GTD 0522;event;1970;2020;209706;2 242 (до 2020);nkill, nwound, attacktype, targtype;калибровка длинного хвоста
+GTD 2021 H1;event;2021-01;2021-06;4960;0;nkill, nwound;пробел 2021H2-2022
+GDELT 2.61 full;event;1989;2025;417968;5 157;deaths_civilians, best/high/low;подтверждение (медиа)
+GDELT slice;event;2026-01-01;2026-09-30;16633;0 (нет России);deaths;не для РФ
+energy-disruptions;facility/event;2022-02-24;2026-09-08;674;440;damage, repairLow/HighDays (пусто);базис по объектам
+NSSO ОПО;event/owner;2022-01-01;2026-11-20;5977;вся РФ;нет тяжести;базис (част额)
+NSSO ОСГОП;event/carrier;2022-01-01;2026-11-17;14357;вся РФ;нет тяжести;базис (част额)

@@ -1,0 +1,132 @@
+=== VERIFY astrapress 23:20:28 ===
+username	status	title	subscribers	last	posts	rkn_link
+astrapress	OK	ASTRA	350 396 subscribers	2026-11-26	18	РЅРµС‚
+=== PULL astrapress 23:20:31 ===
+astrapress: страниц 2000, сообщений 24298
+=== VERIFY radar_plus_bpla 00:29:12 ===
+username	status	title	subscribers	last	posts	rkn_link
+radar_plus_bpla	OK	Р Р°РґР°СЂ РџР›Р®РЎ вЂў Р‘РџР›Рђ вЂў РњРѕРЅРёС‚РѕСЂРёРЅРі РѕР±СЃС‚Р°РЅРѕРІРєРё 24/7	226 702 subscribers	2026-11-26	20	РЅРµС‚
+=== PULL radar_plus_bpla 00:29:15 ===
+Traceback (most recent call last):
+  File "D:\misc\bench9_zcode\projects\2026-11_ru-terrorism\tools\tg_pull.py", line 204, in <module>
+    main()
+  File "D:\misc\bench9_zcode\projects\2026-11_ru-terrorism\tools\tg_pull.py", line 198, in main
+    pull(args[0], args[1], since, pages)
+  File "D:\misc\bench9_zcode\projects\2026-11_ru-terrorism\tools\tg_pull.py", line 121, in pull
+    os.makedirs(outdir, exist_ok=True)
+  File "D:\soft\libreoffice\program\python-core-3.10.19\lib\os.py", line 225, in makedirs
+    mkdir(name, mode)
+FileExistsError: [WinError 183] Невозможно создать файл, так как он уже существует: 'projects/2026-11_ru-terrorism/data/tg/radar_plus_bpla'
+=== VERIFY dmilyaev 00:29:15 ===
+username	status	title	subscribers	last	posts	rkn_link
+dmilyaev	OK	Р”РјРёС‚СЂРёР№ РњРёР»СЏРµРІ	60 195 subscribers	2026-11-26	4	РЅРµС‚
+=== PULL dmilyaev 00:29:18 ===
+Traceback (most recent call last):
+  File "D:\misc\bench9_zcode\projects\2026-11_ru-terrorism\tools\tg_pull.py", line 204, in <module>
+    main()
+  File "D:\misc\bench9_zcode\projects\2026-11_ru-terrorism\tools\tg_pull.py", line 198, in main
+    pull(args[0], args[1], since, pages)
+  File "D:\misc\bench9_zcode\projects\2026-11_ru-terrorism\tools\tg_pull.py", line 121, in pull
+    os.makedirs(outdir, exist_ok=True)
+  File "D:\soft\libreoffice\program\python-core-3.10.19\lib\os.py", line 225, in makedirs
+    mkdir(name, mode)
+FileExistsError: [WinError 183] Невозможно создать файл, так как он уже существует: 'projects/2026-11_ru-terrorism/data/tg/dmilyaev'
+=== VERIFY busargin_r 00:29:18 ===
+username	status	title	subscribers	last	posts	rkn_link
+busargin_r	OK	Р РѕРјР°РЅ Р‘СѓСЃР°СЂРіРёРЅ	118 904 subscribers	2026-11-26	11	РЅРµС‚
+=== PULL busargin_r 00:29:21 ===
+Traceback (most recent call last):
+  File "D:\misc\bench9_zcode\projects\2026-11_ru-terrorism\tools\tg_pull.py", line 204, in <module>
+    main()
+  File "D:\misc\bench9_zcode\projects\2026-11_ru-terrorism\tools\tg_pull.py", line 198, in main
+    pull(args[0], args[1], since, pages)
+  File "D:\misc\bench9_zcode\projects\2026-11_ru-terrorism\tools\tg_pull.py", line 121, in pull
+    os.makedirs(outdir, exist_ok=True)
+  File "D:\soft\libreoffice\program\python-core-3.10.19\lib\os.py", line 225, in makedirs
+    mkdir(name, mode)
+FileExistsError: [WinError 183] Невозможно создать файл, так как он уже существует: 'projects/2026-11_ru-terrorism/data/tg/busargin_r'
+=== VERIFY Klychkov_Andrey 00:29:21 ===
+username	status	title	subscribers	last	posts	rkn_link
+Klychkov_Andrey	OK	Р“СѓР±РµСЂРЅР°С‚РѕСЂ РљР»С‹С‡РєРѕРІ	66 106 subscribers	2026-07-03	13	РЅРµС‚
+=== PULL Klychkov_Andrey 00:29:24 ===
+Traceback (most recent call last):
+  File "D:\misc\bench9_zcode\projects\2026-11_ru-terrorism\tools\tg_pull.py", line 204, in <module>
+    main()
+  File "D:\misc\bench9_zcode\projects\2026-11_ru-terrorism\tools\tg_pull.py", line 198, in main
+    pull(args[0], args[1], since, pages)
+  File "D:\misc\bench9_zcode\projects\2026-11_ru-terrorism\tools\tg_pull.py", line 121, in pull
+    os.makedirs(outdir, exist_ok=True)
+  File "D:\soft\libreoffice\program\python-core-3.10.19\lib\os.py", line 225, in makedirs
+    mkdir(name, mode)
+FileExistsError: [WinError 183] Невозможно создать файл, так как он уже существует: 'projects/2026-11_ru-terrorism/data/tg/Klychkov_Andrey'
+=== VERIFY Shapsha_VV 00:29:24 ===
+username	status	title	subscribers	last	posts	rkn_link
+Shapsha_VV	OK	Р’Р»Р°РґРёСЃР»Р°РІ РЁР°РїС€Р°	44 663 subscribers	2026-11-26	8	РЅРµС‚
+=== PULL Shapsha_VV 00:29:27 ===
+Traceback (most recent call last):
+  File "D:\misc\bench9_zcode\projects\2026-11_ru-terrorism\tools\tg_pull.py", line 204, in <module>
+    main()
+  File "D:\misc\bench9_zcode\projects\2026-11_ru-terrorism\tools\tg_pull.py", line 198, in main
+    pull(args[0], args[1], since, pages)
+  File "D:\misc\bench9_zcode\projects\2026-11_ru-terrorism\tools\tg_pull.py", line 121, in pull
+    os.makedirs(outdir, exist_ok=True)
+  File "D:\soft\libreoffice\program\python-core-3.10.19\lib\os.py", line 225, in makedirs
+    mkdir(name, mode)
+FileExistsError: [WinError 183] Невозможно создать файл, так как он уже существует: 'projects/2026-11_ru-terrorism/data/tg/Shapsha_VV'
+=== VERIFY glebnikitin_nn 00:29:28 ===
+username	status	title	subscribers	last	posts	rkn_link
+glebnikitin_nn	OK	Р“Р»РµР± РќРёРєРёС‚РёРЅ	48 396 subscribers	2026-11-26	7	РЅРµС‚
+=== PULL glebnikitin_nn 00:29:30 ===
+Traceback (most recent call last):
+  File "D:\misc\bench9_zcode\projects\2026-11_ru-terrorism\tools\tg_pull.py", line 204, in <module>
+    main()
+  File "D:\misc\bench9_zcode\projects\2026-11_ru-terrorism\tools\tg_pull.py", line 198, in main
+    pull(args[0], args[1], since, pages)
+  File "D:\misc\bench9_zcode\projects\2026-11_ru-terrorism\tools\tg_pull.py", line 121, in pull
+    os.makedirs(outdir, exist_ok=True)
+  File "D:\soft\libreoffice\program\python-core-3.10.19\lib\os.py", line 225, in makedirs
+    mkdir(name, mode)
+FileExistsError: [WinError 183] Невозможно создать файл, так как он уже существует: 'projects/2026-11_ru-terrorism/data/tg/glebnikitin_nn'
+=== VERIFY mchs_bryansk 00:29:31 ===
+username	status	title	subscribers	last	posts	rkn_link
+mchs_bryansk	OK	РњР§РЎ Р‘СЂСЏРЅСЃРєРѕР№ РѕР±Р»Р°СЃС‚Рё	18 532 subscribers	2026-04-09	20	РЅРµС‚
+=== PULL mchs_bryansk 00:29:33 ===
+Traceback (most recent call last):
+  File "D:\misc\bench9_zcode\projects\2026-11_ru-terrorism\tools\tg_pull.py", line 204, in <module>
+    main()
+  File "D:\misc\bench9_zcode\projects\2026-11_ru-terrorism\tools\tg_pull.py", line 198, in main
+    pull(args[0], args[1], since, pages)
+  File "D:\misc\bench9_zcode\projects\2026-11_ru-terrorism\tools\tg_pull.py", line 121, in pull
+    os.makedirs(outdir, exist_ok=True)
+  File "D:\soft\libreoffice\program\python-core-3.10.19\lib\os.py", line 225, in makedirs
+    mkdir(name, mode)
+FileExistsError: [WinError 183] Невозможно создать файл, так как он уже существует: 'projects/2026-11_ru-terrorism/data/tg/mchs_bryansk'
+=== VERIFY mchs_rostov 00:29:34 ===
+username	status	title	subscribers	last	posts	rkn_link
+mchs_rostov	OK	РњР§РЎ Р РѕСЃС‚РѕРІСЃРєРѕР№ РѕР±Р»Р°СЃС‚Рё	6 480 subscribers	2026-03-23	20	РЅРµС‚
+=== PULL mchs_rostov 00:29:36 ===
+Traceback (most recent call last):
+  File "D:\misc\bench9_zcode\projects\2026-11_ru-terrorism\tools\tg_pull.py", line 204, in <module>
+    main()
+  File "D:\misc\bench9_zcode\projects\2026-11_ru-terrorism\tools\tg_pull.py", line 198, in main
+    pull(args[0], args[1], since, pages)
+  File "D:\misc\bench9_zcode\projects\2026-11_ru-terrorism\tools\tg_pull.py", line 121, in pull
+    os.makedirs(outdir, exist_ok=True)
+  File "D:\soft\libreoffice\program\python-core-3.10.19\lib\os.py", line 225, in makedirs
+    mkdir(name, mode)
+FileExistsError: [WinError 183] Невозможно создать файл, так как он уже существует: 'projects/2026-11_ru-terrorism/data/tg/mchs_rostov'
+=== VERIFY mchs_volgograd 00:29:37 ===
+username	status	title	subscribers	last	posts	rkn_link
+mchs_volgograd	OK	РњР§РЎ Р’РѕР»РіРѕРіСЂР°РґСЃРєРѕР№ РѕР±Р»Р°СЃС‚Рё	1 475 subscribers	2026-04-13	16	РЅРµС‚
+=== PULL mchs_volgograd 00:29:39 ===
+Traceback (most recent call last):
+  File "D:\misc\bench9_zcode\projects\2026-11_ru-terrorism\tools\tg_pull.py", line 204, in <module>
+    main()
+  File "D:\misc\bench9_zcode\projects\2026-11_ru-terrorism\tools\tg_pull.py", line 198, in main
+    pull(args[0], args[1], since, pages)
+  File "D:\misc\bench9_zcode\projects\2026-11_ru-terrorism\tools\tg_pull.py", line 121, in pull
+    os.makedirs(outdir, exist_ok=True)
+  File "D:\soft\libreoffice\program\python-core-3.10.19\lib\os.py", line 225, in makedirs
+    mkdir(name, mode)
+FileExistsError: [WinError 183] Невозможно создать файл, так как он уже существует: 'projects/2026-11_ru-terrorism/data/tg/mchs_volgograd'
+=== CORE DONE 00:29:40 ===

@@ -1,0 +1,22 @@
+[2026-11-28] Входы сверены с пинами (sync_weekly 2b197cbaa384…, base2_day 107b01b58ff8…)
+[2026-11-28] Входы сверены с пинами (sync_weekly 2b197cbaa384…, base2_day 107b01b58ff8…)
+[2026-11-28] Ряд: 204 недель, 2023W001..2026W048, сумма 17359, среднее 85.09
+[2026-11-28] fit.json: λ_low=16.526 λ_high=135.249 p_stay=['0.9479', '0.9702'] dur=['19.2', '33.5'] loglik=-3129.36 iter=27 conv=True
+[2026-11-28] Backtest 2024: train 52 нед, horizon 52, predicted=574.4 actual=2382 pit=1.0000 (λ_low=1.62 λ_high=11.04)
+[2026-11-28] Backtest 2025: train 104 нед, horizon 52, predicted=1783.2 actual=5167 pit=1.0000 (λ_low=9.60 λ_high=56.45)
+[2026-11-28] REPORT.md записан (4930 байт)
+[2026-11-28] Готово.
+[2026-11-28] Входы сверены с пинами (sync_weekly 2b197cbaa384…, base2_day 107b01b58ff8…)
+[2026-11-28] Ряд: 204 недель, 2023W001..2026W048, сумма 17359, среднее 85.09
+[2026-11-28] fit.json: λ_low=16.526 λ_high=135.249 p_stay=['0.9479', '0.9702'] dur=['19.2', '33.5'] loglik=-3129.36 iter=27 conv=True
+[2026-11-28] Backtest 2024: train 52 нед, horizon 52, predicted=574.4 actual=2382 pit=1.0000 (λ_low=1.62 λ_high=11.04) weekly_pit_mean=0.984
+[2026-11-28] Backtest 2025: train 104 нед, horizon 52, predicted=1783.2 actual=5167 pit=1.0000 (λ_low=9.60 λ_high=56.45) weekly_pit_mean=0.999
+[2026-11-28] REPORT.md записан (5721 байт)
+[2026-11-28] Готово.
+[2026-11-28] Входы сверены с пинами (sync_weekly 2b197cbaa384…, base2_day 107b01b58ff8…)
+[2026-11-28] Ряд: 204 недель, 2023W001..2026W048, сумма 17359, среднее 85.09
+[2026-11-28] fit.json: λ_low=16.526 λ_high=135.249 p_stay=['0.9479', '0.9702'] dur=['19.2', '33.5'] loglik=-3129.36 iter=27 conv=True
+[2026-11-28] Backtest 2024: train 52 нед, horizon 52, predicted=574.4 actual=2382 pit=1.0000 (λ_low=1.62 λ_high=11.04) weekly_pit_mean=0.984
+[2026-11-28] Backtest 2025: train 104 нед, horizon 52, predicted=1783.2 actual=5167 pit=1.0000 (λ_low=9.60 λ_high=56.45) weekly_pit_mean=0.999
+[2026-11-28] REPORT.md записан (5872 байт)
+[2026-11-28] Готово.

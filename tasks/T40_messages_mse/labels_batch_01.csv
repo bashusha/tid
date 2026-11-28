@@ -1,0 +1,51 @@
+sample_id;label;spec;underlying;mixed;unsure;geo;note
+S0001;other;0;;0;0;;flood
+S0002;other;0;;0;0;;
+S0003;other;0;;0;0;;
+S0004;other;0;;0;0;;
+S0005;other;0;;0;0;;
+S0006;duplicate;0;other;0;0;;copy of mchs_official 7075 (17:01), 15 min earlier
+S0007;other;0;;0;0;;
+S0008;other;0;;0;0;;same text as govvrn36 9225 but ours is FIRST (05:01:13 vs 05:01:38)
+S0009;other;0;;0;0;;
+S0010;other;0;;0;0;;
+S0011;other;0;;0;0;;sim 0.70 only
+S0012;other;0;;0;0;;
+S0013;other;0;;0;0;;ua advance, not air-attack result
+S0014;other;0;;0;0;;
+S0015;other;0;;0;0;;
+S0016;duplicate;0;other;0;0;;copy of mchs_official 7480 (2023-02-24 15:02)
+S0017;other;0;;0;0;;
+S0018;other;0;;0;0;;
+S0019;other;0;;0;0;;
+S0020;other;0;;0;0;;
+S0021;other;0;;0;0;;
+S0022;fact;0;;0;0;ua;air strike on Avdiivka, kindergarten damaged
+S0023;other;0;;0;0;;
+S0024;other;0;;0;0;;
+S0025;other;0;;0;0;;
+S0026;other;0;;0;0;;
+S0027;other;0;;0;0;;planned air-defence exercise, not danger
+S0028;other;0;;0;0;;
+S0029;other;0;;0;0;;
+S0030;other;0;;0;0;;
+S0031;fact;0;;0;0;ua;Uman strike, 23 dead
+S0032;other;0;;0;0;;
+S0033;duplicate;0;fact;0;0;rf;copy of astrapress 26050 37 min earlier (Kremlin drone attack video)
+S0034;other;0;;0;0;;
+S0035;fact;0;;0;0;rf;mine explosion, leg lost (Belgorod)
+S0036;other;0;;0;0;;
+S0037;fact;0;;0;0;rf;attack on temporary accommodation, 1 dead 2 wounded
+S0038;other;0;;0;0;;
+S0039;other;0;;0;0;;
+S0040;other;0;;0;0;;
+S0041;other;0;;0;0;;
+S0042;other;0;;0;0;;
+S0043;other;0;;0;0;;same text repeated by channel 25 min LATER; ours first
+S0044;other;0;;0;0;;same text repeated 4 min LATER; ours first
+S0045;other;0;;0;0;;
+S0046;other;0;;0;0;;
+S0047;other;0;;0;0;;
+S0048;other;0;;0;0;;
+S0049;other;0;;0;0;;
+S0050;other;0;;0;0;;

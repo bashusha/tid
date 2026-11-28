@@ -1,0 +1,35 @@
+{
+ "files": [
+  [
+   "tdlib/events2.py",
+   "ebffc88bd90fe13054b018d4bc266d63"
+  ],
+  [
+   "tdlib/channels.csv",
+   "a78e07a53b0e70efb96450e8ef61354c"
+  ],
+  [
+   "tdlib/territories.py",
+   "e189d680079fb3ff2dc91e3b2e8b924a"
+  ],
+  [
+   "tdlib/detector.py",
+   "512c03651a358eeaeb38bcd159b10372"
+  ],
+  [
+   "work/index2/base2_day.csv",
+   "2129de4b1c12e0af88c2c40a63924a49"
+  ],
+  [
+   "work/coverage_v2/grid_week_layer.csv",
+   "0af5e10ace44e8ff9b9598085b0abd27"
+  ],
+  [
+   "work/coverage_v2/territory_summary.csv",
+   "11552dd8b0f497bee3b092330ccc57c3"
+  ]
+ ],
+ "tg_manifest_hash": "dd402a8b840f8fdc0b14bd43ef664988",
+ "n_channels": 55
+}
+[{'group': 'official', 'year': '2023', 'n': 77, 'alert': 0, 'fact': 2, 'duplicate': 8, 'other': 67, 'alert_share': 0.0}, {'group': 'official', 'year': '2024', 'n': 73, 'alert': 1, 'fact': 2, 'duplicate': 8, 'other': 62, 'alert_share': 0.0136986301369863}, {'group': 'official', 'year': '2025', 'n': 70, 'alert': 3, 'fact': 8, 'duplicate': 5, 'other': 54, 'alert_share': 0.04285714285714286}, {'group': 'official', 'year': '2026', 'n': 12, 'alert': 1, 'fact': 2, 'duplicate': 1, 'other': 8, 'alert_share': 0.08333333333333333}, {'group': 'radar', 'year': '2023', 'n': 0, 'alert': 0, 'fact': 0, 'duplicate': 0, 'other': 0, 'alert_share': ''}, {'group': 'radar', 'year': '2024', 'n': 0, 'alert': 0, 'fact': 0, 'duplicate': 0, 'other': 0, 'alert_share': ''}, {'group': 'radar', 'year': '2025', 'n': 13, 'alert': 12, 'fact': 1, 'duplicate': 0, 'other': 0, 'alert_share': 0.9230769230769231}, {'group': 'radar', 'year': '2026', 'n': 76, 'alert': 57, 'fact': 5, 'duplicate': 5, 'other': 9, 'alert_share': 0.75}, {'group': 'media', 'year': '2023', 'n': 22, 'alert': 0, 'fact': 5, 'duplicate': 2, 'other': 15, 'alert_share': 0.0}, {'group': 'media', 'year': '2024', 'n': 25, 'alert': 0, 'fact': 4, 'duplicate': 1, 'other': 20, 'alert_share': 0.0}, {'group': 'media', 'year': '2025', 'n': 15, 'alert': 1, 'fact': 4, 'duplicate': 1, 'other': 9, 'alert_share': 0.06666666666666667}, {'group': 'media', 'year': '2026', 'n': 10, 'alert': 1, 'fact': 4, 'duplicate': 0, 'other': 5, 'alert_share': 0.1}, {'group': 'insurance', 'year': '2023', 'n': 1, 'alert': 0, 'fact': 0, 'duplicate': 0, 'other': 1, 'alert_share': 0.0}, {'group': 'insurance', 'year': '2024', 'n': 2, 'alert': 0, 'fact': 0, 'duplicate': 0, 'other': 2, 'alert_share': 0.0}, {'group': 'insurance', 'year': '2025', 'n': 2, 'alert': 0, 'fact': 0, 'duplicate': 0, 'other': 2, 'alert_share': 0.0}, {'group': 'insurance', 'year': '2026', 'n': 2, 'alert': 0, 'fact': 0, 'duplicate': 0, 'other': 2, 'alert_share': 0.0}]

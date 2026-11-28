@@ -1,0 +1,54 @@
+returncode: 1
+=== FULL stderr ===
+Traceback (most recent call last):
+  File "D:\soft\libreoffice\program\python-core-3.10.19\lib\runpy.py", line 196, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "D:\soft\libreoffice\program\python-core-3.10.19\lib\runpy.py", line 86, in _run_code
+    exec(code, run_globals)
+  File "D:\misc\bench9_zcode\.venv\lib\site-packages\ipykernel_launcher.py", line 16, in <module>
+    from ipykernel import kernelapp as app
+  File "D:\misc\bench9_zcode\.venv\lib\site-packages\ipykernel\kernelapp.py", line 21, in <module>
+    from IPython.core.application import (  # type:ignore[attr-defined]
+  File "D:\misc\bench9_zcode\.venv\lib\site-packages\IPython\__init__.py", line 55, in <module>
+    from .terminal.embed import embed
+  File "D:\misc\bench9_zcode\.venv\lib\site-packages\IPython\terminal\embed.py", line 15, in <module>
+    from IPython.core.interactiveshell import DummyMod, InteractiveShell
+  File "D:\misc\bench9_zcode\.venv\lib\site-packages\IPython\core\interactiveshell.py", line 110, in <module>
+    from IPython.core.history import HistoryManager
+  File "D:\misc\bench9_zcode\.venv\lib\site-packages\IPython\core\history.py", line 10, in <module>
+    import sqlite3
+ModuleNotFoundError: No module named 'sqlite3'
+Traceback (most recent call last):
+  File "D:\misc\bench9_zcode\projects\2026-11_ru-terrorism\tasks\T26_notebook_s1v2\build_ipynb_v2.py", line 1270, in <module>
+    main()
+  File "D:\misc\bench9_zcode\projects\2026-11_ru-terrorism\tasks\T26_notebook_s1v2\build_ipynb_v2.py", line 1248, in main
+    execute(nb)
+  File "D:\misc\bench9_zcode\projects\2026-11_ru-terrorism\tasks\T26_notebook_s1v2\build_ipynb_v2.py", line 1185, in execute
+    client.execute()
+  File "D:\misc\bench9_zcode\.venv\lib\site-packages\jupyter_core\utils\__init__.py", line 165, in wrapped
+    return loop.run_until_complete(inner)
+  File "C:\Users\bashusha\AppData\Local\Programs\Python\Python310\lib\asyncio\base_events.py", line 649, in run_until_complete
+    return future.result()
+  File "D:\misc\bench9_zcode\.venv\lib\site-packages\nbclient\client.py", line 693, in async_execute
+    async with self.async_setup_kernel(**kwargs):
+  File "C:\Users\bashusha\AppData\Local\Programs\Python\Python310\lib\contextlib.py", line 199, in __aenter__
+    return await anext(self.gen)
+  File "D:\misc\bench9_zcode\.venv\lib\site-packages\nbclient\client.py", line 651, in async_setup_kernel
+    await self.async_start_new_kernel_client()
+  File "D:\misc\bench9_zcode\.venv\lib\site-packages\nbclient\client.py", line 566, in async_start_new_kernel_client
+    await ensure_async(self.kc.wait_for_ready(timeout=self.startup_timeout))
+  File "D:\misc\bench9_zcode\.venv\lib\site-packages\jupyter_core\utils\__init__.py", line 214, in ensure_async
+    result = await obj
+  File "D:\misc\bench9_zcode\.venv\lib\site-packages\jupyter_client\client.py", line 207, in _async_wait_for_ready
+    raise RuntimeError(msg)
+RuntimeError: Kernel died before replying to kernel_info
+Exception ignored in atexit callback: <bound method run_sync.<locals>.wrapped of <nbclient.client.NotebookClient object at 0x000001257E28B9D0>>
+Traceback (most recent call last):
+  File "D:\misc\bench9_zcode\.venv\lib\site-packages\jupyter_core\utils\__init__.py", line 165, in wrapped
+    return loop.run_until_complete(inner)
+  File "C:\Users\bashusha\AppData\Local\Programs\Python\Python310\lib\asyncio\base_events.py", line 649, in run_until_complete
+    return future.result()
+  File "D:\misc\bench9_zcode\.venv\lib\site-packages\nbclient\client.py", line 504, in _async_cleanup_kernel
+    assert self.km is not None
+AssertionError: 
+

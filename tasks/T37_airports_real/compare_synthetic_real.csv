@@ -1,0 +1,8 @@
+﻿series;source;grid;min_seg_weeks;n_weeks;episodes;mean_starts_per_week;verdict;tau_week;tau_monday;level_before;level_after;ratio;dist_days_2024-08-01;dist_days_2026-05-30;logml_line;logml_hinge;logml_two_lines;logml_best;note
+synthetic_T32;"airport_closures.csv (synthetic; T32 pin)";sparse;4;197;3696;18.76;line;;;;18.76;;;;-830.62;-830.65;-831.24;-830.62;reproduced == T32 pinned verdict (line, logml -830.62)
+synthetic_contiguous;airport_closures.csv (synthetic);contiguous;4;250;3696;14.78;two_lines;2024W002;2024-01-08;4.58;21.59;4.71;206;873;-1030.47;-1030.50;-1030.21;-1030.21;robustness: zero-weeks kept
+real_primary;favt_telegram_restrictions.csv;contiguous;4;152;4567;30.05;two_lines;2026W010;2026-03-02;8.63;96.59;11.19;578;89;-724.42;-654.22;-651.74;-651.74;"primary: all valid starts, dedup (airport;iata;start_msk;minutes), margin=4"
+real_sparse;favt_telegram_restrictions.csv;sparse;4;113;4567;40.42;two_lines;2026W025;2026-06-15;21.97;116.73;5.31;683;16;-533.66;-507.17;-498.88;-498.88;T32-loader style (zero weeks dropped)
+real_no_modechange;favt_telegram_restrictions.csv;contiguous;4;152;4162;27.38;two_lines;2026W010;2026-03-02;7.46;89.30;11.97;578;89;-711.05;-635.39;-630.43;-630.43;robustness: mode_change starts excluded
+real_no_modechange_no_text;favt_telegram_restrictions.csv;contiguous;4;152;4115;27.07;two_lines;2026W010;2026-03-02;7.42;88.16;11.89;578;89;-708.24;-633.16;-627.84;-627.84;robustness: mode_change + free_text excluded
+real_margin6;favt_telegram_restrictions.csv;contiguous;4;152;4567;30.05;two_lines;2026W010;2026-03-02;8.63;96.59;11.19;578;89;-724.42;-654.22;-651.74;-651.74;robustness: min-segment 6 weeks

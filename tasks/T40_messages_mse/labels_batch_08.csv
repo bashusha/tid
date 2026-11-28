@@ -1,0 +1,51 @@
+sample_id;label;spec;underlying;mixed;unsure;geo;note
+S0351;other;0;;0;0;rf;lift; same text twice in a day (03:20 / 18:01) — separate episodes
+S0352;other;0;;0;0;rf;lift, template previous day
+S0353;alert;0;;0;0;rf;UAV danger (Gelendzhik); template previous day
+S0354;fact;0;;0;1;rf;UAV attacking Wildberries warehouse (Koledino), attack in progress
+S0355;alert;0;;0;0;rf;radar: AD work on UAV (Kozelsk); sim 0.84
+S0356;alert;0;;0;0;rf;radar: UAV fixation (Domodedovo); sim 0.75
+S0357;alert;1;;0;0;ua;Zelensky warns of possible massive strike in 48 h
+S0358;alert;0;;0;0;rf;radar: group fixations (Voskresensk/Kolomna)
+S0359;alert;0;;0;0;rf;UAV danger, Zaporozhye region RF
+S0360;alert;0;;0;0;rf;airports Domodedovo/Zhukovsky restrictions; ours first
+S0361;alert;0;;0;0;rf;radar: UAV fixation (Verkhovye); sim 0.82
+S0362;alert;0;;0;0;rf;radar: UAV fixation (Starokulatkinsky)
+S0363;other;0;;0;0;;
+S0364;alert;0;;0;0;rf;UAV danger Chelyabinsk; sim 0.81
+S0365;other;0;;0;0;rf;lift; sim 0.87 other region/day
+S0366;fact;0;;0;0;rf;Nizhnekamsk UAV attack: 75 injured, 13 dead
+S0367;alert;0;;0;0;rf;UAV danger from LNR, Rostov/Voronezh
+S0368;alert;0;;0;0;rf;radar: multiple fixations toward Kaluga region
+S0369;alert;0;;0;0;rf;radar: UAV fixations (Gribanovsky)
+S0370;other;0;;0;0;;
+S0371;other;0;;0;0;;
+S0372;alert;0;;0;1;rf;radar tag "safety measures" only, place names, no UAV word
+S0373;alert;0;;0;0;rf;radar: AD work on UAV (Krasnodar); sim 0.83
+S0374;alert;0;;0;0;rf;UAV alarm, Kherson region RF
+S0375;alert;0;;0;0;rf;radar: AD work on UAV (Novospassky)
+S0376;other;0;;0;0;;bridge queue, sim 0.78
+S0377;other;0;;0;0;;
+S0378;alert;0;;0;0;rf;UAV danger, Chonhar, Kherson region RF
+S0379;duplicate;0;alert;0;0;rf;copy of same channel 169858 (4.5 h earlier): UAV danger Aleksin
+S0380;alert;0;;0;0;rf;UAV danger, Kerch peninsula
+S0381;fact;0;;0;0;rf;shootdowns continue (Gelendzhik); sim 0.59
+S0382;alert;0;;0;0;rf;radar: UAV fixation Oryol district; template previous day
+S0383;alert;0;;0;0;rf;UAV alarm, DNR
+S0384;fact;0;;0;0;rf;UAV shootdown, Domodedovo
+S0385;alert;0;;0;0;rf;UAV alarm, Melitopol
+S0386;alert;0;;0;0;rf;radar: UAV fixations, Oryol region; sim 0.65
+S0387;alert;0;;0;0;rf;UAV danger Sochi; template previous day
+S0388;alert;0;;0;0;rf;plan "Kovior" introduced, UAV threat, 3 airports; sim 0.76
+S0389;alert;0;;0;0;rf;radar: fixations continue, Oryol region; sim 0.62
+S0390;alert;0;;0;0;rf;radar: AD work (Troitsky AO); template previous day
+S0391;alert;0;;0;0;rf;radar: more UAV flights toward you
+S0392;alert;0;;0;0;rf;radar: more fixations from sea, Crimea; ours first
+S0393;other;0;;0;0;;
+S0394;alert;0;;0;0;rf;radar: several UAV toward you (Serpukhov)
+S0395;alert;0;;0;0;rf;drone danger, list of districts
+S0396;alert;0;;0;0;rf;UAV, Kherson region RF
+S0397;alert;0;;0;0;rf;UAV alarm, Voronezh region
+S0398;alert;0;;0;0;rf;UAV danger + fixation, Lipetsk region
+S0399;alert;0;;0;0;rf;UAV alarm, LNR; sim 0.71
+S0400;alert;0;;0;0;rf;threat of repeated UAV attack, Belgorod MO

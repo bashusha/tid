@@ -1,0 +1,8 @@
+2026-11-28T21:47:14 T43 start; source=acled_russia_xlsx_2017-2026.csv md5=7aa477a47bf6444b8765d059df18a5f3
+2026-11-28T21:47:14 detector wxlib/breaks.py md5=3c5d4b0a552edf26c45a3128d2879c51
+2026-11-28T21:47:14 rows=15386 admin1=83 weeks=464 window=2017-12-30..2026-11-14
+2026-11-28T21:47:14 REL regions=79 events=54386
+2026-11-28T21:47:18 fitted=18 (sens>=50); main>=150: 6
+2026-11-28T21:47:18 main jumps=3 global_centers=0; sens jumps=11 global_centers=1
+2026-11-28T21:47:18 artifacts written: jumps_by_region.csv, jump_stats.json, REPORT.md
+2026-11-28T21:47:18 T43 done in 4.0 s

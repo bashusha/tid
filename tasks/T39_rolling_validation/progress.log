@@ -1,0 +1,105 @@
+[2026-11-28 20:46:26] T39 phase=rolling start (2026-11-28)
+[2026-11-28 20:46:26] input sync_weekly sha256=2b197cbaa3844c61b9b29cd528e1b6ce0dba1bec8f59ca1b4f2fc5232620fe9f md5=77c9f013fda55911f6a2396dbd82b0b3
+[2026-11-28 20:46:26] input base2_day  sha256=107b01b58ff84e093f43822c143872082ec0e14b22bcb0e90d0dfa0ad465eb88 md5=2129de4b1c12e0af88c2c40a63924a49
+[2026-11-28 20:46:26] pins OK
+[2026-11-28 20:46:26] rolling: 204 weeks, 35 origins (2024-01-01..2026-08-10), horizons [1, 4, 13, 52]
+[2026-11-28 20:46:26] rolling origin 1/35: 2024-01-01 (train 52 weeks, Poisson phi=3.97, NB alpha=0.616, trend sigma2=16.3)
+[2026-11-28 20:46:29] rolling origin 2/35: 2024-01-29 (train 56 weeks, Poisson phi=3.76, NB alpha=0.561, trend sigma2=16.7)
+[2026-11-28 20:46:31] rolling origin 3/35: 2024-02-26 (train 60 weeks, Poisson phi=3.86, NB alpha=0.545, trend sigma2=17.6)
+[2026-11-28 20:46:34] rolling origin 4/35: 2024-03-25 (train 64 weeks, Poisson phi=8.14, NB alpha=0.701, trend sigma2=47.2)
+[2026-11-28 20:46:37] rolling origin 5/35: 2024-04-22 (train 68 weeks, Poisson phi=8.70, NB alpha=0.738, trend sigma2=47.9)
+[2026-11-28 20:46:40] rolling origin 6/35: 2024-05-20 (train 72 weeks, Poisson phi=9.34, NB alpha=0.759, trend sigma2=50.8)
+[2026-11-28 20:46:43] rolling origin 7/35: 2024-06-17 (train 76 weeks, Poisson phi=10.05, NB alpha=0.782, trend sigma2=53.8)
+[2026-11-28 20:46:46] rolling origin 8/35: 2024-07-15 (train 80 weeks, Poisson phi=10.73, NB alpha=0.807, trend sigma2=54.6)
+[2026-11-28 20:46:48] rolling origin 9/35: 2024-08-12 (train 84 weeks, Poisson phi=11.23, NB alpha=0.798, trend sigma2=69.8)
+[2026-11-28 20:46:51] rolling origin 10/35: 2024-09-09 (train 88 weeks, Poisson phi=11.01, NB alpha=0.755, trend sigma2=96.0)
+[2026-11-28 20:46:54] rolling origin 11/35: 2024-10-07 (train 92 weeks, Poisson phi=10.84, NB alpha=0.716, trend sigma2=117.0)
+[2026-11-28 20:46:57] rolling origin 12/35: 2024-11-04 (train 96 weeks, Poisson phi=10.53, NB alpha=0.678, trend sigma2=123.6)
+[2026-11-28 20:47:00] rolling origin 13/35: 2024-12-02 (train 100 weeks, Poisson phi=10.28, NB alpha=0.644, trend sigma2=132.6)
+[2026-11-28 20:47:04] rolling origin 14/35: 2024-12-30 (train 104 weeks, Poisson phi=10.05, NB alpha=0.613, trend sigma2=141.8)
+[2026-11-28 20:47:07] rolling origin 15/35: 2025-01-27 (train 108 weeks, Poisson phi=9.87, NB alpha=0.584, trend sigma2=149.7)
+[2026-11-28 20:47:09] rolling origin 16/35: 2025-02-24 (train 112 weeks, Poisson phi=9.66, NB alpha=0.557, trend sigma2=152.8)
+[2026-11-28 20:47:12] rolling origin 17/35: 2025-03-24 (train 116 weeks, Poisson phi=9.52, NB alpha=0.533, trend sigma2=157.9)
+[2026-11-28 20:47:15] rolling origin 18/35: 2025-04-21 (train 120 weeks, Poisson phi=9.33, NB alpha=0.510, trend sigma2=158.9)
+[2026-11-28 20:47:18] rolling origin 19/35: 2025-05-19 (train 124 weeks, Poisson phi=9.13, NB alpha=0.488, trend sigma2=161.6)
+[2026-11-28 20:47:21] rolling origin 20/35: 2025-06-16 (train 128 weeks, Poisson phi=9.19, NB alpha=0.470, trend sigma2=176.8)
+[2026-11-28 20:47:24] rolling origin 21/35: 2025-07-14 (train 132 weeks, Poisson phi=8.95, NB alpha=0.450, trend sigma2=178.5)
+[2026-11-28 20:47:26] rolling origin 22/35: 2025-08-11 (train 136 weeks, Poisson phi=9.31, NB alpha=0.437, trend sigma2=212.3)
+[2026-11-28 20:47:29] rolling origin 23/35: 2025-09-08 (train 140 weeks, Poisson phi=9.14, NB alpha=0.420, trend sigma2=208.7)
+[2026-11-28 20:47:32] rolling origin 24/35: 2025-10-06 (train 144 weeks, Poisson phi=9.00, NB alpha=0.404, trend sigma2=211.3)
+[2026-11-28 20:47:35] rolling origin 25/35: 2025-11-03 (train 148 weeks, Poisson phi=8.82, NB alpha=0.389, trend sigma2=207.1)
+[2026-11-28 20:47:38] rolling origin 26/35: 2025-12-01 (train 152 weeks, Poisson phi=8.62, NB alpha=0.374, trend sigma2=204.4)
+[2026-11-28 20:47:41] rolling origin 27/35: 2025-12-29 (train 156 weeks, Poisson phi=8.56, NB alpha=0.361, trend sigma2=209.2)
+[2026-11-28 20:47:42] rolling origin 28/35: 2026-01-26 (train 160 weeks, Poisson phi=8.56, NB alpha=0.350, trend sigma2=216.8)
+[2026-11-28 20:47:43] rolling origin 29/35: 2026-02-23 (train 164 weeks, Poisson phi=8.57, NB alpha=0.339, trend sigma2=224.0)
+[2026-11-28 20:47:44] rolling origin 30/35: 2026-03-23 (train 168 weeks, Poisson phi=9.11, NB alpha=0.335, trend sigma2=251.2)
+[2026-11-28 20:47:45] rolling origin 31/35: 2026-04-20 (train 172 weeks, Poisson phi=9.17, NB alpha=0.326, trend sigma2=279.7)
+[2026-11-28 20:47:46] rolling origin 32/35: 2026-05-18 (train 176 weeks, Poisson phi=9.76, NB alpha=0.323, trend sigma2=332.5)
+[2026-11-28 20:47:47] rolling origin 33/35: 2026-06-15 (train 180 weeks, Poisson phi=10.31, NB alpha=0.318, trend sigma2=396.1)
+[2026-11-28 20:47:48] rolling origin 34/35: 2026-07-13 (train 184 weeks, Poisson phi=10.13, NB alpha=0.307, trend sigma2=401.2)
+[2026-11-28 20:47:49] rolling origin 35/35: 2026-08-10 (train 188 weeks, Poisson phi=10.08, NB alpha=0.297, trend sigma2=438.4)
+[2026-11-28 20:47:50] rolling: summary -> D:\misc\bench9_zcode\projects\2026-11_ru-terrorism\tasks\T39_rolling_validation\lor_summary.csv
+[2026-11-28 20:47:50] rolling: done -> D:\misc\bench9_zcode\projects\2026-11_ru-terrorism\tasks\T39_rolling_validation\rolling_origin.csv
+[2026-11-28 20:47:50] T39 phase=rolling done
+[2026-11-28 20:47:59] T39 phase=lor start (2026-11-28)
+[2026-11-28 20:47:59] input sync_weekly sha256=2b197cbaa3844c61b9b29cd528e1b6ce0dba1bec8f59ca1b4f2fc5232620fe9f md5=77c9f013fda55911f6a2396dbd82b0b3
+[2026-11-28 20:47:59] input base2_day  sha256=107b01b58ff84e093f43822c143872082ec0e14b22bcb0e90d0dfa0ad465eb88 md5=2129de4b1c12e0af88c2c40a63924a49
+[2026-11-28 20:47:59] pins OK
+[2026-11-28 20:47:59] LOR: 36 territories, top5=5, small w<0.5=10; variants record/grid
+[2026-11-28 20:47:59] LOR record 2024: train rows=356
+[2026-11-28 20:48:15] T39 phase=lor start (2026-11-28)
+[2026-11-28 20:48:15] input sync_weekly sha256=2b197cbaa3844c61b9b29cd528e1b6ce0dba1bec8f59ca1b4f2fc5232620fe9f md5=77c9f013fda55911f6a2396dbd82b0b3
+[2026-11-28 20:48:15] input base2_day  sha256=107b01b58ff84e093f43822c143872082ec0e14b22bcb0e90d0dfa0ad465eb88 md5=2129de4b1c12e0af88c2c40a63924a49
+[2026-11-28 20:48:15] pins OK
+[2026-11-28 20:48:15] LOR: 36 territories, top5=5, small w<0.5=10; variants record/grid
+[2026-11-28 20:48:15] LOR record 2024: train rows=356
+[2026-11-28 20:49:06] LOR record 2025: train rows=1460
+[2026-11-28 20:49:11] LOR grid 2024: train rows=13104
+[2026-11-28 20:49:15] LOR grid 2025: train rows=26280
+[2026-11-28 20:49:21] LOR: done -> D:\misc\bench9_zcode\projects\2026-11_ru-terrorism\tasks\T39_rolling_validation\lor_region.csv (144 rows)
+[2026-11-28 20:49:21] T39 phase=lor done
+[2026-11-28 20:49:24] T39 phase=sbc start (2026-11-28)
+[2026-11-28 20:49:24] input sync_weekly sha256=2b197cbaa3844c61b9b29cd528e1b6ce0dba1bec8f59ca1b4f2fc5232620fe9f md5=77c9f013fda55911f6a2396dbd82b0b3
+[2026-11-28 20:49:24] input base2_day  sha256=107b01b58ff84e093f43822c143872082ec0e14b22bcb0e90d0dfa0ad465eb88 md5=2129de4b1c12e0af88c2c40a63924a49
+[2026-11-28 20:49:24] pins OK
+[2026-11-28 20:49:24] SBC: n=204 weeks, true beta=['2.0794', '1.6094', '0.6931'], true alpha=0.5; 100 NB2 + 100 Poisson
+[2026-11-28 20:49:28] SBC nb2: alpha mean=0.49382 sd=0.05752; PIT KS D=0.0775 p=0.568; alpha-rank KS p=0.253
+[2026-11-28 20:49:32] SBC poisson: alpha mean=0.00082 sd=0.00117; PIT KS D=0.1168 p=0.121; alpha-rank KS p=0.000
+[2026-11-28 20:49:32] SBC: done -> D:\misc\bench9_zcode\projects\2026-11_ru-terrorism\tasks\T39_rolling_validation\sbc.json
+[2026-11-28 20:49:32] T39 phase=sbc done
+[2026-11-28 20:50:03] T39 phase=report start (2026-11-28)
+[2026-11-28 20:50:03] input sync_weekly sha256=2b197cbaa3844c61b9b29cd528e1b6ce0dba1bec8f59ca1b4f2fc5232620fe9f md5=77c9f013fda55911f6a2396dbd82b0b3
+[2026-11-28 20:50:03] input base2_day  sha256=107b01b58ff84e093f43822c143872082ec0e14b22bcb0e90d0dfa0ad465eb88 md5=2129de4b1c12e0af88c2c40a63924a49
+[2026-11-28 20:50:03] pins OK
+[2026-11-28 20:50:03] input sync_weekly sha256=2b197cbaa3844c61b9b29cd528e1b6ce0dba1bec8f59ca1b4f2fc5232620fe9f md5=77c9f013fda55911f6a2396dbd82b0b3
+[2026-11-28 20:50:03] input base2_day  sha256=107b01b58ff84e093f43822c143872082ec0e14b22bcb0e90d0dfa0ad465eb88 md5=2129de4b1c12e0af88c2c40a63924a49
+[2026-11-28 20:50:03] pins OK
+[2026-11-28 20:50:03] report: done -> D:\misc\bench9_zcode\projects\2026-11_ru-terrorism\tasks\T39_rolling_validation\REPORT.md
+[2026-11-28 20:50:03] T39 phase=report done
+[2026-11-28 20:50:05] T39 phase=check start (2026-11-28)
+[2026-11-28 20:50:05] input sync_weekly sha256=2b197cbaa3844c61b9b29cd528e1b6ce0dba1bec8f59ca1b4f2fc5232620fe9f md5=77c9f013fda55911f6a2396dbd82b0b3
+[2026-11-28 20:50:05] input base2_day  sha256=107b01b58ff84e093f43822c143872082ec0e14b22bcb0e90d0dfa0ad465eb88 md5=2129de4b1c12e0af88c2c40a63924a49
+[2026-11-28 20:50:05] pins OK
+[2026-11-28 20:50:05] input sync_weekly sha256=2b197cbaa3844c61b9b29cd528e1b6ce0dba1bec8f59ca1b4f2fc5232620fe9f md5=77c9f013fda55911f6a2396dbd82b0b3
+[2026-11-28 20:50:05] input base2_day  sha256=107b01b58ff84e093f43822c143872082ec0e14b22bcb0e90d0dfa0ad465eb88 md5=2129de4b1c12e0af88c2c40a63924a49
+[2026-11-28 20:50:05] pins OK
+[2026-11-28 20:50:05] check OK: rolling=524 (expected 524), lor=144, sbc reps=100/100, pit in [0,1], cells=524
+[2026-11-28 20:50:05] T39 phase=check done
+[2026-11-28 20:51:23] T39 phase=report start (2026-11-28)
+[2026-11-28 20:51:23] input sync_weekly sha256=2b197cbaa3844c61b9b29cd528e1b6ce0dba1bec8f59ca1b4f2fc5232620fe9f md5=77c9f013fda55911f6a2396dbd82b0b3
+[2026-11-28 20:51:23] input base2_day  sha256=107b01b58ff84e093f43822c143872082ec0e14b22bcb0e90d0dfa0ad465eb88 md5=2129de4b1c12e0af88c2c40a63924a49
+[2026-11-28 20:51:23] pins OK
+[2026-11-28 20:51:23] input sync_weekly sha256=2b197cbaa3844c61b9b29cd528e1b6ce0dba1bec8f59ca1b4f2fc5232620fe9f md5=77c9f013fda55911f6a2396dbd82b0b3
+[2026-11-28 20:51:23] input base2_day  sha256=107b01b58ff84e093f43822c143872082ec0e14b22bcb0e90d0dfa0ad465eb88 md5=2129de4b1c12e0af88c2c40a63924a49
+[2026-11-28 20:51:23] pins OK
+[2026-11-28 20:51:23] report: done -> D:\misc\bench9_zcode\projects\2026-11_ru-terrorism\tasks\T39_rolling_validation\REPORT.md
+[2026-11-28 20:51:23] T39 phase=report done
+[2026-11-28 20:51:30] T39 phase=check start (2026-11-28)
+[2026-11-28 20:51:30] input sync_weekly sha256=2b197cbaa3844c61b9b29cd528e1b6ce0dba1bec8f59ca1b4f2fc5232620fe9f md5=77c9f013fda55911f6a2396dbd82b0b3
+[2026-11-28 20:51:30] input base2_day  sha256=107b01b58ff84e093f43822c143872082ec0e14b22bcb0e90d0dfa0ad465eb88 md5=2129de4b1c12e0af88c2c40a63924a49
+[2026-11-28 20:51:30] pins OK
+[2026-11-28 20:51:30] input sync_weekly sha256=2b197cbaa3844c61b9b29cd528e1b6ce0dba1bec8f59ca1b4f2fc5232620fe9f md5=77c9f013fda55911f6a2396dbd82b0b3
+[2026-11-28 20:51:30] input base2_day  sha256=107b01b58ff84e093f43822c143872082ec0e14b22bcb0e90d0dfa0ad465eb88 md5=2129de4b1c12e0af88c2c40a63924a49
+[2026-11-28 20:51:30] pins OK
+[2026-11-28 20:51:30] check OK: rolling=524 (expected 524), lor=144, sbc reps=100/100, pit in [0,1], cells=524
+[2026-11-28 20:51:30] T39 phase=check done

@@ -1,0 +1,24 @@
+T37 airports real — run 2026-11-28 16:47:27
+[2026-11-28 16:47:27] stage1 pins+hashes
+[2026-11-28 16:47:27] pins OK: favt 4891 rows 2023-12-19..2026-11-14; history 484/p7 76/p90 1198; p90 range 2026-08-31..2026-11-14; p7 range 2026-11-07..2026-11-14; caica files=21
+[2026-11-28 16:47:27] stage2 favt series
+[2026-11-28 16:47:27] favt: rows=4891 valid_start_rows=4573 removal_only=318 dedup_starts=4567 dups_valid=6 ro_dup_extras=280 ro_max_cluster=24 ongoing_rows=354 ongoing_starts=354 airports=57 (+34 starts w/o attribution)
+[2026-11-28 16:47:27] stage3 detection
+[2026-11-28 16:47:27] detect primary: verdict=two_lines tau=2026W010 logml=-651.74 (line -724.42 hinge -654.22 two_lines -651.74)
+[2026-11-28 16:47:27] detect primary_m6: verdict=two_lines tau=2026W010 logml=-651.74 (line -724.42 hinge -654.22 two_lines -651.74)
+[2026-11-28 16:47:27] detect sparse: verdict=two_lines tau=2026W025 logml=-498.88 (line -533.66 hinge -507.17 two_lines -498.88)
+[2026-11-28 16:47:27] detect no_modechange: verdict=two_lines tau=2026W010 logml=-630.43 (line -711.05 hinge -635.39 two_lines -630.43)
+[2026-11-28 16:47:27] detect no_modechange_no_text: verdict=two_lines tau=2026W010 logml=-627.84 (line -708.24 hinge -633.16 two_lines -627.84)
+[2026-11-28 16:47:27] stage4 synthetic T32 repro
+[2026-11-28 16:47:28] synthetic repro OK: sparse n=197 eps=3696 mean=18.76 line logml=-830.62 == T32 pin
+[2026-11-28 16:47:28] stage5 history control
+[2026-11-28 16:47:28] history: union_rows=1758 distinct=1198 dup_extras=560 ongoing=0 nesting={'p90>=history': True, 'p90>=p7': True, 'history>=p7': True} tel_window=1229 matched=1150 coverage=0.936 tel_only=79 site_only=48
+[2026-11-28 16:47:28] stage6 caica structure
+[2026-11-28 16:47:28] caica: files=21 charsets=['windows-1251'] tr=0 airport_mentions=658 notam=2806
+[2026-11-28 16:47:28] stage7 dup examples
+[2026-11-28 16:47:28] artifact airports_episode_rate_real.csv: 152 weeks 2023W051..2026W046 (zeros kept)
+[2026-11-28 16:47:28] stage8 compare csv
+[2026-11-28 16:47:28] artifact compare_synthetic_real.csv: 7 rows
+[2026-11-28 16:47:28] stage9 report
+[2026-11-28 16:47:28] REPORT.md written (185 lines)
+[2026-11-28 16:47:28] T37 DONE

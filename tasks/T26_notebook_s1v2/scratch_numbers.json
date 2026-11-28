@@ -1,0 +1,166 @@
+{
+ "aggregates_sha256": "2f5b119c426fe3dea72431e62c9c54b4ff882456eeeb44b21c3cb2d91eac098c",
+ "pins": {
+  "base_day_events": 9159,
+  "base_day_rows": 3262,
+  "base_day_terr": 28,
+  "iso_weeks": 157,
+  "layer_day_rows": 11914,
+  "layer_day_events": 34955,
+  "radar_events": 25593,
+  "independent_events": 203,
+  "official_events": 9159,
+  "federal_events": 6
+ },
+ "regime": {
+  "before_events": 4943,
+  "before_days": 1194,
+  "after_events": 4216,
+  "after_days": 182,
+  "before_mean": 4.14,
+  "after_mean": 23.165,
+  "before26_events": 1175,
+  "before26_days": 149,
+  "after26_events": 4216,
+  "after26_days": 182,
+  "before26_mean": 7.886,
+  "after26_mean": 23.165,
+  "ratio26": 2.94,
+  "before12_events": 2535,
+  "before12_days": 363,
+  "before12_mean": 6.983,
+  "ratio12": 3.32
+ },
+ "types": {
+  "бпла": 5644,
+  "ракетная": 3485,
+  "эвакуация": 22,
+  "минирование": 5,
+  "перекрытие": 3
+ },
+ "layers": {
+  "official_base": 9159,
+  "radar": 25593,
+  "independent": 203
+ },
+ "daily_domain": [
+  "2023-02-21",
+  "2026-11-27"
+ ],
+ "daily_nonzero_days": 970,
+ "R5_windows": {
+  "до 2024-08": {
+   "from": "2023-02-21",
+   "to": "2024-07-31",
+   "events": 265,
+   "days": 527,
+   "mean": 0.503
+  },
+  "2024-08..2026-05-29": {
+   "from": "2024-08-01",
+   "to": "2026-05-29",
+   "events": 4678,
+   "days": 667,
+   "mean": 7.013
+  },
+  "с 2026-05-30": {
+   "from": "2026-05-30",
+   "to": "2026-11-27",
+   "events": 4216,
+   "days": 182,
+   "mean": 23.165
+  }
+ },
+ "crimea": 216,
+ "sevastopol": 13,
+ "crimea_plus_sev": 229,
+ "n_territories": 28,
+ "moscow_events": 3,
+ "mo_events": 2,
+ "R6_channels": {
+  "mchs_mo": {
+   "detected_msgs": 74,
+   "danger": 73,
+   "lift": 1,
+   "raw_rows": 5538
+  },
+  "mos_sobyanin": {
+   "detected_msgs": 6,
+   "danger": 2,
+   "lift": 4,
+   "raw_rows": 6257
+  },
+  "mchs_official": {
+   "detected_msgs": 109,
+   "danger": 103,
+   "lift": 6,
+   "raw_rows": 16063
+  },
+  "radar_moscoww": {
+   "detected_msgs": 2415,
+   "danger": 1864,
+   "lift": 551,
+   "raw_rows": 10127
+  },
+  "Radar_Moscow_99": {
+   "detected_msgs": 1368,
+   "danger": 606,
+   "lift": 762,
+   "raw_rows": 4978
+  }
+ },
+ "R6_danger_examples": {
+  "mchs_mo": [
+   "🔔Безопасные каникулы: чек-лист для тебя и твоего ребенка\n\nКаникулы - отдых для детей, но не для родителей. В это время нельзя терять бдительность и контроль над",
+   "🔥 Опасности, связанные с использованием бытового газа.\n\n✅ Утечка газа:\n\n🔺 Утечка газа является серьезной опасностью, поскольку используемый в бытовых условиях г",
+   "☎️МЧС: 105 лет со дня образования войск радиационной, химической и биологической защиты\n\n13 ноября отмечается День войск радиационной, химической и биологическо"
+  ],
+  "mos_sobyanin": [
+   "Оперативным штабом Москвы принято решение о повышении оперативности и достоверности информирования населения города Москвы об угрозах, включая беспилотную и рак",
+   "Мэр Москвы Сергей Собянин pinned «Оперативным штабом Москвы принято решение о повышении оперативности и достоверности информирования населения города Москвы об "
+  ]
+ },
+ "chain_rows": 27,
+ "chain_S1_all_messages": "84191",
+ "chain_S2_all_events": "44830",
+ "chain_S5v2_official": "8886",
+ "chain_S5v2_official_terr": "29",
+ "types_from_base_week": {
+  "ракетная": 3485,
+  "бпла": 5644,
+  "минирование": 5,
+  "эвакуация": 22,
+  "перекрытие": 3
+ },
+ "layers_from_layer_day": {
+  "independent": 203,
+  "official_base": 9159,
+  "radar": 25593
+ },
+ "top_months": [
+  [
+   "2026-08",
+   864
+  ],
+  [
+   "2026-07",
+   840
+  ],
+  [
+   "2026-10",
+   765
+  ],
+  [
+   "2026-06",
+   651
+  ],
+  [
+   "2026-09",
+   588
+  ],
+  [
+   "2026-11",
+   478
+  ]
+ ]
+}

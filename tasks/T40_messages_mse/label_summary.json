@@ -1,0 +1,264 @@
+{
+ "n": 400,
+ "by_year": {
+  "2023": {
+   "n": 100,
+   "counts": {
+    "fact": 7,
+    "alert": 0,
+    "other": 83,
+    "duplicate": 10
+   },
+   "share": {
+    "fact": 0.07,
+    "alert": 0.0,
+    "other": 0.83,
+    "duplicate": 0.1
+   },
+   "wilson95": {
+    "fact": [
+     0.0343188243640641,
+     0.13749671006529754
+    ],
+    "alert": [
+     0.0,
+     0.03699480747600191
+    ],
+    "other": [
+     0.7445181876635703,
+     0.8910652394022684
+    ],
+    "duplicate": [
+     0.05522854161313613,
+     0.1743673043676654
+    ]
+   },
+   "resolved_counts": {
+    "alert": 0,
+    "fact": 9,
+    "other": 91
+   },
+   "resolved_share": {
+    "alert": 0.0,
+    "fact": 0.09,
+    "other": 0.91
+   },
+   "rf_alert": 0,
+   "rf_fact": 4,
+   "alert_or_fact_excl_dup": 9
+  },
+  "2024": {
+   "n": 100,
+   "counts": {
+    "fact": 6,
+    "alert": 1,
+    "other": 84,
+    "duplicate": 9
+   },
+   "share": {
+    "fact": 0.06,
+    "alert": 0.01,
+    "other": 0.84,
+    "duplicate": 0.09
+   },
+   "wilson95": {
+    "fact": [
+     0.027785745266656618,
+     0.12476968531222504
+    ],
+    "alert": [
+     0.0017673865655472639,
+     0.05448752476093461
+    ],
+    "other": [
+     0.7557955544110558,
+     0.8990479765052628
+    ],
+    "duplicate": [
+     0.048071995163884884,
+     0.16226374696643667
+    ]
+   },
+   "resolved_counts": {
+    "alert": 2,
+    "fact": 8,
+    "other": 90
+   },
+   "resolved_share": {
+    "alert": 0.02,
+    "fact": 0.08,
+    "other": 0.9
+   },
+   "rf_alert": 1,
+   "rf_fact": 6,
+   "alert_or_fact_excl_dup": 10
+  },
+  "2025": {
+   "n": 100,
+   "counts": {
+    "fact": 13,
+    "alert": 16,
+    "other": 65,
+    "duplicate": 6
+   },
+   "share": {
+    "fact": 0.13,
+    "alert": 0.16,
+    "other": 0.65,
+    "duplicate": 0.06
+   },
+   "wilson95": {
+    "fact": [
+     0.07757093858414264,
+     0.2098052189480988
+    ],
+    "alert": [
+     0.10095202349473717,
+     0.24420444558894416
+    ],
+    "other": [
+     0.5525426042919797,
+     0.7363589534652198
+    ],
+    "duplicate": [
+     0.027785745266656618,
+     0.12476968531222504
+    ]
+   },
+   "resolved_counts": {
+    "alert": 16,
+    "fact": 16,
+    "other": 68
+   },
+   "resolved_share": {
+    "alert": 0.16,
+    "fact": 0.16,
+    "other": 0.68
+   },
+   "rf_alert": 16,
+   "rf_fact": 11,
+   "alert_or_fact_excl_dup": 32
+  },
+  "2026": {
+   "n": 100,
+   "counts": {
+    "fact": 11,
+    "alert": 59,
+    "other": 24,
+    "duplicate": 6
+   },
+   "share": {
+    "fact": 0.11,
+    "alert": 0.59,
+    "other": 0.24,
+    "duplicate": 0.06
+   },
+   "wilson95": {
+    "fact": [
+     0.06254131955225124,
+     0.18631463027903025
+    ],
+    "alert": [
+     0.4920125056109662,
+     0.6813284290433533
+    ],
+    "other": [
+     0.16691211265459965,
+     0.3323251872329213
+    ],
+    "duplicate": [
+     0.027785745266656618,
+     0.12476968531222504
+    ]
+   },
+   "resolved_counts": {
+    "alert": 64,
+    "fact": 11,
+    "other": 25
+   },
+   "resolved_share": {
+    "alert": 0.64,
+    "fact": 0.11,
+    "other": 0.25
+   },
+   "rf_alert": 58,
+   "rf_fact": 10,
+   "alert_or_fact_excl_dup": 75
+  }
+ },
+ "trend_alert": {
+  "counts": [
+   0,
+   1,
+   16,
+   59
+  ],
+  "z": 10.943769088908311,
+  "p": 7.117794769897281e-28
+ },
+ "trend_fact": {
+  "counts": [
+   7,
+   6,
+   13,
+   11
+  ],
+  "z": 1.4663728799240308,
+  "p": 0.1425467305143106
+ },
+ "trend_duplicate": {
+  "counts": [
+   10,
+   9,
+   6,
+   6
+  ],
+  "z": -1.2544178421634484,
+  "p": 0.20969017073726529
+ },
+ "manual_vs_detector": {
+  "alert_det_danger": 20,
+  "alert_det_not_danger": 56,
+  "fact_det_fact": 13,
+  "fact_det_not_fact": 24,
+  "det_danger_other": 3,
+  "det_fact_other": 0
+ },
+ "by_status": {
+  "independent_media": {
+   "n": 72,
+   "alert": 2,
+   "fact": 17,
+   "duplicate": 4,
+   "other": 49
+  },
+  "insurance": {
+   "n": 7,
+   "alert": 0,
+   "fact": 0,
+   "duplicate": 0,
+   "other": 7
+  },
+  "official_gov": {
+   "n": 138,
+   "alert": 3,
+   "fact": 14,
+   "duplicate": 7,
+   "other": 114
+  },
+  "official_mchs": {
+   "n": 94,
+   "alert": 2,
+   "fact": 0,
+   "duplicate": 15,
+   "other": 77
+  },
+  "radar_private": {
+   "n": 89,
+   "alert": 69,
+   "fact": 6,
+   "duplicate": 5,
+   "other": 9
+  }
+ }
+}

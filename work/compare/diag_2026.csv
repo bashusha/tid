@@ -1,0 +1,10 @@
+model;variant;predicted;actual;pit;crps;q05;q95
+poisson;A_forecast;4340.1;9369;1.0000;4985.2;4209.0;4473.0
+nb;A_forecast;4374.6;9369;1.0000;4938.2;4201.0;4545.0
+hier;A_forecast;5338.9;9369;1.0000;3971.6;5163.0;5517.0
+markov;A_forecast;2877.7;9405;1.0000;6014.5;1302.9;4201.0
+hawkes;A_forecast;3923.6;9369;0.9775;4446.2;1312.9;7968.2
+trends;A_forecast;5798.7;9405;1.0000;3550.9;5630.1;5959.9
+poisson;B_posthoc;8079.5;9369;;;;
+nb;B_posthoc;8079.5;9369;0.6706;1755.1;1238.0;19841.2
+trends;B_posthoc;9258.3;9405;;;;

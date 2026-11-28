@@ -1,0 +1,51 @@
+sample_id;label;spec;underlying;mixed;unsure;geo;note
+S0051;other;0;;0;0;;
+S0052;other;0;;0;0;;
+S0053;other;0;;0;0;;same text as govvrn36 11996 but ours FIRST (14:07:38 vs 14:07:50)
+S0054;duplicate;0;other;0;0;;copy of mchs_official 10049 (03:31)
+S0055;duplicate;0;other;0;0;;copy of mchs_official 10104 (03:03)
+S0056;other;0;;0;0;;
+S0057;duplicate;0;other;0;0;;copy of mchs_official 10315 (20:47)
+S0058;other;0;;0;0;;
+S0059;other;0;;0;0;;
+S0060;other;0;;0;0;;warehouse fire; ours first, mchs_mo copy is later
+S0061;other;0;;0;0;;wildfire hazard (excluded contour)
+S0062;fact;0;;0;0;rf;reported explosions near Bryansk TV tower
+S0063;other;0;;0;0;;
+S0064;other;0;;0;0;;
+S0065;other;0;;0;0;;
+S0066;other;0;;0;0;;
+S0067;other;0;;0;0;;
+S0068;other;0;;0;0;;
+S0069;other;0;;0;0;;insurance humour
+S0070;duplicate;0;fact;0;0;ua;sim 0.93 with astrapress 37894 (12 h earlier), toll updated to 7
+S0071;fact;0;;0;0;rf;condition of victim of Maksimovka shelling
+S0072;other;0;;0;0;;same text repeated NEXT day; ours first
+S0073;other;0;;0;0;;
+S0074;other;0;;0;0;;
+S0075;fact;0;;0;0;other;IDF strike on Aleppo/Damascus airports
+S0076;other;0;;0;0;;
+S0077;other;0;;0;0;;
+S0078;other;0;;0;0;;
+S0079;other;0;;0;0;;
+S0080;other;0;;0;0;;
+S0081;other;0;;0;0;;
+S0082;duplicate;0;other;0;0;;copy of mchs_official 13081 (00:17)
+S0083;other;0;;0;0;;housing for displaced, administrative
+S0084;other;0;;0;0;;
+S0085;other;0;;0;0;;
+S0086;other;0;;0;0;;
+S0087;other;0;;0;0;;
+S0088;other;0;;0;0;;
+S0089;other;0;;0;0;;
+S0090;other;0;;0;0;;
+S0091;other;0;;0;0;;sim 0.71 only (fire update)
+S0092;other;0;;0;0;;
+S0093;other;0;;0;0;;
+S0094;other;0;;0;0;;
+S0095;duplicate;0;other;0;0;;copy of mchs_official 14309 (17:36)
+S0096;duplicate;0;other;0;0;;copy of Yuri_Slusar 1007 (44 s earlier)
+S0097;other;0;;0;0;;
+S0098;other;0;;0;0;;
+S0099;other;0;;0;0;;
+S0100;other;0;;0;0;;

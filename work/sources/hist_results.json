@@ -1,0 +1,83 @@
+{
+ "acled_xlsx": {
+  "window": [
+   "2017-12-30",
+   "2026-11-14"
+  ],
+  "n": 464,
+  "sum": 54386,
+  "structures": [
+   {
+    "structure": "two_lines",
+    "logml": -2579.22,
+    "weight": 0.988,
+    "tau": "2024-03-09"
+   },
+   {
+    "structure": "hinge",
+    "logml": -2585.91,
+    "weight": 0.012,
+    "tau": "2022-11-19"
+   },
+   {
+    "structure": "line",
+    "logml": -2821.81,
+    "weight": 0.0,
+    "tau": null
+   }
+  ]
+ },
+ "gdelt": {
+  "window": [
+   "1989-01",
+   "2025-12"
+  ],
+  "n": 444,
+  "sum": 5157,
+  "top_adm1": [
+   [
+    "Chechnya republic",
+    1971
+   ],
+   [
+    "Dagestan republic",
+    893
+   ],
+   [
+    "Kursk oblast",
+    851
+   ]
+  ],
+  "structures": [
+   {
+    "structure": "two_lines",
+    "logml": -1758.02,
+    "weight": 1.0,
+    "tau": "2024-08"
+   },
+   {
+    "structure": "hinge",
+    "logml": -1818.66,
+    "weight": 0.0,
+    "tau": "2022-12"
+   },
+   {
+    "structure": "line",
+    "logml": -1885.1,
+    "weight": 0.0,
+    "tau": null
+   }
+  ]
+ },
+ "gtd": {
+  "window": [
+   1992,
+   2020
+  ],
+  "sum": 2242,
+  "peak": [
+   2010,
+   251
+  ]
+ }
+}

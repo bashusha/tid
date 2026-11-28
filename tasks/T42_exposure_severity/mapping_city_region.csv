@@ -1,0 +1,267 @@
+﻿source;key;value;status;note
+airport;AER;Краснодарский край;mapped;iata AER -> Сочи
+airport;ASF;Астраханская область;mapped;iata ASF -> Астрахань
+airport;CEE;Вологодская область;mapped;iata CEE -> Череповец
+airport;CEK;Челябинская область;mapped;iata CEK -> Челябинск
+airport;CSY;Чувашская Республика;mapped;iata CSY -> Чебоксары
+airport;DME;Москва;mapped;iata DME -> Москва
+airport;GDZ;Краснодарский край;mapped;iata GDZ -> Геленджик
+airport;GOJ;Нижегородская область;mapped;iata GOJ -> Нижний Новгород
+airport;GRV;Чеченская Республика;mapped;iata GRV -> Грозный
+airport;GSV;Саратовская область;mapped;iata GSV -> Саратов
+airport;HMA;Ханты-Мансийский автономный округ — Югра;mapped;iata HMA -> Ханты-Мансийск
+airport;IAR;Ярославская область;mapped;iata IAR -> Ярославль
+airport;IJK;Удмуртская Республика;mapped;iata IJK -> Ижевск
+airport;IWA;Ивановская область;mapped;iata IWA -> Иваново
+airport;KGP;Ханты-Мансийский автономный округ — Югра;mapped;iata KGP -> Когалым
+airport;KLF;Калужская область;mapped;iata KLF -> Калуга
+airport;KMW;Костромская область;mapped;iata KMW -> Кострома
+airport;KRO;Курганская область;mapped;iata KRO -> Курган
+airport;KRR;Краснодарский край;mapped;iata KRR -> Краснодар
+airport;KSZ;Архангельская область;mapped;iata KSZ -> Котлас
+airport;KUF;Самарская область;mapped;iata KUF -> Самара
+airport;KVK;Мурманская область;mapped;iata KVK -> Апатиты
+airport;KVX;Кировская область;mapped;iata KVX -> Киров
+airport;KZN;Республика Татарстан;mapped;iata KZN -> Казань
+airport;LED;Санкт-Петербург;mapped;iata LED -> Санкт-Петербург
+airport;MCX;Республика Дагестан;mapped;iata MCX -> Махачкала
+airport;MMK;Мурманская область;mapped;iata MMK -> Мурманск
+airport;MQF;Челябинская область;mapped;iata MQF -> Магнитогорск
+airport;NBC;Республика Татарстан;mapped;iata NBC -> Нижнекамск
+airport;NUX;Ямало-Ненецкий автономный округ;mapped;iata NUX -> Новый Уренгой
+airport;NYA;Ханты-Мансийский автономный округ — Югра;mapped;iata NYA -> Нягань
+airport;NYM;Ямало-Ненецкий автономный округ;mapped;iata NYM -> Надым
+airport;OGZ;Республика Северная Осетия;mapped;iata OGZ -> Владикавказ
+airport;OMS;Омская область;mapped;iata OMS -> Омск
+airport;OSW;Оренбургская область;mapped;iata OSW -> Орск
+airport;OVS;Ханты-Мансийский автономный округ — Югра;mapped;iata OVS -> Советский
+airport;PEE;Пермский край;mapped;iata PEE -> Пермь
+airport;PES;Республика Карелия;mapped;iata PES -> Петрозаводск
+airport;PEZ;Пензенская область;mapped;iata PEZ -> Пенза
+airport;PKV;Псковская область;mapped;iata PKV -> Псков
+airport;REN;Оренбургская область;mapped;iata REN -> Оренбург
+airport;RMZ;Тюменская область;mapped;iata RMZ -> Тобольск
+airport;SCW;Республика Коми;mapped;iata SCW -> Сыктывкар
+airport;SGC;Ханты-Мансийский автономный округ — Югра;mapped;iata SGC -> Сургут
+airport;SKX;Республика Мордовия;mapped;iata SKX -> Саранск
+airport;SVO;Москва;mapped;iata SVO -> Москва
+airport;SVX;Свердловская область;mapped;iata SVX -> Екатеринбург
+airport;TBW;Тамбовская область;mapped;iata TBW -> Тамбов
+airport;TJM;Тюменская область;mapped;iata TJM -> Тюмень
+airport;UCT;Республика Коми;mapped;iata UCT -> Ухта
+airport;UFA;Республика Башкортостан;mapped;iata UFA -> Уфа
+airport;ULY;Ульяновская область;mapped;iata ULY -> Ульяновск
+airport;URJ;Ханты-Мансийский автономный округ — Югра;mapped;iata URJ -> Урай
+airport;UUA;Республика Татарстан;mapped;iata UUA -> Бугульма
+airport;VKO;Москва;mapped;iata VKO -> Москва
+airport;VOG;Волгоградская область;mapped;iata VOG -> Волгоград
+airport;ZIA;Московская область;mapped;iata ZIA -> Жуковский
+energy;aksaraysky;Астраханская область;mapped;англ. топоним
+energy;astrakhan;Астраханская область;mapped;англ. топоним
+energy;astrakhan oblast;Астраханская область;mapped;англ. топоним
+energy;astrakhan region;Астраханская область;mapped;англ. топоним
+energy;belgorod;Белгородская область;mapped;англ. топоним
+energy;belgorod city;Белгородская область;mapped;англ. топоним
+energy;belgorod oblast;Белгородская область;mapped;англ. топоним
+energy;krasnaya yaruga;Белгородская область;mapped;англ. топоним
+energy;razumnoye;Белгородская область;mapped;англ. топоним
+energy;shebekino;Белгородская область;mapped;англ. топоним
+energy;stary oskol;Белгородская область;mapped;англ. топоним
+energy;valuyki;Белгородская область;mapped;англ. топоним
+energy;bryansk;Брянская область;mapped;англ. топоним
+energy;bryansk oblast;Брянская область;mapped;англ. топоним
+energy;bryansk region;Брянская область;mapped;англ. топоним
+energy;klimovsky district;Брянская область;mapped;англ. топоним
+energy;klintsy;Брянская область;mapped;англ. топоним
+energy;novye yurkovichi;Брянская область;mapped;англ. топоним
+energy;sevsk district;Брянская область;mapped;англ. топоним
+energy;vygonichi;Брянская область;mapped;англ. топоним
+energy;vladimir;Владимирская область;mapped;англ. топоним
+energy;vladimir oblast;Владимирская область;mapped;англ. топоним
+energy;frolovo;Волгоградская область;mapped;англ. топоним
+energy;kotelnikovo;Волгоградская область;mapped;англ. топоним
+energy;uryupinsk;Волгоградская область;mapped;англ. топоним
+energy;volgograd;Волгоградская область;mapped;англ. топоним
+energy;volgograd oblast;Волгоградская область;mapped;англ. топоним
+energy;liski;Воронежская область;mapped;англ. топоним
+energy;voronezh;Воронежская область;mapped;англ. топоним
+energy;voronezh oblast;Воронежская область;mapped;англ. топоним
+energy;voronezh region;Воронежская область;mapped;англ. топоним
+energy;kaliningrad;Калининградская область;mapped;англ. топоним
+energy;kaliningrad oblast;Калининградская область;mapped;англ. топоним
+energy;kaluga;Калужская область;mapped;англ. топоним
+energy;kaluga oblast;Калужская область;mapped;англ. топоним
+energy;lyudinovo;Калужская область;mapped;англ. топоним
+energy;kirov oblast;Кировская область;mapped;англ. топоним
+energy;kostroma;Костромская область;mapped;англ. топоним
+energy;kostroma oblast;Костромская область;mapped;англ. топоним
+energy;volgorechensk;Костромская область;mapped;англ. топоним
+energy;abinsk district;Краснодарский край;mapped;англ. топоним
+energy;adler district;Краснодарский край;mapped;англ. топоним
+energy;afipsky;Краснодарский край;mapped;англ. топоним
+energy;anapa;Краснодарский край;mapped;англ. топоним
+energy;armavir;Краснодарский край;mapped;англ. топоним
+energy;cpc marine terminal;Краснодарский край;mapped;англ. топоним
+energy;gelendzhik;Краснодарский край;mapped;англ. топоним
+energy;grushovaya site;Краснодарский край;mapped;англ. топоним
+energy;ilsky;Краснодарский край;mapped;англ. топоним
+energy;krasnodar;Краснодарский край;mapped;англ. топоним
+energy;krasnodar krai;Краснодарский край;mapped;англ. топоним
+energy;krasnodar region;Краснодарский край;mapped;англ. топоним
+energy;krymsk;Краснодарский край;mapped;англ. топоним
+energy;labinsk;Краснодарский край;mapped;англ. топоним
+energy;novorossiisk;Краснодарский край;mapped;англ. топоним
+energy;novorossisk;Краснодарский край;mapped;англ. топоним
+energy;novorossiysk;Краснодарский край;mapped;англ. топоним
+energy;seversky district;Краснодарский край;mapped;англ. топоним
+energy;sirius federal territory;Краснодарский край;mapped;англ. топоним
+energy;slavyansk-na-kubani;Краснодарский край;mapped;англ. топоним
+energy;slavyansk-on-kuban;Краснодарский край;mapped;англ. топоним
+energy;sochi;Краснодарский край;mapped;англ. топоним
+energy;starotitarovsk;Краснодарский край;mapped;англ. топоним
+energy;taman;Краснодарский край;mapped;англ. топоним
+energy;temryuk;Краснодарский край;mapped;англ. топоним
+energy;tikhoretsk;Краснодарский край;mapped;англ. топоним
+energy;tuapse;Краснодарский край;mapped;англ. топоним
+energy;ust-labinsk;Краснодарский край;mapped;англ. топоним
+energy;volna;Краснодарский край;mapped;англ. топоним
+energy;yeysk;Краснодарский край;mapped;англ. топоним
+energy;crimea;Крым и Севастополь;mapped;англ. топоним
+energy;sevastopol;Крым и Севастополь;mapped;англ. топоним
+energy;belovsky district;Курская область;mapped;англ. топоним
+energy;korenevsky district;Курская область;mapped;англ. топоним
+energy;kurchatov;Курская область;mapped;англ. топоним
+energy;kurchatovsky district;Курская область;mapped;англ. топоним
+energy;kursk;Курская область;mapped;англ. топоним
+energy;kursk npp;Курская область;mapped;англ. топоним
+energy;kursk oblast;Курская область;mapped;англ. топоним
+energy;kursk region;Курская область;mapped;англ. топоним
+energy;rylsk;Курская область;mapped;англ. топоним
+energy;snagost;Курская область;mapped;англ. топоним
+energy;sudzha;Курская область;mapped;англ. топоним
+energy;kingiseppsky district;Ленинградская область;mapped;англ. топоним
+energy;kirishi;Ленинградская область;mapped;англ. топоним
+energy;leningrad;Ленинградская область;mapped;англ. топоним
+energy;leningrad oblast;Ленинградская область;mapped;англ. топоним
+energy;leningrad region;Ленинградская область;mapped;англ. топоним
+energy;primorsk;Ленинградская область;mapped;англ. топоним
+energy;ust-luga;Ленинградская область;mapped;англ. топоним
+energy;vyborg district;Ленинградская область;mapped;англ. топоним
+energy;vysotsk;Ленинградская область;mapped;англ. топоним
+energy;lipetsk;Липецкая область;mapped;англ. топоним
+energy;lipetsk oblast;Липецкая область;mapped;англ. топоним
+energy;moscow;Москва;mapped;англ. топоним
+energy;chekhov;Московская область;mapped;англ. топоним
+energy;kolomna district;Московская область;mapped;англ. топоним
+energy;moscow oblast;Московская область;mapped;англ. топоним
+energy;moscow region;Московская область;mapped;англ. топоним
+energy;noginsk;Московская область;mapped;англ. топоним
+energy;sergiyev posad district;Московская область;mapped;англ. топоним
+energy;serpukhov;Московская область;mapped;англ. топоним
+energy;solnechnogorsk;Московская область;mapped;англ. топоним
+energy;kstovo;Нижегородская область;mapped;англ. топоним
+energy;kstovsky district;Нижегородская область;mapped;англ. топоним
+energy;nizhniy novgorod;Нижегородская область;mapped;англ. топоним
+energy;nizhniy novgorod oblast;Нижегородская область;mapped;англ. топоним
+energy;nizhny novgorod;Нижегородская область;mapped;англ. топоним
+energy;nizhny novgorod oblast;Нижегородская область;mapped;англ. топоним
+energy;nizhny novgorod region;Нижегородская область;mapped;англ. топоним
+energy;omsk;Омская область;mapped;англ. топоним
+energy;omsk oblast;Омская область;mapped;англ. топоним
+energy;orenburg;Оренбургская область;mapped;англ. топоним
+energy;orenburg oblast;Оренбургская область;mapped;англ. топоним
+energy;orsk;Оренбургская область;mapped;англ. топоним
+energy;orel;Орловская область;mapped;англ. топоним
+energy;oryol;Орловская область;mapped;англ. топоним
+energy;oryol oblast;Орловская область;mapped;англ. топоним
+energy;oryol region;Орловская область;mapped;англ. топоним
+energy;perm;Пермский край;mapped;англ. топоним
+energy;perm krai;Пермский край;mapped;англ. топоним
+energy;perm region;Пермский край;mapped;англ. топоним
+energy;pskov;Псковская область;mapped;англ. топоним
+energy;pskov oblast;Псковская область;mapped;англ. топоним
+energy;velikiye luki;Псковская область;mapped;англ. топоним
+energy;bashkortostan;Республика Башкортостан;mapped;англ. топоним
+energy;republic of bashkortostan;Республика Башкортостан;mapped;англ. топоним
+energy;salavat;Республика Башкортостан;mapped;англ. топоним
+energy;sterlitamak;Республика Башкортостан;mapped;англ. топоним
+energy;tuymazinsky district;Республика Башкортостан;mapped;англ. топоним
+energy;ufa;Республика Башкортостан;mapped;англ. топоним
+energy;ufa district;Республика Башкортостан;mapped;англ. топоним
+energy;ufimsky district;Республика Башкортостан;mapped;англ. топоним
+energy;dagestan;Республика Дагестан;mapped;англ. топоним
+energy;makhachkala;Республика Дагестан;mapped;англ. топоним
+energy;komi republic;Республика Коми;mapped;англ. топоним
+energy;syktyvkar;Республика Коми;mapped;англ. топоним
+energy;ukhta;Республика Коми;mapped;англ. топоним
+energy;mari el;Республика Марий Эл;mapped;англ. топоним
+energy;mari-el republic;Республика Марий Эл;mapped;англ. топоним
+energy;almetyevsk;Республика Татарстан;mapped;англ. топоним
+energy;nizhnekamsk;Республика Татарстан;mapped;англ. топоним
+energy;republic of tatarstan;Республика Татарстан;mapped;англ. топоним
+energy;tatarstan;Республика Татарстан;mapped;англ. топоним
+energy;azov;Ростовская область;mapped;англ. топоним
+energy;bataysk;Ростовская область;mapped;англ. топоним
+energy;gukovo;Ростовская область;mapped;англ. топоним
+energy;matveev kurgan;Ростовская область;mapped;англ. топоним
+energy;novoshakhtinsk;Ростовская область;mapped;англ. топоним
+energy;proletarsk;Ростовская область;mapped;англ. топоним
+energy;rostov;Ростовская область;mapped;англ. топоним
+energy;rostov oblast;Ростовская область;mapped;англ. топоним
+energy;rostov region;Ростовская область;mapped;англ. топоним
+energy;rostov-on-don;Ростовская область;mapped;англ. топоним
+energy;taganrog;Ростовская область;mapped;англ. топоним
+energy;tsimlyansky district;Ростовская область;mapped;англ. топоним
+energy;ryazan;Рязанская область;mapped;англ. топоним
+energy;ryazan oblast;Рязанская область;mapped;англ. топоним
+energy;ryazan region;Рязанская область;mapped;англ. топоним
+energy;novokuibyshevsk;Самарская область;mapped;англ. топоним
+energy;novokuybyshevsk;Самарская область;mapped;англ. топоним
+energy;samara;Самарская область;mapped;англ. топоним
+energy;samara oblast;Самарская область;mapped;англ. топоним
+energy;samara region;Самарская область;mapped;англ. топоним
+energy;syzran;Самарская область;mapped;англ. топоним
+energy;peterburgsky;Санкт-Петербург;mapped;англ. топоним
+energy;saint petersburg;Санкт-Петербург;mapped;англ. топоним
+energy;st. petersburg;Санкт-Петербург;mapped;англ. топоним
+energy;engels;Саратовская область;mapped;англ. топоним
+energy;saratov;Саратовская область;mapped;англ. топоним
+energy;saratov oblast;Саратовская область;mapped;англ. топоним
+energy;saratov region;Саратовская область;mapped;англ. топоним
+energy;kardym district;Смоленская область;mapped;англ. топоним
+energy;smolensk;Смоленская область;mapped;англ. топоним
+energy;smolensk oblast;Смоленская область;mapped;англ. топоним
+energy;smolensk region;Смоленская область;mapped;англ. топоним
+energy;yartsevo;Смоленская область;mapped;англ. топоним
+energy;budyonnovsk;Ставропольский край;mapped;англ. топоним
+energy;shpakovsky district;Ставропольский край;mapped;англ. топоним
+energy;stavropol;Ставропольский край;mapped;англ. топоним
+energy;stavropol krai;Ставропольский край;mapped;англ. топоним
+energy;michurinsk;Тамбовская область;mapped;англ. топоним
+energy;tambov;Тамбовская область;mapped;англ. топоним
+energy;tambov oblast;Тамбовская область;mapped;англ. топоним
+energy;torzhokskoye;Тверская область;mapped;англ. топоним
+energy;tver;Тверская область;mapped;англ. топоним
+energy;tver oblast;Тверская область;mapped;англ. топоним
+energy;tobolsk;Тюменская область;mapped;англ. топоним
+energy;tyumen;Тюменская область;mapped;англ. топоним
+energy;tyumen oblast;Тюменская область;mapped;англ. топоним
+energy;ul'yanovsk;Ульяновская область;mapped;англ. топоним
+energy;ulyanovsk;Ульяновская область;mapped;англ. топоним
+energy;ulyanovsk oblast;Ульяновская область;mapped;англ. топоним
+energy;veshkayma;Ульяновская область;mapped;англ. топоним
+energy;grozny;Чеченская Республика;mapped;англ. топоним
+energy;cheboksary;Чувашская Республика;mapped;англ. топоним
+energy;chuvash republic;Чувашская Республика;mapped;англ. топоним
+energy;rybinsk;Ярославская область;mapped;англ. топоним
+energy;yaroslavl;Ярославская область;mapped;англ. топоним
+energy;yaroslavl oblast;Ярославская область;mapped;англ. топоним
+energy;Caspian Sea (offshore Russia);не определено;undefined:вне территории/море;n=4
+energy;Moscow Oblast and Tver Oblast (six sites);не определено;undefined:несколько регионов;n=1
+energy;Unspecified fuel depot, Russia;не определено;undefined:общая строка без региона;n=1
+energy;Kursk & Bryansk regions;не определено;undefined:несколько регионов;n=1
+energy;Volgograd & Rostov regions;не определено;undefined:несколько регионов;n=1
+energy;Multiple regions (Russia);не определено;undefined:несколько регионов;n=1
+energy;Stalnoy Kon tation;не определено;undefined:нет ключа;n=1
+energy;"First Plant LLC, Kaluga Oblast; Torzhokskoye LPU MG, Tver Oblast";не определено;undefined:несколько регионов;n=1
+energy; ;не определено;undefined:нет ключа;n=1

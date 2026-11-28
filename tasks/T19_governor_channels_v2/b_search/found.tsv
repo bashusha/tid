@@ -1,0 +1,132 @@
+username	title	subscribers	last	region	source_search	verify_status	note
+govvrn36	Воронежская область	15 076 subscribers	2026-11-27	Воронежская обл — администрация	lead T14v1	OK	lead verify-OK; title непустой, subs>100 — кандидат на скачивание (official_gov)
+mchs36	МЧС Воронежской области	27 104 subscribers	2026-07-29	Воронежская обл — ГУ МЧС	lead T14v1	OK	lead verify-OK; subs>100 — кандидат на скачивание (official_mchs); последний пост 2026-07-29 — заморожен, историю качать полностью
+mchs_nn	mchs_nn	@mchs_nn	-	Нижегородская обл — ГУ МЧС	lead T14v1	OK	НЕ канал: og:title = username, extra = @mchs_nn, posts=0 — Contact-заглушка/пустая страница; не скачивать, username не подходит
+mchs71	Денис Мазуров	@mchs71	-	Тульская обл — ГУ МЧС	guess (код 71)	OK	личный аккаунт, не канал МЧС
+mcs71	Sakhawat Hossain	@mcs71	-	Тульская обл — ГУ МЧС	guess (код 71)	OK	мусор (личный)
+mchs34	МЧС Волгоградской области	1 582 subscribers	2024-06-17	Волгоградская обл — ГУ МЧС	guess (код 34)	OK	НАЙДЕН; subs>100; заморожен 2024-06-17 — историю качать полностью
+mcs34	C S	@mcs34	-	Волгоградская обл — ГУ МЧС	guess (код 34)	OK	мусор (личный)
+mchs64	Олег Морозов	@mchs64	-	Саратовская обл — ГУ МЧС	guess (код 64)	OK	личный аккаунт, не канал МЧС
+mcs64	Telegram: Contact @mcs64		-	Саратовская обл — ГУ МЧС	guess (код 64)	OK	Contact-заглушка
+mchs57	Роман Шачков	@mchs57	-	Орловская обл — ГУ МЧС	guess (код 57)	OK	личный аккаунт, не канал МЧС
+mcs57	Maria da Cruz	@mcs57	-	Орловская обл — ГУ МЧС	guess (код 57)	OK	мусор (личный)
+mchs40	МЧС Калужской области	1 451 subscribers	2026-04-09	Калужская обл — ГУ МЧС	guess (код 40)	OK	НАЙДЕН; subs>100; заморожен 2026-04-09 — историю качать полностью
+mcs40	MC$	@mcs40	-	Калужская обл — ГУ МЧС	guess (код 40)	OK	мусор (личный)
+mchs52	МЧС Нижегородской области	4 039 subscribers	2026-01-22	Нижегородская обл — ГУ МЧС	guess (код 52)	OK	НАЙДЕН; subs>100; заморожен 2026-01-22 — историю качать полностью
+mcs52	Cristina feitosa Perfumaria	@mcs52	-	Нижегородская обл — ГУ МЧС	guess (код 52)	OK	мусор (личный)
+mchs68	МЧС Тамбовской области	@mchs68	-	Тамбовская обл — ГУ МЧС	guess (код 68)	OK	подозрительно: title верный, но posts=0, subs не показан — пустой канал/группа; осмотреть отдельно
+mcs68	Telegram: Contact @mcs68		-	Тамбовская обл — ГУ МЧС	guess (код 68)	OK	Contact-заглушка
+mchs_voronezh	тег	8 subscribers	2025-07-03	Воронежская обл — ГУ МЧС	stub T19a	OK	мусор (8 subs)
+mchs_tula	ТУЛА НОВОСТИ	1 subscriber	2026-10-21	Тульская обл — ГУ МЧС	stub T19a	OK	неофициальный новостной канал, не МЧС
+mchs_saratov	Telegram: Contact @mchs_saratov		-	Саратовская обл — ГУ МЧС	stub T19a	OK	Contact-заглушка (подтверждено)
+mchs_orlov	Telegram: Contact @mchs_orlov		-	Орловская обл — ГУ МЧС	stub T19a	OK	Contact-заглушка (подтверждено)
+mchs_kaluga	Telegram: Contact @mchs_kaluga		-	Калужская обл — ГУ МЧС	stub T19a	OK	Contact-заглушка (подтверждено)
+mchs_nizhny	Telegram: Contact @mchs_nizhny		-	Нижегородская обл — ГУ МЧС	stub T19a	OK	Contact-заглушка (подтверждено)
+mchs_tambov	Telegram: Contact @mchs_tambov		-	Тамбовская обл — ГУ МЧС	stub T19a	OK	Contact-заглушка (подтверждено)
+volgograd_adm	Telegram: Contact @volgograd_adm		-	Волгоград — администрация города	stub T19a	OK	Contact-заглушка (подтверждено)
+mchs_volgograd	МЧС Волгоградской области	1 475 subscribers	2026-04-13	Волгоградская обл — ГУ МЧС	guess	OK	НАЙДЕН (дубль mchs34, активнее: до 2026-04-13); НО data/tg/mchs_volgograd — 0-байтный ФАЙЛ-артефакт (26.11), каталог создать нельзя без переименования артефакта (запрещено менять data/tg) — не скачивать, стоп-вопрос постановщику; скачан дубль mchs34
+Govvrn36	Воронежская область	15 076 subscribers	2026-11-27	Воронежская обл — администрация	case-variant govvrn36	OK	тот же канал (регистр не важен)
+GOVVRN36	Воронежская область	15 076 subscribers	2026-11-27	Воронежская обл — администрация	case-variant govvrn36	OK	тот же канал (регистр не важен)
+govvrn_36	Telegram: Contact @govvrn_36		-	Воронежская обл — администрация	guess variant	OK	Contact-заглушка
+MCHS36	МЧС Воронежской области	27 104 subscribers	2026-07-29	Воронежская обл — ГУ МЧС	case-variant mchs36	OK	тот же канал (регистр не важен)
+Mchs36	МЧС Воронежской области	27 104 subscribers	2026-07-29	Воронежская обл — ГУ МЧС	case-variant mchs36	OK	тот же канал (регистр не важен)
+MCHS_NN	mchs_nn	@MCHS_NN	-	Нижегородская обл — ГУ МЧС	case-variant mchs_nn	OK	тот же мусор (регистр не важен)
+Mchs_NN	mchs_nn	@Mchs_NN	-	Нижегородская обл — ГУ МЧС	case-variant mchs_nn	OK	тот же мусор (регистр не важен)
+mchsnn	Muchsin	@mchsnn	-	Нижегородская обл — ГУ МЧС	guess variant	OK	мусор (личный)
+mchs_71	Александр	@mchs_71	-	Тульская обл — ГУ МЧС	guess	OK	личный аккаунт
+mchs71tula	МЧС Тульской области	2 515 subscribers	2026-11-27	Тульская обл — ГУ МЧС	guess (mchs+код+tula)	OK	НАЙДЕН; subs>100; АКТИВЕН (последний пост 2026-11-27)
+tula_mchs71	Telegram: Contact @tula_mchs71		-	Тульская обл — ГУ МЧС	guess	OK	Contact-заглушка
+gu_mchs_71	Telegram: Contact @gu_mchs_71		-	Тульская обл — ГУ МЧС	guess	OK	Contact-заглушка
+71mchs	Telegram – a new era of messaging		-	Тульская обл — ГУ МЧС	guess	OK	несуществующий username (заглушка Telegram)
+tulamchs	Telegram: Contact @tulamchs		-	Тульская обл — ГУ МЧС	guess	OK	Contact-заглушка
+mchs_64	МЧС Саратовской области	6 633 subscribers	2026-04-09	Саратовская обл — ГУ МЧС	guess (mchs_+код)	OK	НАЙДЕН; subs>100; заморожен 2026-04-09 — историю качать полностью
+mchs64saratov	Telegram: Contact @mchs64saratov		-	Саратовская обл — ГУ МЧС	guess	OK	Contact-заглушка
+saratov_mchs	Telegram: Contact @saratov_mchs		-	Саратовская обл — ГУ МЧС	guess	OK	Contact-заглушка
+gu_mchs_64	Telegram: Contact @gu_mchs_64		-	Саратовская обл — ГУ МЧС	guess	OK	Contact-заглушка
+64mchs	Telegram – a new era of messaging		-	Саратовская обл — ГУ МЧС	guess	OK	несуществующий username
+mchs_57	Telegram: Contact @mchs_57		-	Орловская обл — ГУ МЧС	guess	OK	Contact-заглушка
+mchs57oryol	Telegram: Contact @mchs57oryol		-	Орловская обл — ГУ МЧС	guess	OK	Contact-заглушка
+oryol_mchs	Telegram: Contact @oryol_mchs		-	Орловская обл — ГУ МЧС	guess	OK	Contact-заглушка
+gu_mchs_57	Telegram: Contact @gu_mchs_57		-	Орловская обл — ГУ МЧС	guess	OK	Contact-заглушка
+57mchs	Telegram – a new era of messaging		-	Орловская обл — ГУ МЧС	guess	OK	несуществующий username
+mchs_orel	МЧС Орловской области	9 793 subscribers	2026-04-02	Орловская обл — ГУ МЧС	guess (mchs_orel)	OK	НАЙДЕН; subs>100; заморожен 2026-04-02 — историю качать полностью
+mchs_68	Telegram: Contact @mchs_68		-	Тамбовская обл — ГУ МЧС	guess	OK	Contact-заглушка
+tambov_mchs	Telegram: Contact @tambov_mchs		-	Тамбовская обл — ГУ МЧС	guess	OK	Contact-заглушка
+mchs68tambov	Telegram: Contact @mchs68tambov		-	Тамбовская обл — ГУ МЧС	guess	OK	Contact-заглушка
+gu_mchs_68	Telegram: Contact @gu_mchs_68		-	Тамбовская обл — ГУ МЧС	guess	OK	Contact-заглушка
+sljusar	Telegram: Contact @sljusar		-	Ростовская обл — губернатор (Слюсарь)	guess (фамилия)	OK	Contact-страница, канал отсутствует
+slusar	Сергій Мальчевський	@slusar	-	Ростовская обл — губернатор (Слюсарь)	guess (фамилия)	OK	личный аккаунт (другой человек)
+slyusar	Юра Слюсарь	74 subscribers	2026-05-26	Ростовская обл — губернатор (Слюсарь)	guess (фамилия)	OK	личный/фан-канал 74 subs (<100), не официальный
+sljusar61	Telegram: Contact @sljusar61		-	Ростовская обл — губернатор (Слюсарь)	guess	OK	Contact-заглушка
+slusar61	Telegram: Contact @slusar61		-	Ростовская обл — губернатор (Слюсарь)	guess	OK	Contact-заглушка
+slyusar61	Telegram: Contact @slyusar61		-	Ростовская обл — губернатор (Слюсарь)	guess	OK	Contact-заглушка
+rostov_gov	Telegram: Contact @rostov_gov		-	Ростовская обл — губернатор	guess	OK	Contact-заглушка
+gubernator_rostov	Telegram: Contact @gubernator_rostov		-	Ростовская обл — губернатор	guess	OK	Contact-заглушка
+rostovobl	Ростовская область погода снег и грозы и ветер	9 subscribers	2022-12-06	Ростовская обл — губернатор	guess	OK	мусор (погода, 9 subs)
+rostov_admin	Telegram: Contact @rostov_admin		-	Ростовская обл — администрация	guess	OK	Contact-заглушка
+adm_rostov	Ростов Великий	17 subscribers	2022-09-08	Ростовская обл — администрация	guess	OK	мусор (город Ростов Великий, Ярославская обл.)
+yurii_sljusar	Telegram: Contact @yurii_sljusar		-	Ростовская обл — губернатор	guess	OK	Contact-заглушка
+kovalchuk	@Kovalchuk	9 subscribers	-	Брянская обл — губернатор (Ковальчук)	guess (фамилия)	OK	личный аккаунт, 9 subs
+kovalychuk	Telegram: Contact @kovalychuk		-	Брянская обл — губернатор (Ковальчук)	guess (фамилия)	OK	Contact-заглушка
+kovalchuk32	Назар	@kovalchuk32	-	Брянская обл — губернатор (Ковальчук)	guess	OK	личный аккаунт
+kovalchuk_bryansk	Telegram: Contact @kovalchuk_bryansk		-	Брянская обл — губернатор (Ковальчук)	guess	OK	Contact-заглушка
+bryansk_gov	bryansk_gov	1 subscriber	2026-10-05	Брянская обл — губернатор/администрация	guess	OK	1 sub — не официальный канал
+gubernator_bryansk	Telegram: Contact @gubernator_bryansk		-	Брянская обл — губернатор	guess	OK	Contact-заглушка
+bryansk_admin	А	@bryansk_admin	-	Брянская обл — администрация	guess	OK	пустой/личный
+adm_bryansk	Админ Брянск БТ/МНЧ	@adm_bryansk	-	Брянская обл — администрация	guess	OK	личный (админ хоккея)
+egorkovalchuk	Егор	@egorkovalchuk	-	Брянская обл — губернатор (Ковальчук)	guess	OK	личный аккаунт
+egor_kovalchuk	Єгор Ковальчук	@egor_kovalchuk	-	Брянская обл — губернатор (Ковальчук)	guess	OK	личный аккаунт (другой человек)
+kov32	kov32 (visadope) переходник	1 subscriber	2023-04-11	Брянская обл — губернатор	guess	OK	мусор (переходник)
+admin_bryansk	Telegram: Contact @admin_bryansk		-	Брянская обл — администрация	guess	OK	Contact-заглушка
+pervyshov	Евгений Первышов	286 subscribers	2022-02-20	Тамбовская обл — губернатор (Первышов)	guess (фамилия)	OK	ОТВЕРГНУТ: desc = «контент полностью вымышленный... пародия, шутки, юмор, 18+» — пародийный канал, не губернатор
+pervyshov68	Telegram: Contact @pervyshov68		-	Тамбовская обл — губернатор (Первышов)	guess	OK	Contact-заглушка
+pervyshov_tambov	Telegram: Contact @pervyshov_tambov		-	Тамбовская обл — губернатор (Первышов)	guess	OK	Contact-заглушка
+tambov_gov	Тамбовская Народная Республика	17 subscribers	2024-02-10	Тамбовская обл — губернатор	guess	OK	мусор (фиктивная республика)
+gubernator_tambov	Telegram: Contact @gubernator_tambov		-	Тамбовская обл — губернатор	guess	OK	Contact-заглушка
+tamgov	Сергей Сергеевич	@tamgov	-	Тамбовская обл — губернатор	guess	OK	личный аккаунт
+adm_tambov	Ника	@adm_tambov	-	Тамбовская обл — администрация	guess	OK	личный аккаунт
+tambov_admin	Telegram: Contact @tambov_admin		-	Тамбовская обл — администрация	guess	OK	Contact-заглушка
+tambovobl	Telegram: Contact @tambovobl		-	Тамбовская обл — администрация	guess	OK	Contact-заглушка
+evgeny_pervyshov	Telegram: Contact @evgeny_pervyshov		-	Тамбовская обл — губернатор	guess	OK	Contact-заглушка
+mchtambov	Telegram: Contact @mchtambov		-	Тамбовская обл — ГУ МЧС	guess	OK	Contact-заглушка
+tambovmchs	Telegram: Contact @tambovmchs		-	Тамбовская обл — ГУ МЧС	guess	OK	Contact-заглушка
+mchs_tamb	Telegram: Contact @mchs_tamb		-	Тамбовская обл — ГУ МЧС	guess	OK	Contact-заглушка
+tamb_mchs	Telegram: Contact @tamb_mchs		-	Тамбовская обл — ГУ МЧС	guess	OK	Contact-заглушка
+gumchs68	Telegram: Contact @gumchs68		-	Тамбовская обл — ГУ МЧС	guess	OK	Contact-заглушка
+volgograd_admin	Администратор Волгоград	@volgograd_admin	-	Волгоград — администрация города	guess	OK	личный «Администратор», не канал администрации
+volgadmin	Администрация Волгограда	11 680 subscribers	2026-11-27	Волгоград — администрация города	guess (volgadmin)	OK	НАЙДЕН; desc: «Официальный канал администрации Волгограда» + перечень РКН; subs>100; АКТИВЕН
+adm_volgograd	Telegram: Contact @adm_volgograd		-	Волгоград — администрация города	guess	OK	Contact-заглушка
+volgograd77	ساردور أحمدوف	@volgograd77	-	Волгоград — администрация города	guess	OK	мусор (личный)
+vlgadmin	Telegram: Contact @vlgadmin		-	Волгоград — администрация города	guess	OK	Contact-заглушка
+volgograd_official	Telegram: Contact @volgograd_official		-	Волгоград — администрация города	guess	OK	Contact-заглушка
+volgobl	Волгоградская область Подписаться	6 members	-	Волгоград — администрация города	guess	OK	группа-заглушка (6 members)
+admin_volgograd	Telegram: Contact @admin_volgograd		-	Волгоград — администрация города	guess	OK	Contact-заглушка
+volgogradcity	Telegram: Contact @volgogradcity		-	Волгоград — администрация города	guess	OK	Contact-заглушка
+volgograd_city	Бизнес Центр ВОЛГОГРАД СИТИ	@volgograd_city	-	Волгоград — администрация города	guess	OK	мусор (бизнес-центр)
+volg_city	Telegram: Contact @volg_city		-	Волгоград — администрация города	guess	OK	Contact-заглушка
+volgograd_mun	Telegram: Contact @volgograd_mun		-	Волгоград — администрация города	guess	OK	Contact-заглушка
+rostov_obl	Telegram: Contact @rostov_obl		-	Ростовская обл — губернатор (Слюсарь)	guess	OK	Contact-заглушка
+rostovregion	Правительство Ростовской области	13 875 subscribers	2026-11-27	Ростовская обл — правительство/администрация	guess (rostovregion)	OK	НАЙДЕН; desc: «Официальный канал Правительства Ростовской области», gosuslugi, РКН=да; subs>100; АКТИВЕН; бонус-источник к губернатору
+gov_rostov	Telegram: Contact @gov_rostov		-	Ростовская обл — губернатор	guess	OK	Contact-заглушка
+rostovcity	Telegram: Contact @rostovcity		-	Ростовская обл — администрация	guess	OK	Contact-заглушка
+rostov_on_don	Telegram: Contact @rostov_on_don		-	Ростовская обл — администрация	guess	OK	Contact-заглушка
+rostov_don	Александр Толбатов	@rostov_don	-	Ростовская обл — администрация	guess	OK	личный аккаунт
+rondon	‌.	@rondon	-	Ростовская обл — губернатор	guess	OK	мусор
+rostov61	Виталий Тищенко	@rostov61	-	Ростовская обл — губернатор	guess	OK	личный аккаунт
+r61	Telegram – a new era of messaging		-	Ростовская обл — губернатор	guess	OK	несуществующий username
+yury_sljusar	Telegram: Contact @yury_sljusar		-	Ростовская обл — губернатор (Слюсарь)	guess	OK	Contact-заглушка
+yuriy_slyusar	ЮС	1 subscriber	2024-11-07	Ростовская обл — губернатор (Слюсарь)	guess	OK	личный, 1 sub
+sljusar_yuriy	Telegram: Contact @sljusar_yuriy		-	Ростовская обл — губернатор (Слюсарь)	guess	OK	Contact-заглушка
+sljusar_rostov	Telegram: Contact @sljusar_rostov		-	Ростовская обл — губернатор (Слюсарь)	guess	OK	Contact-заглушка
+sljusar61	Telegram: Contact @sljusar61		-	Ростовская обл — губернатор (Слюсарь)	guess	OK	Contact-заглушка
+Yuri_Slusar	Юрий Слюсарь	163 915 subscribers	2026-11-27	Ростовская обл — губернатор (Слюсарь)	websearch (jina-reader+ddg)	OK	НАЙДЕН; desc «Официальный канал губернатора Ростовской области», перечень РКН, MAX; АКТИВЕН; скачивание
+yuri_slusar	Юрий Слюсарь	163 915 subscribers	2026-11-27	Ростовская обл — губернатор (Слюсарь)	case-variant Yuri_Slusar	OK	тот же канал (регистр не важен)
+E_V_Kovalchuk	Егор Ковальчук	13 544 subscribers	2026-11-27	Брянская обл — губернатор (Ковальчук)	websearch (jina-reader+ddg)	OK	НАЙДЕН; desc «Губернатор Брянской области»; АКТИВЕН; скачивание
+e_v_kovalchuk	Егор Ковальчук	13 544 subscribers	2026-11-27	Брянская обл — губернатор (Ковальчук)	case-variant E_V_Kovalchuk	OK	тот же канал (регистр не важен)
+PervyshovEA	Евгений Первышов	14 812 subscribers	2026-11-27	Тамбовская обл — губернатор (Первышов)	websearch (jina-reader+ddg)	OK	НАЙДЕН; desc «Официальный телеграм-канал главы Тамбовской области Евгения Первышова», перечень РКН; АКТИВЕН; скачивание
+pervyshovea	Евгений Первышов	14 812 subscribers	2026-11-27	Тамбовская обл — губернатор (Первышов)	case-variant PervyshovEA	OK	тот же канал (регистр не важен)
+Pervyshov_EA	Telegram: Contact @Pervyshov_EA		-	Тамбовская обл — губернатор (Первышов)	case-variant	OK	Contact-заглушка
+gu_mchs_tambov	МЧС Тамбовской области	1 567 subscribers	2026-04-12	Тамбовская обл — ГУ МЧС	websearch (jina-reader+ddg)	OK	НАЙДЕН; desc «Единственный официальный телеграмм канал ГУ МЧС России по Тамбовской области»; заморожен 2026-04-12 — историю качать полностью
+GU_MCHS_TAMBOV	МЧС Тамбовской области	1 567 subscribers	2026-04-12	Тамбовская обл — ГУ МЧС	case-variant gu_mchs_tambov	OK	тот же канал (регистр не важен)
+Gu_Mchs_Tambov	МЧС Тамбовской области	1 567 subscribers	2026-04-12	Тамбовская обл — ГУ МЧС	case-variant gu_mchs_tambov	OK	тот же канал (регистр не важен)
+mchs68	МЧС Тамбовской области	@mchs68	-	Тамбовская обл — ГУ МЧС	уточнение (raw HTML)	OK	og:description «You can contact @mchs68 right away» → Contact-страница пресс-службы, НЕ канал; настоящий канал — gu_mchs_tambov

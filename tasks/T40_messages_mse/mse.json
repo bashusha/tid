@@ -1,0 +1,1002 @@
+{
+ "definition": {
+  "unit": "region x ISO week with >=1 detected message (danger or итог) by the channel",
+  "msg_level": "all detected messages, all 55 channels, territory defined, federal/insurance excluded",
+  "base2_level": "clusters_base2 of tdlib.events2 (official, non-spec, non-прочее), attributed to every channel in cluster",
+  "overlap_threshold": 10,
+  "bootstrap": {
+   "resamples": 1000,
+   "seed": 20261128,
+   "scheme": "units resampled with replacement (multinomial over 2x2 cells)"
+  },
+  "window": "each pair evaluated only inside the intersection of both channels' active week ranges"
+ },
+ "msg_level": {
+  "coverage": {
+   "units": 4479,
+   "mean_channels_per_unit": 2.2583165885242242,
+   "median_channels": 2.0,
+   "dist_channels_per_unit": {
+    "1": 1866,
+    "2": 1018,
+    "3": 778,
+    "4": 445,
+    "5": 213,
+    "6": 109,
+    "7": 29,
+    "8": 13,
+    "9": 7,
+    "10": 1
+   },
+   "share_single_source": 0.41661085063630277,
+   "share_k_ge3": 0.3561062737218129
+  },
+  "pairs_summary": {
+   "pairs_qualifying": 153,
+   "undercount_lp_median": 0.3537770518579012,
+   "undercount_lp_q25": 0.07065924961533909,
+   "undercount_lp_q75": 0.591636854143452,
+   "undercount_chao_median": 0.34828750602990843,
+   "pairs_lp_below_union": 0,
+   "by_pair_type": {
+    "radar_private-radar_private": {
+     "n": 21,
+     "undercount_lp_median": 0.29800191523472386
+    },
+    "independent_media-radar_private": {
+     "n": 8,
+     "undercount_lp_median": 0.3960686670732359
+    },
+    "independent_media-official_gov": {
+     "n": 18,
+     "undercount_lp_median": 0.5348661707071412
+    },
+    "official_gov-radar_private": {
+     "n": 64,
+     "undercount_lp_median": 0.12285932568759156
+    },
+    "official_gov-official_mchs": {
+     "n": 12,
+     "undercount_lp_median": 0.3357825136909295
+    },
+    "official_gov-official_gov": {
+     "n": 8,
+     "undercount_lp_median": 0.44360838140985803
+    },
+    "independent_media-official_mchs": {
+     "n": 9,
+     "undercount_lp_median": 0.6237648588410104
+    },
+    "official_mchs-radar_private": {
+     "n": 11,
+     "undercount_lp_median": 0.21654695397712165
+    },
+    "official_mchs-official_mchs": {
+     "n": 1,
+     "undercount_lp_median": 0.7245652173913044
+    },
+    "independent_media-insurance": {
+     "n": 1,
+     "undercount_lp_median": 0.4539066369489847
+    }
+   }
+  }
+ },
+ "base2_level": {
+  "coverage": {
+   "units": 1899,
+   "mean_channels_per_unit": 1.9294365455502895,
+   "median_channels": 1.0,
+   "dist_channels_per_unit": {
+    "1": 955,
+    "2": 485,
+    "3": 241,
+    "4": 130,
+    "5": 53,
+    "6": 22,
+    "7": 8,
+    "8": 3,
+    "9": 1,
+    "10": 1
+   },
+   "share_single_source": 0.5028962611901,
+   "share_k_ge3": 0.24170616113744076
+  },
+  "pairs_summary": {
+   "pairs_qualifying": 73,
+   "undercount_lp_median": 0.33673469387755095,
+   "undercount_lp_q25": 0.12950581395348837,
+   "undercount_lp_q75": 0.4966565349544073,
+   "undercount_chao_median": 0.3224755700325733,
+   "pairs_lp_below_union": 0,
+   "by_pair_type": {
+    "official_gov-official_mchs": {
+     "n": 5,
+     "undercount_lp_median": 0.3257683215130024
+    },
+    "independent_media-official_gov": {
+     "n": 7,
+     "undercount_lp_median": 0.693182416425375
+    },
+    "radar_private-radar_private": {
+     "n": 12,
+     "undercount_lp_median": 0.1340896856158484
+    },
+    "official_gov-official_gov": {
+     "n": 7,
+     "undercount_lp_median": 0.4966565349544073
+    },
+    "official_gov-radar_private": {
+     "n": 30,
+     "undercount_lp_median": 0.28732879283307194
+    },
+    "independent_media-radar_private": {
+     "n": 7,
+     "undercount_lp_median": 0.5959683744197384
+    },
+    "official_mchs-radar_private": {
+     "n": 4,
+     "undercount_lp_median": 0.2584126984126984
+    },
+    "independent_media-official_mchs": {
+     "n": 1,
+     "undercount_lp_median": 0.8361581920903955
+    }
+   }
+  }
+ },
+ "top_pairs": {
+  "msg_level": [
+   {
+    "n1": 1064,
+    "n2": 1207,
+    "m": 987,
+    "union": 1284,
+    "lp": 1301.163120567376,
+    "chao": 1301.1457489878542,
+    "undercount_lp": 0.013190598700562495,
+    "undercount_chao": 0.01317742382142173,
+    "lp_ci95": [
+     1277.688135761451,
+     1323.596509307099
+    ],
+    "undercount_lp_ci95": [
+     0.010077443998302151,
+     0.016967881696127705
+    ],
+    "lp_below_union": false,
+    "ch1": "radarrrussi",
+    "ch2": "radarrussiia",
+    "st1": "radar_private",
+    "st2": "radar_private",
+    "window": [
+     "2026-W16",
+     "2026-W48"
+    ],
+    "units_in_window": 1433
+   },
+   {
+    "n1": 888,
+    "n2": 1238,
+    "m": 747,
+    "union": 1379,
+    "lp": 1471.6787148594378,
+    "chao": 1471.5548128342245,
+    "undercount_lp": 0.06297482862507098,
+    "undercount_chao": 0.06289593294589102,
+    "lp_ci95": [
+     1432.548247536892,
+     1510.4300945285115
+    ],
+    "undercount_lp_ci95": [
+     0.05219304167571226,
+     0.07447816833874388
+    ],
+    "lp_below_union": false,
+    "ch1": "radar_plus_bpla",
+    "ch2": "radarrrussi",
+    "st1": "radar_private",
+    "st2": "radar_private",
+    "window": [
+     "2026-W10",
+     "2026-W48"
+    ],
+    "units_in_window": 1662
+   },
+   {
+    "n1": 756,
+    "n2": 1207,
+    "m": 711,
+    "union": 1252,
+    "lp": 1283.392405063291,
+    "chao": 1283.3483146067415,
+    "undercount_lp": 0.02446048842072035,
+    "undercount_chao": 0.024426972981491435,
+    "lp_ci95": [
+     1258.6997567132223,
+     1307.5467990795446
+    ],
+    "undercount_lp_ci95": [
+     0.01787258550928951,
+     0.032588228976916135
+    ],
+    "lp_below_union": false,
+    "ch1": "radar_plus_bpla",
+    "ch2": "radarrussiia",
+    "st1": "radar_private",
+    "st2": "radar_private",
+    "window": [
+     "2026-W16",
+     "2026-W48"
+    ],
+    "units_in_window": 1433
+   },
+   {
+    "n1": 484,
+    "n2": 657,
+    "m": 446,
+    "union": 695,
+    "lp": 712.9775784753364,
+    "chao": 712.937360178971,
+    "undercount_lp": 0.025214787979420672,
+    "undercount_chao": 0.02515979829485726,
+    "lp_ci95": [
+     694.2117230831288,
+     731.8916123402549
+    ],
+    "undercount_lp_ci95": [
+     0.01737147309169993,
+     0.03388625065108898
+    ],
+    "lp_below_union": false,
+    "ch1": "radar_russia_monitor",
+    "ch2": "radarrussiia",
+    "st1": "radar_private",
+    "st2": "radar_private",
+    "window": [
+     "2026-W31",
+     "2026-W48"
+    ],
+    "units_in_window": 780
+   },
+   {
+    "n1": 484,
+    "n2": 558,
+    "m": 385,
+    "union": 657,
+    "lp": 701.4857142857143,
+    "chao": 701.3704663212435,
+    "undercount_lp": 0.06341642228738997,
+    "undercount_chao": 0.06326252451713699,
+    "lp_ci95": [
+     677.1082663092046,
+     725.6375073726541
+    ],
+    "undercount_lp_ci95": [
+     0.04967457017505433,
+     0.07930878996257346
+    ],
+    "lp_below_union": false,
+    "ch1": "radar_russia_monitor",
+    "ch2": "radarrrussi",
+    "st1": "radar_private",
+    "st2": "radar_private",
+    "window": [
+     "2026-W31",
+     "2026-W48"
+    ],
+    "units_in_window": 780
+   },
+   {
+    "n1": 887,
+    "n2": 1358,
+    "m": 360,
+    "union": 1885,
+    "lp": 3345.961111111111,
+    "chao": 3341.9141274238227,
+    "undercount_lp": 0.43663421737318464,
+    "undercount_chao": 0.43595199393914774,
+    "lp_ci95": [
+     3119.803501202924,
+     3588.0374372838837
+    ],
+    "undercount_lp_ci95": [
+     0.40045941414218045,
+     0.47102818918903994
+    ],
+    "lp_below_union": false,
+    "ch1": "astrapress",
+    "ch2": "radar_plus_bpla",
+    "st1": "independent_media",
+    "st2": "radar_private",
+    "window": [
+     "2024-W44",
+     "2026-W48"
+    ],
+    "units_in_window": 3236
+   },
+   {
+    "n1": 328,
+    "n2": 1207,
+    "m": 272,
+    "union": 1263,
+    "lp": 1455.5,
+    "chao": 1454.7948717948718,
+    "undercount_lp": 0.13225695637238066,
+    "undercount_chao": 0.131836367802316,
+    "lp_ci95": [
+     1395.4651029957283,
+     1522.6187771470509
+    ],
+    "undercount_lp_ci95": [
+     0.10107396290911178,
+     0.16665400965018154
+    ],
+    "lp_below_union": false,
+    "ch1": "astrapress",
+    "ch2": "radarrussiia",
+    "st1": "independent_media",
+    "st2": "radar_private",
+    "window": [
+     "2026-W16",
+     "2026-W48"
+    ],
+    "units_in_window": 1433
+   },
+   {
+    "n1": 398,
+    "n2": 484,
+    "m": 259,
+    "union": 623,
+    "lp": 743.7528957528957,
+    "chao": 743.2884615384615,
+    "undercount_lp": 0.16235620250010374,
+    "undercount_chao": 0.16183281157020513,
+    "lp_ci95": [
+     706.6998013738311,
+     788.5385781671159
+    ],
+    "undercount_lp_ci95": [
+     0.13420546416248558,
+     0.19774030114137708
+    ],
+    "lp_below_union": false,
+    "ch1": "radar_plus_bpla",
+    "ch2": "radar_russia_monitor",
+    "st1": "radar_private",
+    "st2": "radar_private",
+    "window": [
+     "2026-W31",
+     "2026-W48"
+    ],
+    "units_in_window": 780
+   },
+   {
+    "n1": 376,
+    "n2": 1238,
+    "m": 248,
+    "union": 1366,
+    "lp": 1876.967741935484,
+    "chao": 1874.9156626506024,
+    "undercount_lp": 0.2722304334375967,
+    "undercount_chao": 0.2714338958218201,
+    "lp_ci95": [
+     1770.6471325805865,
+     2004.4202095219357
+    ],
+    "undercount_lp_ci95": [
+     0.23203691332614715,
+     0.3164539675756893
+    ],
+    "lp_below_union": false,
+    "ch1": "astrapress",
+    "ch2": "radarrrussi",
+    "st1": "independent_media",
+    "st2": "radar_private",
+    "window": [
+     "2026-W10",
+     "2026-W48"
+    ],
+    "units_in_window": 1662
+   },
+   {
+    "n1": 1346,
+    "n2": 314,
+    "m": 236,
+    "union": 1424,
+    "lp": 1790.864406779661,
+    "chao": 1789.3164556962026,
+    "undercount_lp": 0.2048532571147349,
+    "undercount_chao": 0.20416536970485866,
+    "lp_ci95": [
+     1669.4182708659275,
+     1917.770246034607
+    ],
+    "undercount_lp_ci95": [
+     0.16459842741898953,
+     0.25000622738952494
+    ],
+    "lp_below_union": false,
+    "ch1": "astrapress",
+    "ch2": "opershtab23",
+    "st1": "independent_media",
+    "st2": "official_gov",
+    "window": [
+     "2022-W52",
+     "2026-W48"
+    ],
+    "units_in_window": 4479
+   },
+   {
+    "n1": 1346,
+    "n2": 212,
+    "m": 192,
+    "union": 1366,
+    "lp": 1486.2083333333333,
+    "chao": 1485.5854922279793,
+    "undercount_lp": 0.08088255908491959,
+    "undercount_chao": 0.08049721328971327,
+    "lp_ci95": [
+     1401.094430210538,
+     1575.947674763033
+    ],
+    "undercount_lp_ci95": [
+     0.04987798392361594,
+     0.11636942477496977
+    ],
+    "lp_below_union": false,
+    "ch1": "astrapress",
+    "ch2": "operativno31",
+    "st1": "independent_media",
+    "st2": "official_gov",
+    "window": [
+     "2022-W52",
+     "2026-W48"
+    ],
+    "units_in_window": 4479
+   },
+   {
+    "n1": 1346,
+    "n2": 253,
+    "m": 180,
+    "union": 1419,
+    "lp": 1891.8777777777777,
+    "chao": 1889.2651933701657,
+    "undercount_lp": 0.24995154725757474,
+    "undercount_chao": 0.24891433718274514,
+    "lp_ci95": [
+     1754.7397506718423,
+     2052.015253945045
+    ],
+    "undercount_lp_ci95": [
+     0.20117699486399224,
+     0.29848463259844144
+    ],
+    "lp_below_union": false,
+    "ch1": "astrapress",
+    "ch2": "gubernator_46",
+    "st1": "independent_media",
+    "st2": "official_gov",
+    "window": [
+     "2022-W52",
+     "2026-W48"
+    ],
+    "units_in_window": 4479
+   },
+   {
+    "n1": 192,
+    "n2": 484,
+    "m": 138,
+    "union": 538,
+    "lp": 673.3913043478261,
+    "chao": 672.4172661870504,
+    "undercount_lp": 0.20105888429752072,
+    "undercount_chao": 0.19990156848479657,
+    "lp_ci95": [
+     621.7021276595744,
+     728.8813422736221
+    ],
+    "undercount_lp_ci95": [
+     0.14987106142905454,
+     0.254582450576177
+    ],
+    "lp_below_union": false,
+    "ch1": "astrapress",
+    "ch2": "radar_russia_monitor",
+    "st1": "independent_media",
+    "st2": "radar_private",
+    "window": [
+     "2026-W31",
+     "2026-W48"
+    ],
+    "units_in_window": 780
+   },
+   {
+    "n1": 269,
+    "n2": 1358,
+    "m": 130,
+    "union": 1497,
+    "lp": 2810.0153846153844,
+    "chao": 2799.992366412214,
+    "undercount_lp": 0.4672627031880471,
+    "undercount_chao": 0.46535568526631754,
+    "lp_ci95": [
+     2505.5144065520944,
+     3166.9830218868524
+    ],
+    "undercount_lp_ci95": [
+     0.40294770222411913,
+     0.5291060872149933
+    ],
+    "lp_below_union": false,
+    "ch1": "opershtab23",
+    "ch2": "radar_plus_bpla",
+    "st1": "official_gov",
+    "st2": "radar_private",
+    "window": [
+     "2024-W44",
+     "2026-W48"
+    ],
+    "units_in_window": 3236
+   },
+   {
+    "n1": 133,
+    "n2": 131,
+    "m": 125,
+    "union": 139,
+    "lp": 139.384,
+    "chao": 139.38095238095238,
+    "undercount_lp": 0.0027549790506800065,
+    "undercount_chao": 0.0027331738981892784,
+    "lp_ci95": [
+     117.22332121841468,
+     164.47619047619048
+    ],
+    "undercount_lp_ci95": [
+     0.000457235855177085,
+     0.006156250000000019
+    ],
+    "lp_below_union": false,
+    "ch1": "gusev_36",
+    "ch2": "mchs36",
+    "st1": "official_gov",
+    "st2": "official_mchs",
+    "window": [
+     "2022-W52",
+     "2026-W31"
+    ],
+    "units_in_window": 3744
+   }
+  ],
+  "base2_level": [
+   {
+    "n1": 130,
+    "n2": 126,
+    "m": 124,
+    "union": 132,
+    "lp": 132.09677419354838,
+    "chao": 132.096,
+    "undercount_lp": 0.00073260073260073,
+    "undercount_chao": 0.0007267441860465684,
+    "lp_ci95": [
+     110.03809523809524,
+     153.125
+    ],
+    "undercount_lp_ci95": [
+     0.0,
+     0.002299681549150836
+    ],
+    "lp_below_union": false,
+    "ch1": "gusev_36",
+    "ch2": "mchs36",
+    "st1": "official_gov",
+    "st2": "official_mchs",
+    "window": [
+     "2022-W52",
+     "2026-W31"
+    ],
+    "units_in_window": 1643
+   },
+   {
+    "n1": 262,
+    "n2": 305,
+    "m": 109,
+    "union": 458,
+    "lp": 733.1192660550458,
+    "chao": 730.6181818181818,
+    "undercount_lp": 0.3752721812038543,
+    "undercount_chao": 0.3731335855066693,
+    "lp_ci95": [
+     644.4263662387231,
+     838.6125919117648
+    ],
+    "undercount_lp_ci95": [
+     0.3144745510888712,
+     0.43800925747046104
+    ],
+    "lp_below_union": false,
+    "ch1": "astrapress",
+    "ch2": "opershtab23",
+    "st1": "independent_media",
+    "st2": "official_gov",
+    "window": [
+     "2022-W52",
+     "2026-W48"
+    ],
+    "units_in_window": 1899
+   },
+   {
+    "n1": 124,
+    "n2": 187,
+    "m": 103,
+    "union": 208,
+    "lp": 225.126213592233,
+    "chao": 224.96153846153845,
+    "undercount_lp": 0.07607383129204759,
+    "undercount_chao": 0.07539750384681143,
+    "lp_ci95": [
+     201.5113152804642,
+     251.0860644257703
+    ],
+    "undercount_lp_ci95": [
+     0.04236480599649161,
+     0.11761741961741955
+    ],
+    "lp_below_union": false,
+    "ch1": "radarrrussi",
+    "ch2": "radarrussiia",
+    "st1": "radar_private",
+    "st2": "radar_private",
+    "window": [
+     "2026-W16",
+     "2026-W48"
+    ],
+    "units_in_window": 478
+   },
+   {
+    "n1": 196,
+    "n2": 305,
+    "m": 101,
+    "union": 400,
+    "lp": 591.8811881188119,
+    "chao": 590.0,
+    "undercount_lp": 0.3241886918701907,
+    "undercount_chao": 0.3220338983050848,
+    "lp_ci95": [
+     517.4168824045635,
+     680.1852808988764
+    ],
+    "undercount_lp_ci95": [
+     0.25899165602383317,
+     0.39847030413060197
+    ],
+    "lp_below_union": false,
+    "ch1": "operativno31",
+    "ch2": "opershtab23",
+    "st1": "official_gov",
+    "st2": "official_gov",
+    "window": [
+     "2022-W52",
+     "2026-W48"
+    ],
+    "units_in_window": 1899
+   },
+   {
+    "n1": 262,
+    "n2": 196,
+    "m": 99,
+    "union": 359,
+    "lp": 518.7070707070707,
+    "chao": 517.11,
+    "undercount_lp": 0.3078945318585449,
+    "undercount_chao": 0.3057569956102183,
+    "lp_ci95": [
+     453.30482783357246,
+     589.9446524577572
+    ],
+    "undercount_lp_ci95": [
+     0.24719247195329633,
+     0.3773157374979417
+    ],
+    "lp_below_union": false,
+    "ch1": "astrapress",
+    "ch2": "operativno31",
+    "st1": "independent_media",
+    "st2": "official_gov",
+    "window": [
+     "2022-W52",
+     "2026-W48"
+    ],
+    "units_in_window": 1899
+   },
+   {
+    "n1": 108,
+    "n2": 187,
+    "m": 96,
+    "union": 199,
+    "lp": 210.375,
+    "chao": 210.2577319587629,
+    "undercount_lp": 0.054070112893642275,
+    "undercount_chao": 0.05354253493503314,
+    "lp_ci95": [
+     188.05805998125587,
+     232.80068965517242
+    ],
+    "undercount_lp_ci95": [
+     0.026727892502985306,
+     0.08857821723730809
+    ],
+    "lp_below_union": false,
+    "ch1": "radar_plus_bpla",
+    "ch2": "radarrussiia",
+    "st1": "radar_private",
+    "st2": "radar_private",
+    "window": [
+     "2026-W16",
+     "2026-W48"
+    ],
+    "units_in_window": 478
+   },
+   {
+    "n1": 145,
+    "n2": 91,
+    "m": 89,
+    "union": 147,
+    "lp": 148.25842696629215,
+    "chao": 148.24444444444444,
+    "undercount_lp": 0.008488063660477496,
+    "undercount_chao": 0.008394543546694666,
+    "lp_ci95": [
+     126.61479220779222,
+     173.65491932932616
+    ],
+    "undercount_lp_ci95": [
+     0.0,
+     0.0247509165507141
+    ],
+    "lp_below_union": false,
+    "ch1": "Yuri_Slusar",
+    "ch2": "rostovregion",
+    "st1": "official_gov",
+    "st2": "official_gov",
+    "window": [
+     "2022-W52",
+     "2026-W48"
+    ],
+    "units_in_window": 1899
+   },
+   {
+    "n1": 138,
+    "n2": 150,
+    "m": 82,
+    "union": 206,
+    "lp": 252.4390243902439,
+    "chao": 251.87951807228916,
+    "undercount_lp": 0.18396135265700486,
+    "undercount_chao": 0.1821486654548934,
+    "lp_ci95": [
+     220.07714041095892,
+     287.09725
+    ],
+    "undercount_lp_ci95": [
+     0.12824460780058172,
+     0.2478182113808283
+    ],
+    "lp_below_union": false,
+    "ch1": "radar_plus_bpla",
+    "ch2": "radarrrussi",
+    "st1": "radar_private",
+    "st2": "radar_private",
+    "window": [
+     "2026-W10",
+     "2026-W48"
+    ],
+    "units_in_window": 573
+   },
+   {
+    "n1": 262,
+    "n2": 235,
+    "m": 77,
+    "union": 420,
+    "lp": 799.6103896103896,
+    "chao": 794.7435897435897,
+    "undercount_lp": 0.4747441936007796,
+    "undercount_chao": 0.4715276657525407,
+    "lp_ci95": [
+     684.8624082405872,
+     951.4527162977868
+    ],
+    "undercount_lp_ci95": [
+     0.40535203920797347,
+     0.5527578906562475
+    ],
+    "lp_below_union": false,
+    "ch1": "astrapress",
+    "ch2": "gubernator_46",
+    "st1": "independent_media",
+    "st2": "official_gov",
+    "window": [
+     "2022-W52",
+     "2026-W48"
+    ],
+    "units_in_window": 1899
+   },
+   {
+    "n1": 266,
+    "n2": 247,
+    "m": 76,
+    "union": 437,
+    "lp": 864.5,
+    "chao": 858.9480519480519,
+    "undercount_lp": 0.4945054945054945,
+    "undercount_chao": 0.49123814995690895,
+    "lp_ci95": [
+     744.1432765151515,
+     1036.3889830508474
+    ],
+    "undercount_lp_ci95": [
+     0.4232530733017114,
+     0.5749034657938403
+    ],
+    "lp_below_union": false,
+    "ch1": "opershtab23",
+    "ch2": "radar_plus_bpla",
+    "st1": "official_gov",
+    "st2": "radar_private",
+    "window": [
+     "2024-W44",
+     "2026-W48"
+    ],
+    "units_in_window": 1467
+   },
+   {
+    "n1": 235,
+    "n2": 305,
+    "m": 69,
+    "union": 471,
+    "lp": 1038.768115942029,
+    "chao": 1030.6571428571428,
+    "undercount_lp": 0.5465783048482735,
+    "undercount_chao": 0.5430100074848224,
+    "lp_ci95": [
+     880.5911728395062,
+     1257.478448275862
+    ],
+    "undercount_lp_ci95": [
+     0.47571672673940624,
+     0.6266871119458626
+    ],
+    "lp_below_union": false,
+    "ch1": "gubernator_46",
+    "ch2": "opershtab23",
+    "st1": "official_gov",
+    "st2": "official_gov",
+    "window": [
+     "2022-W52",
+     "2026-W48"
+    ],
+    "units_in_window": 1899
+   },
+   {
+    "n1": 235,
+    "n2": 196,
+    "m": 63,
+    "union": 368,
+    "lp": 731.1111111111111,
+    "chao": 725.4375,
+    "undercount_lp": 0.4966565349544073,
+    "undercount_chao": 0.4927199103988972,
+    "lp_ci95": [
+     613.313524590164,
+     891.3530701754386
+    ],
+    "undercount_lp_ci95": [
+     0.4255017621038067,
+     0.5778167589954583
+    ],
+    "lp_below_union": false,
+    "ch1": "gubernator_46",
+    "ch2": "operativno31",
+    "st1": "official_gov",
+    "st2": "official_gov",
+    "window": [
+     "2022-W52",
+     "2026-W48"
+    ],
+    "units_in_window": 1899
+   },
+   {
+    "n1": 109,
+    "n2": 247,
+    "m": 57,
+    "union": 299,
+    "lp": 472.3333333333333,
+    "chao": 469.3448275862069,
+    "undercount_lp": 0.3669724770642202,
+    "undercount_chao": 0.3629417382999045,
+    "lp_ci95": [
+     399.1681420483788,
+     567.747
+    ],
+    "undercount_lp_ci95": [
+     0.28617479753998365,
+     0.46105100080206296
+    ],
+    "lp_below_union": false,
+    "ch1": "gusev_36",
+    "ch2": "radar_plus_bpla",
+    "st1": "official_gov",
+    "st2": "radar_private",
+    "window": [
+     "2024-W44",
+     "2026-W48"
+    ],
+    "units_in_window": 1467
+   },
+   {
+    "n1": 86,
+    "n2": 80,
+    "m": 53,
+    "union": 113,
+    "lp": 129.81132075471697,
+    "chao": 129.5,
+    "undercount_lp": 0.12950581395348837,
+    "undercount_chao": 0.12741312741312738,
+    "lp_ci95": [
+     109.8155987394958,
+     152.2543880597015
+    ],
+    "undercount_lp_ci95": [
+     0.07874145196020195,
+     0.2042452107279694
+    ],
+    "lp_below_union": false,
+    "ch1": "radar_russia_monitor",
+    "ch2": "radarrussiia",
+    "st1": "radar_private",
+    "st2": "radar_private",
+    "window": [
+     "2026-W31",
+     "2026-W48"
+    ],
+    "units_in_window": 270
+   },
+   {
+    "n1": 50,
+    "n2": 73,
+    "m": 50,
+    "union": 73,
+    "lp": 73.0,
+    "chao": 73.0,
+    "undercount_lp": 0.0,
+    "undercount_chao": 0.0,
+    "lp_ci95": [
+     57.0,
+     90.0
+    ],
+    "undercount_lp_ci95": [
+     0.0,
+     0.0
+    ],
+    "lp_below_union": false,
+    "ch1": "Radar_Moscow_99",
+    "ch2": "mos_sobyanin",
+    "st1": "radar_private",
+    "st2": "official_gov",
+    "window": [
+     "2024-W41",
+     "2026-W48"
+    ],
+    "units_in_window": 1490
+   }
+  ]
+ },
+ "caveats": [
+  "Каналы зависимы: перепечатки, общие пресс-релизы, единая повестка (особенно МЧС/губернаторы). Lincoln-Petersen при положительной зависимости недооценивает N, т.е. оценка недоучёта — нижняя граница.",
+  "Реестр каналов неслучаен: собраны официальные/радарные/СМИ каналы по доступности, не вероятностная выборка источников.",
+  "Единица — регион x неделя, не событие: один канал может закрыть неделю одним постом, другой — десятью.",
+  "Окна активности каналов различаются (рождения/заморозки 2026); LP предполагает закрытую популяцию, поэтому пары считаются только в пересечении окон.",
+  "Bootstrap по единицам игнорирует временную автокорреляцию и зависимость между единицами.",
+  "Оценка Chao устойчивее к неоднородности захвата, но также предполагает независимость источников."
+ ]
+}

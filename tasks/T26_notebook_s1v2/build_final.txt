@@ -1,0 +1,8 @@
+[IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.
+[builder] data-derived numbers ready: R5 windows 0.503/7.013/23.165, R6 chans 5, chain S1 msg 84191 / S2 ev 44830
+[1/4] build + execute (nbclient, kernel .venv, cwd notebook/S1)
+[2/4] nbformat validate: ok; cells 35 (code 10)
+[3/4] builder self-check: labels, order, substrings, no 'domon', plotly >= 5 - ok
+[4/4] written: D:\misc\bench9_zcode\projects\2026-11_ru-terrorism\notebook\S1\S1.ipynb (332826 bytes)
+      aggregates.json sha256: 2f5b119c426fe3de ... BIT-IDENTICAL ok
+      stop-conditions: pins intact, aggregates bit-identical - ok

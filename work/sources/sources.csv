@@ -1,0 +1,18 @@
+id;source;path;window;status;what
+1;telegram_55;data/tg;2023-01..2026-11;в работе;база events2 17432/36
+2;series_s1_s2;work/series2;work/index2;2023-01..2026-11;в работе;дневной/недельный/индекс 17359
+3;sync;work/sync2;2023..2026;в работе;break'и/аэропорты T32
+4;airports_favt_real;ru-airspace/survey/raw_2026-11-14;2023-12-19..2026-11-14;подключён T37;4567 эпизодов
+5;favt_history;ru-airspace/survey/raw_2026-11-14;2026-08-31..11-14;подключён T37;контроль 93.6%
+6;acled_russia;work/russia/acled_russia_weekly_2021-2026.csv;2021..2026;подключён K6;week x admin1 x type
+7;acled_xlsx;work/russia/acled_russia_xlsx_2017-2026.csv;2018..2026;подключён K6;длинная история
+8;energy_russia;work/russia/energy_russia_2022-2026.csv;2022..2026;подключён K6;даты ударов по объектам
+9;gdelt;work/russia/gdelt_russia_1989-2025.csv;1989..2025;подключён (фон);фон
+10;gtd;work/russia/gtd_russia_1970-2020.csv;1992..2020;подключён (фон);исторический фон
+11;ukr_channels_2;data/ukr/exilenova_plus;data/ukr/oko_gora;2022..2026;подключён K5 (парсер);объектный контур
+12;ukr_channels_3;data/ukr/deepstateua;data/ukr/boroshno;data/ukr/cyberboroshno;—;исключён T20;не берём
+13;market_rnpk;work/market;2023-01..2026-11;в работе T23;282 строки
+14;budget_ua;data/ua_budget;work/ua_budget;2022..2027;в работе T33/T34;105 строк
+15;budget_rf;work/budget_rf;2011..2026;пауза T11;03/04 нет
+16;synthetic_airports;ru-airspace/work/synthetic;—;исключён;тест метода
+17;caica_notam;ru-airspace/survey/raw_2026-11-14/caica_series;снимок 2026-11-14;не проверено;срез NOTAM

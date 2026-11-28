@@ -1,0 +1,6 @@
+Команда: python -I projects/2026-11_ru-terrorism/tasks/T21_merge_registry/_localcheck_test_toolspath.py
+(scratch-копия замороженной проверки; единственное отличие — tools/* резолвятся в PROJECT/tools)
+Дата прогона: 2026-11-27, финальный прогон после последней правки REPORT.md
+--- вывод ---
+ИТОГ: принято проверкой
+EXIT=0

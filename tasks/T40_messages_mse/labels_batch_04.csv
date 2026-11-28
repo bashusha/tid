@@ -1,0 +1,51 @@
+sample_id;label;spec;underlying;mixed;unsure;geo;note
+S0151;other;0;;0;0;;aid collection, administrative
+S0152;other;0;;0;0;;
+S0153;other;0;;0;0;;
+S0154;other;0;;0;0;;
+S0155;other;0;;0;0;;
+S0156;other;0;;0;0;;
+S0157;other;0;;0;0;;
+S0158;other;0;;0;0;rf;lift template; same text 30 h earlier on another day — template rule, not duplicate
+S0159;other;0;;0;0;;
+S0160;other;0;;0;0;;
+S0161;other;0;;0;0;;
+S0162;other;0;;0;0;;
+S0163;other;0;;0;0;;fire hazard
+S0164;other;0;;0;0;;
+S0165;other;0;;0;0;;
+S0166;other;0;;0;0;;
+S0167;other;0;;0;0;;
+S0168;other;0;;0;0;;
+S0169;other;0;;0;0;;
+S0170;other;0;;0;0;;
+S0171;other;0;;0;0;;
+S0172;other;0;;0;0;;
+S0173;other;0;;0;0;;
+S0174;other;0;;0;0;;ours first, copy 1.4 h later
+S0175;other;0;;0;0;;fire hazard
+S0176;fact;0;;0;0;rf;4 injured in shelling of Belgorod region
+S0177;duplicate;0;fact;0;0;rf;copy of same channel 5931 (2.5 h earlier): UAV hit apartment block
+S0178;fact;0;;0;0;rf;7 aircraft-type UAV destroyed, Neklinovsky district
+S0179;other;0;;0;0;;
+S0180;other;0;;0;0;;
+S0181;other;0;;0;0;;planned PPDO drill, all calm
+S0182;other;0;;0;0;;ours first, rostovregion copy 22 s later
+S0183;other;0;;0;0;;
+S0184;duplicate;0;other;0;0;;copy of mchs_official 24068 (2024-11-07)
+S0185;other;0;;0;0;;
+S0186;duplicate;0;other;0;0;;copy of mchs_official 24510 (02:02)
+S0187;other;0;;0;0;;sim 0.65 with previous day — template, not duplicate
+S0188;fact;0;;0;0;rf;arson of bailiffs office in Novosibirsk (поджог)
+S0189;other;0;;0;0;;
+S0190;duplicate;0;other;0;0;;copy of mchs_official 24683 (06:11)
+S0191;other;0;;0;0;;
+S0192;other;0;;0;0;;
+S0193;other;0;;0;0;;
+S0194;other;0;;0;0;;
+S0195;duplicate;0;alert;0;0;rf;copy of same channel 11116 (04:17): rocket danger
+S0196;other;0;;0;0;;
+S0197;other;0;;0;0;;
+S0198;other;0;;0;0;;
+S0199;other;0;;0;0;;
+S0200;other;0;;0;0;rf;lift without result

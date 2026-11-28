@@ -1,0 +1,147 @@
+[2026-11-28 21:41:20] === T42 run start ===
+[2026-11-28 21:41:20] stage1 inputs: read + pins + hashes
+[2026-11-28 21:41:20] pins OK: favt 4891, energy 440, ukr 5565, t37 152, base2 107b01b58ff8
+[2026-11-28 21:41:20] stage2 airports: dedup episodes (as T37), durations
+[2026-11-28 21:41:20] airports: rows=4891 starts=4567 observed=4213 censored=354 removal_only=318 dups=6 (ongoing dups=0) unmapped={('', ''): 34}
+[2026-11-28 21:41:20] stage3 energy: territory aliases, object keys
+[2026-11-28 21:41:20] energy: rows=440 mapped=426 (96.8%) undefined_strings=11
+[2026-11-28 21:41:20] stage4 exposure table + base2 join
+[2026-11-28 21:41:32] exposure: territories=65 (base2 36, with objects 27); median=207.0 min
+[2026-11-28 21:41:32] stage5 severity: summaries by year/kind
+[2026-11-28 21:41:32] severity: total n=4213 median=207.0 q90=674.8 max=2877; waves=3858
+[2026-11-28 21:41:32] stage6 tail: Hill + Clauset-style xmin scan
+[2026-11-28 21:41:33] stage7 ukr_objects: classes (mentions, not objects)
+[2026-11-28 21:41:33] ukr: rows=5565 distinct_labels=29 exploded=6395 latlon=14
+[2026-11-28 21:41:33] stage8 energy x base2: same territory/date coverage
+[2026-11-28 21:41:33] energy x base2: hit=160 miss=266 (37.6%)
+[2026-11-28 21:41:33] stage9 write artifacts
+[2026-11-28 21:41:33] stage10 report
+[2026-11-28 21:41:33] check: exposure airports=57 energy_objects=329
+[2026-11-28 21:41:33] check: energy mapped+undefined=426+14=440
+[2026-11-28 21:41:33] === T42 run done ===
+[2026-11-28 21:42:24] === T42 run start ===
+[2026-11-28 21:42:24] stage1 inputs: read + pins + hashes
+[2026-11-28 21:42:24] pins OK: favt 4891, energy 440, ukr 5565, t37 152, base2 107b01b58ff8
+[2026-11-28 21:42:24] stage2 airports: dedup episodes (as T37), durations
+[2026-11-28 21:42:24] airports: rows=4891 starts=4567 observed=4213 censored=354 removal_only=318 dups=6 (ongoing dups=0) unmapped={('', ''): 34}
+[2026-11-28 21:42:24] stage3 energy: territory aliases, object keys
+[2026-11-28 21:42:24] energy: rows=440 mapped=426 (96.8%) undefined_strings=11
+[2026-11-28 21:42:24] stage4 exposure table + base2 join
+[2026-11-28 21:42:34] exposure: territories=65 (base2 36, with objects 27); median=207.0 min
+[2026-11-28 21:42:34] stage5 severity: summaries by year/kind
+[2026-11-28 21:42:34] severity: total n=4213 median=207.0 q90=674.8 max=2877; waves=3858
+[2026-11-28 21:42:34] stage6 tail: Hill + Clauset-style xmin scan
+[2026-11-28 21:42:35] stage7 ukr_objects: classes (mentions, not objects)
+[2026-11-28 21:42:35] ukr: rows=5565 distinct_labels=29 exploded=6395 latlon=14
+[2026-11-28 21:42:35] stage8 energy x base2: same territory/date coverage
+[2026-11-28 21:42:35] energy x base2: hit=160 miss=266 (37.6%)
+[2026-11-28 21:42:35] stage9 write artifacts
+[2026-11-28 21:42:35] stage10 report
+[2026-11-28 21:42:35] check: exposure airports=57 energy_objects=329
+[2026-11-28 21:42:35] check: energy mapped+undefined=426+14=440
+[2026-11-28 21:42:35] === T42 run done ===
+[2026-11-28 21:42:59] === T42 run start ===
+[2026-11-28 21:42:59] stage1 inputs: read + pins + hashes
+[2026-11-28 21:42:59] pins OK: favt 4891, energy 440, ukr 5565, t37 152, base2 107b01b58ff8
+[2026-11-28 21:42:59] stage2 airports: dedup episodes (as T37), durations
+[2026-11-28 21:42:59] airports: rows=4891 starts=4567 observed=4213 censored=354 removal_only=318 dups=6 (ongoing dups=0) unmapped={('', ''): 34}
+[2026-11-28 21:42:59] stage3 energy: territory aliases, object keys
+[2026-11-28 21:43:00] energy: rows=440 mapped=426 (96.8%) undefined_strings=11
+[2026-11-28 21:43:00] stage4 exposure table + base2 join
+[2026-11-28 21:43:10] exposure: territories=65 (base2 36, with objects 27); median=207.0 min
+[2026-11-28 21:43:10] stage5 severity: summaries by year/kind
+[2026-11-28 21:43:10] severity: total n=4213 median=207.0 q90=674.8 max=2877; waves=3858
+[2026-11-28 21:43:10] stage6 tail: Hill + Clauset-style xmin scan
+[2026-11-28 21:43:11] stage7 ukr_objects: classes (mentions, not objects)
+[2026-11-28 21:43:11] ukr: rows=5565 distinct_labels=29 exploded=6395 latlon=14
+[2026-11-28 21:43:11] stage8 energy x base2: same territory/date coverage
+[2026-11-28 21:43:11] energy x base2: hit=160 miss=266 (37.6%)
+[2026-11-28 21:43:11] stage9 write artifacts
+[2026-11-28 21:43:11] stage10 report
+[2026-11-28 21:43:11] check: exposure airports=57 energy_objects=329
+[2026-11-28 21:43:11] check: energy mapped+undefined=426+14=440
+[2026-11-28 21:43:11] === T42 run done ===
+[2026-11-28 21:43:35] === T42 run start ===
+[2026-11-28 21:43:35] stage1 inputs: read + pins + hashes
+[2026-11-28 21:43:35] pins OK: favt 4891, energy 440, ukr 5565, t37 152, base2 107b01b58ff8
+[2026-11-28 21:43:35] stage2 airports: dedup episodes (as T37), durations
+[2026-11-28 21:43:35] airports: rows=4891 starts=4567 observed=4213 censored=354 removal_only=318 dups=6 (ongoing dups=0) unmapped={('', ''): 34}
+[2026-11-28 21:43:35] stage3 energy: territory aliases, object keys
+[2026-11-28 21:43:36] energy: rows=440 mapped=428 (97.3%) undefined_strings=9
+[2026-11-28 21:43:36] stage4 exposure table + base2 join
+[2026-11-28 21:43:45] exposure: territories=65 (base2 36, with objects 27); median=207.0 min
+[2026-11-28 21:43:45] stage5 severity: summaries by year/kind
+[2026-11-28 21:43:46] severity: total n=4213 median=207.0 q90=674.8 max=2877; waves=3858
+[2026-11-28 21:43:46] stage6 tail: Hill + Clauset-style xmin scan
+[2026-11-28 21:43:46] stage7 ukr_objects: classes (mentions, not objects)
+[2026-11-28 21:43:46] ukr: rows=5565 distinct_labels=29 exploded=6395 latlon=14
+[2026-11-28 21:43:46] stage8 energy x base2: same territory/date coverage
+[2026-11-28 21:43:46] energy x base2: hit=161 miss=267 (37.6%)
+[2026-11-28 21:43:46] stage9 write artifacts
+[2026-11-28 21:43:46] stage10 report
+[2026-11-28 21:43:46] check: exposure airports=57 energy_objects=329
+[2026-11-28 21:43:46] check: energy mapped+undefined=428+12=440
+[2026-11-28 21:43:46] === T42 run done ===
+[2026-11-28 21:43:59] === T42 run start ===
+[2026-11-28 21:43:59] stage1 inputs: read + pins + hashes
+[2026-11-28 21:43:59] pins OK: favt 4891, energy 440, ukr 5565, t37 152, base2 107b01b58ff8
+[2026-11-28 21:43:59] stage2 airports: dedup episodes (as T37), durations
+[2026-11-28 21:43:59] airports: rows=4891 starts=4567 observed=4213 censored=354 removal_only=318 dups=6 (ongoing dups=0) unmapped={('', ''): 34}
+[2026-11-28 21:43:59] stage3 energy: territory aliases, object keys
+[2026-11-28 21:43:59] energy: rows=440 mapped=428 (97.3%) undefined_strings=9
+[2026-11-28 21:43:59] stage4 exposure table + base2 join
+[2026-11-28 21:44:12] exposure: territories=65 (base2 36, with objects 27); median=207.0 min
+[2026-11-28 21:44:12] stage5 severity: summaries by year/kind
+[2026-11-28 21:44:12] severity: total n=4213 median=207.0 q90=674.8 max=2877; waves=3858
+[2026-11-28 21:44:12] stage6 tail: Hill + Clauset-style xmin scan
+[2026-11-28 21:44:13] stage7 ukr_objects: classes (mentions, not objects)
+[2026-11-28 21:44:13] ukr: rows=5565 distinct_labels=29 exploded=6395 latlon=14
+[2026-11-28 21:44:13] stage8 energy x base2: same territory/date coverage
+[2026-11-28 21:44:13] energy x base2: hit=161 miss=267 (37.6%)
+[2026-11-28 21:44:13] stage9 write artifacts
+[2026-11-28 21:44:13] stage10 report
+[2026-11-28 21:44:13] check: exposure airports=57 energy_objects=329
+[2026-11-28 21:44:13] check: energy mapped+undefined=428+12=440
+[2026-11-28 21:44:13] === T42 run done ===
+[2026-11-28 21:44:13] === T42 run start ===
+[2026-11-28 21:44:13] stage1 inputs: read + pins + hashes
+[2026-11-28 21:44:13] pins OK: favt 4891, energy 440, ukr 5565, t37 152, base2 107b01b58ff8
+[2026-11-28 21:44:13] stage2 airports: dedup episodes (as T37), durations
+[2026-11-28 21:44:13] airports: rows=4891 starts=4567 observed=4213 censored=354 removal_only=318 dups=6 (ongoing dups=0) unmapped={('', ''): 34}
+[2026-11-28 21:44:13] stage3 energy: territory aliases, object keys
+[2026-11-28 21:44:14] energy: rows=440 mapped=428 (97.3%) undefined_strings=9
+[2026-11-28 21:44:14] stage4 exposure table + base2 join
+[2026-11-28 21:44:28] exposure: territories=65 (base2 36, with objects 27); median=207.0 min
+[2026-11-28 21:44:28] stage5 severity: summaries by year/kind
+[2026-11-28 21:44:28] severity: total n=4213 median=207.0 q90=674.8 max=2877; waves=3858
+[2026-11-28 21:44:28] stage6 tail: Hill + Clauset-style xmin scan
+[2026-11-28 21:44:29] stage7 ukr_objects: classes (mentions, not objects)
+[2026-11-28 21:44:29] ukr: rows=5565 distinct_labels=29 exploded=6395 latlon=14
+[2026-11-28 21:44:29] stage8 energy x base2: same territory/date coverage
+[2026-11-28 21:44:29] energy x base2: hit=161 miss=267 (37.6%)
+[2026-11-28 21:44:29] stage9 write artifacts
+[2026-11-28 21:44:30] stage10 report
+[2026-11-28 21:44:30] check: exposure airports=57 energy_objects=329
+[2026-11-28 21:44:30] check: energy mapped+undefined=428+12=440
+[2026-11-28 21:44:30] === T42 run done ===
+[2026-11-28 21:44:55] === T42 run start ===
+[2026-11-28 21:44:55] stage1 inputs: read + pins + hashes
+[2026-11-28 21:44:55] pins OK: favt 4891, energy 440, ukr 5565, t37 152, base2 107b01b58ff8
+[2026-11-28 21:44:55] stage2 airports: dedup episodes (as T37), durations
+[2026-11-28 21:44:56] airports: rows=4891 starts=4567 observed=4213 censored=354 removal_only=318 dups=6 (ongoing dups=0) unmapped={('', ''): 34}
+[2026-11-28 21:44:56] stage3 energy: territory aliases, object keys
+[2026-11-28 21:44:56] energy: rows=440 mapped=428 (97.3%) undefined_strings=9
+[2026-11-28 21:44:56] stage4 exposure table + base2 join
+[2026-11-28 21:45:06] exposure: territories=65 (base2 36, with objects 27); median=207.0 min
+[2026-11-28 21:45:06] stage5 severity: summaries by year/kind
+[2026-11-28 21:45:06] severity: total n=4213 median=207.0 q90=674.8 max=2877; waves=3858
+[2026-11-28 21:45:06] stage6 tail: Hill + Clauset-style xmin scan
+[2026-11-28 21:45:07] stage7 ukr_objects: classes (mentions, not objects)
+[2026-11-28 21:45:07] ukr: rows=5565 distinct_labels=29 exploded=6395 latlon=14
+[2026-11-28 21:45:07] stage8 energy x base2: same territory/date coverage
+[2026-11-28 21:45:07] energy x base2: hit=161 miss=267 (37.6%)
+[2026-11-28 21:45:07] stage9 write artifacts
+[2026-11-28 21:45:07] stage10 report
+[2026-11-28 21:45:07] check: exposure airports=57 energy_objects=329
+[2026-11-28 21:45:07] check: energy mapped+undefined=428+12=440
+[2026-11-28 21:45:07] === T42 run done ===
