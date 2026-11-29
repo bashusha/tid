@@ -13,22 +13,22 @@ OUT = HERE / "DEMO.ipynb"
 PLAN = [
     ("md", "dmo_md_intro.md"), ("md", "dmo_md_glossary.md"),
     # подготовка: импорты и пути
-    ("md", "dmo_md_import1_pre.md"), ("code", "dmo_import1.py"), ("md", "dmo_md_import1_post.md"), ("code", "dmo_lib.py"),
+    ("md", "dmo_md_import1_pre.md"), ("code", "dmo_import1.py"), ("code", "dmo_lib.py"),
     # 1. Источники
     ("md", "dmo_md_sources.md"), ("code", "dmo_load12.py"), ("code", "dmo_plot16.py"),
     # 2. Данные
     ("md", "dmo_md_sec1.md"),
-    ("md", "dmo_md_load1_pre.md"), ("code", "dmo_load1.py"), ("md", "dmo_md_load1_post.md"),
+    ("md", "dmo_md_load1_pre.md"), ("code", "dmo_load1.py"),
     ("md", "dmo_md_prep1_pre.md"), ("code", "dmo_prep1.py"), ("md", "dmo_md_prep1_post.md"),
     ("md", "dmo_md_moscow.md"),
     ("md", "dmo_md_plot1_pre.md"), ("code", "dmo_plot1.py"), ("md", "dmo_md_plot1_post.md"),
     ("md", "dmo_md_plot2_pre.md"), ("code", "dmo_plot2.py"), ("md", "dmo_md_plot2_post.md"),
     # 3. Частота
     ("md", "dmo_md_sec2.md"),
-    ("md", "dmo_md_load2_pre.md"), ("code", "dmo_load2.py"), ("md", "dmo_md_load2_post.md"),
+    ("md", "dmo_md_load2_pre.md"), ("code", "dmo_load2.py"),
     ("md", "dmo_md_plot3_pre.md"), ("code", "dmo_plot3.py"), ("md", "dmo_md_plot3_post.md"),
     ("code", "dmo_plot19.py"),
-    ("md", "dmo_md_load5_pre.md"), ("code", "dmo_load5.py"), ("md", "dmo_md_load5_post.md"),
+    ("md", "dmo_md_load5_pre.md"), ("code", "dmo_load5.py"),
     ("md", "dmo_md_plot7_pre.md"), ("code", "dmo_plot7.py"), ("md", "dmo_md_plot7_post.md"),
     # 4. Модели
     ("md", "dmo_md_sec3.md"), ("md", "dmo_md_metrics.md"), ("md", "dmo_md_scale.md"),
@@ -39,7 +39,7 @@ PLAN = [
     ("md", "dmo_md_lab3_pre.md"), ("code", "dmo_lab3.py"),
     ("md", "dmo_md_plot21_pre.md"), ("code", "dmo_plot21.py"),
     ("code", "dmo_plot22.py"),
-    ("md", "dmo_md_sec10.md"), ("code", "dmo_load10.py"), ("code", "dmo_plot13.py"),
+    ("md", "dmo_md_hawkes.md"), ("code", "dmo_load10.py"), ("code", "dmo_plot13.py"),
     ("md", "dmo_md_sec4.md"), ("code", "dmo_plot8.py"),
     # 5. Точки изменения
     ("md", "dmo_md_sec8.md"), ("md", "dmo_md_sec5.md"),
@@ -59,6 +59,8 @@ PLAN = [
     ("md", "dmo_md_sec7.md"), ("code", "dmo_load7.py"), ("code", "dmo_plot10.py"),
     ("md", "dmo_md_sec7b.md"), ("code", "dmo_load15.py"), ("code", "dmo_plot20.py"),
     # 10. Ограничения
+    ("md", "dmo_md_sec10b.md"), ("code", "dmo_loadmsg.py"),
+    ("code", "dmo_plotmsg.py"),
     ("md", "dmo_md_end.md"),
 ]
 
