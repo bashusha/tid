@@ -39,7 +39,7 @@ PLAN = [
     ("md", "dmo_md_lab3_pre.md"), ("code", "dmo_lab3.py"),
     ("md", "dmo_md_plot21_pre.md"), ("code", "dmo_plot21.py"),
     ("code", "dmo_plot22.py"),
-    ("md", "dmo_md_hawkes.md"), ("code", "dmo_hawkes.py"),
+    ("md", "dmo_md_hawkes.md"), ("code", "dmo_hawkes.py"), ("code", "dmo_hawkes_pred.py"),
     ("code", "dmo_load10.py"), ("code", "dmo_plot13.py"),
     ("md", "dmo_md_sec4.md"), ("code", "dmo_plot8.py"),
     # 5. Точки изменения
