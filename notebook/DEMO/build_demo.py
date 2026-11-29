@@ -38,18 +38,20 @@ PLAN = [
     ("md", "dmo_md_lab2_pre.md"), ("code", "dmo_lab2.py"),
     ("md", "dmo_md_lab3_pre.md"), ("code", "dmo_lab3.py"),
     ("md", "dmo_md_plot21_pre.md"), ("code", "dmo_plot21.py"),
+    ("code", "dmo_plot22.py"),
     ("md", "dmo_md_sec10.md"), ("code", "dmo_load10.py"), ("code", "dmo_plot13.py"),
     ("md", "dmo_md_sec4.md"), ("code", "dmo_plot8.py"),
     # 5. Точки изменения
     ("md", "dmo_md_sec8.md"), ("md", "dmo_md_sec5.md"),
     ("code", "dmo_load6.py"), ("code", "dmo_plot9.py"),
     ("md", "dmo_md_external.md"), ("code", "dmo_load8.py"), ("code", "dmo_plot11.py"),
-    ("code", "dmo_plot18.py"),
+    ("md", "dmo_md_sec5b.md"),
     # 6. Отраслевой слой
     ("md", "dmo_md_sec9.md"), ("code", "dmo_load9.py"),
     ("code", "dmo_plot12.py"), ("code", "dmo_plot15.py"),
     # 7. Области
     ("md", "dmo_md_regions.md"), ("code", "dmo_load13.py"), ("code", "dmo_plot17.py"),
+    ("code", "dmo_plot23.py"),
     # 8. Индустрия
     ("md", "dmo_md_industry.md"),
     # 9. Сценарии + бюджет
