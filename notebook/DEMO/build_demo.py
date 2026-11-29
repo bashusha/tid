@@ -13,7 +13,7 @@ OUT = HERE / "DEMO.ipynb"
 PLAN = [
     ("md", "dmo_md_intro.md"), ("md", "dmo_md_glossary.md"),
     # подготовка: импорты и пути
-    ("md", "dmo_md_import1_pre.md"), ("code", "dmo_import1.py"), ("md", "dmo_md_import1_post.md"),
+    ("md", "dmo_md_import1_pre.md"), ("code", "dmo_import1.py"), ("md", "dmo_md_import1_post.md"), ("code", "dmo_lib.py"),
     # 1. Источники
     ("md", "dmo_md_sources.md"), ("code", "dmo_load12.py"), ("code", "dmo_plot16.py"),
     # 2. Данные

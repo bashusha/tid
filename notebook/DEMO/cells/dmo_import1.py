@@ -1,23 +1,13 @@
-# dmo.import1 v1
-# Общая ячейка импортов сборки DEMO (T36): merge s1.import1 v1 + s2.import1 v1
-# + s3.import1 v1. Не вошли (и почему): write_csv и save-ячейки S1/S2 (DEMO
-# read-only, ничего не пишет), rebuild events2 из data/tg (s2.load1/prep1 —
-# заменён чтением принятых CSV work/index2, пины сверяются в dmo.load2),
-# map_terr/CRIMEA_PARTS/FRAG_GAP_DAYS/all_weeks (агрегация Крыма уже в CSV).
 import csv
 import io
 import math
 from collections import Counter
 from datetime import date, datetime
 from pathlib import Path
-
 import pandas as pd
 import plotly.graph_objects as go
 from plotly.subplots import make_subplots
-
-
 def find_project():
-    # в ноутбуке __file__ недоступен; старт — от cwd ядра (каталог ноутбука)
     starts = [Path.cwd().resolve()]
     try:  # при запуске ячейки как скрипта
         starts.append(Path(__file__).resolve())
@@ -28,8 +18,6 @@ def find_project():
             if p.name == "2026-11_ru-terrorism":
                 return p
     raise SystemExit("каталог проекта не найден")
-
-
 PROJECT = find_project()
 STEND = PROJECT.parents[1]
 SERIES2 = PROJECT / "work" / "series2"        # ряды T01 (read-only)
@@ -38,16 +26,12 @@ IDX = PROJECT / "work" / "index2"             # артефакты T30 (read-onl
 CMP = PROJECT / "work" / "compare"            # бэктесты S3 (read-only)
 MODELS = PROJECT / "work" / "models"          # банк моделей T31a-f (read-only)
 AIRFIELD = STEND / "projects" / "2026-11_ru-airspace" / "work" / "synthetic"
-
-# --- S1 (T01/T24/T26): ряды и пины -------------------------------------------
 REGIME_DAY = date(2026, 5, 30)
 LAYERS = ("official_base", "radar", "independent")
 PIN = {"base_day_events": 9159, "base_day_rows": 3262, "base_day_terr": 28,
        "iso_weeks": 157, "layer_day_rows": 11914, "layer_day_events": 34955,
        "radar_events": 25593, "independent_events": 203,
        "official_events": 9159, "federal_events": 6}
-
-# --- S2 (T29/T30): контур events2, индекс, пины ------------------------------
 INDEX_TYPES = ("бпла", "ракетная")
 CRIMEA_AGG = "Крым и Севастополь"
 EYE_PRIOR = (date(2024, 8, 1), date(2026, 5, 30))   # «глаз» заказчика
@@ -60,8 +44,6 @@ PIN2 = {"base2_events": 17432, "base2_terr": 36, "moscow": 1215, "mo": 6,
         "months_2026": {"2026-08": 1307, "2026-07": 1290, "2026-10": 1139,
                         "2026-06": 1129, "2026-09": 977, "2026-05": 788,
                         "2026-11": 767, "2026-03": 640}}
-
-# --- S3: банк моделей (решение 87) — порядок и подписи ------------------------
 ORDER = ["poisson", "nb", "markov", "hawkes", "hier", "trends"]
 LABEL = {
     "poisson": "Пуассон + режимные",
@@ -71,22 +53,14 @@ LABEL = {
     "hier": "Иерархия Gamma-Poisson",
     "trends": "Тренд (линейный)",
 }
-
-
 def read_csv(path, delim=";"):
     with io.open(path, encoding="utf-8-sig") as f:
         return list(csv.DictReader(f, delimiter=delim))
-
-
 def iso_week(d):
     y, w, _ = d.isocalendar()
     return "%04dW%03d" % (y, w)
-
-
 def week_of(dt):
     return iso_week(dt.date() if isinstance(dt, datetime) else dt)
-
-
 print("проект:", PROJECT)
 print("стенд:", STEND)
 print("ряды T01 (read-only):", SERIES2)

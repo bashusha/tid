@@ -1,22 +1,11 @@
-# dmo.load2 v1
-# Адаптация s2.load1/s2.prep1/s2.check1 (T30) под правила DEMO: вместо
-# пересборки контура events2 из выгрузок data/tg (s2.load1 v1) — чтение
-# ПРИНЯТЫХ артефактов work/index2 (read-only). Радар- и аэропортный недельные
-# ряды считаются из CSV тем же кодом, что в s2.prep1 v1. Пины T29/T30
-# сверяются здесь же (22 проверки); при нарушении — RuntimeError.
 base2_day = pd.read_csv(IDX / "base2_day.csv", sep=";", encoding="utf-8-sig")
 base2_week = pd.read_csv(IDX / "base2_week.csv", sep=";", encoding="utf-8-sig")
 sync_weekly = pd.read_csv(IDX / "sync_weekly.csv", sep=";", encoding="utf-8-sig")
 index_types = pd.read_csv(IDX / "index_types.csv", sep=";", encoding="utf-8-sig")
 fragments = pd.read_csv(IDX / "fragments.csv", sep=";", encoding="utf-8-sig")
-
-# radar-слой -> недельный ряд (как s2.prep1 v1, но из layer_day.csv)
 radar_day = layer_day.loc[layer_day["layer"] == "radar"].copy()
 radar_day["week"] = [week_of(date.fromisoformat(d)) for d in radar_day["date"]]
 radar_weekly = sorted(radar_day.groupby("week")["events"].sum().items())
-
-# аэропорты -> эпизоды по неделям (как s2.prep1 v1; дубликаты и пустые
-# даты не считаем; привязка ICAO->регион — entities.csv)
 entities = {r["airport_icao"]: r["region_id"]
             for r in read_csv(AIRFIELD / "entities.csv", delim=",")}
 air_map = Counter()
@@ -28,18 +17,8 @@ for r in read_csv(AIRFIELD / "airport_closures.csv", delim=","):
     dt = datetime.strptime(r["restriction_start"][:19], "%Y-%m-%d %H:%M:%S")
     air_map[week_of(dt)] += 1
 airports_weekly = sorted(air_map.items())
-
-# --- пины T29/T30 (сверка входов DEMO) --------------------------------------
 problems = []
 n_checks = [0]
-
-
-def check(cond, msg):
-    n_checks[0] += 1
-    if not cond:
-        problems.append(msg)
-
-
 check(int(base2_day["events"].sum()) == PIN2["base2_events"],
       "base2_day сумма != 17 432")
 check(base2_day["territory"].nunique() == PIN2["base2_terr"],
@@ -70,7 +49,6 @@ months = (base2_day.assign(month=base2_day["date"].str[:7])
           .groupby("month")["events"].sum())
 for m, want in PIN2["months_2026"].items():
     check(int(months.get(m, 0)) == want, "месяц %s != %d" % (m, want))
-
 if problems:
     print("проверки dmo.load2 НЕ ПРОЙДЕНЫ:")
     for m in problems:

@@ -1,4 +1,3 @@
-# dmo.prep1 v1 (источник: s1.prep1 v1, verbatim)
 daily = (base_day.groupby("date", as_index=False)["events"].sum()
          .sort_values("date").reset_index(drop=True))
 monthly = (base_day.assign(month=base_day["date"].str[:7])
@@ -11,7 +10,6 @@ type_total = (base_week.groupby("type", as_index=False)["events"].sum()
 month_layer = (layer_day.assign(month=layer_day["date"].str[:7])
                .groupby(["month", "layer"], as_index=False)["events"].sum()
                .sort_values(["month", "layer"]).reset_index(drop=True))
-
 d0 = date.fromisoformat(daily["date"].min())
 d1 = date.fromisoformat(daily["date"].max())
 before = int(daily.loc[daily["date"] < REGIME_DAY.isoformat(), "events"].sum())
@@ -31,7 +29,6 @@ before12 = int(daily.loc[(daily["date"] >= m12.isoformat())
                          & (daily["date"] < REGIME_DAY.isoformat()),
                          "events"].sum())
 days_before12 = (REGIME_DAY - m12).days
-
 print("месяцев в ряду:", len(monthly), "домен (период наблюдений):",
       monthly["month"].min(), "...", monthly["month"].max())
 print("[весь период] до режима:", before, "событий /", days_before,
@@ -56,8 +53,6 @@ for m in sorted(month_layer["month"].unique())[-6:]:
     row = month_layer[month_layer["month"] == m]
     print("  месяц", m, {L: int(row.loc[row["layer"] == L, "events"].sum())
                          for L in LAYERS})
-
-# --- R5: три окна по daily (средние события/день, календарные дни) ----------
 w1 = int(daily.loc[daily["date"] < "2024-08-01", "events"].sum())
 w2 = int(daily.loc[(daily["date"] >= "2024-08-01")
                    & (daily["date"] < "2026-05-30"), "events"].sum())
