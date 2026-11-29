@@ -1,0 +1,51 @@
+{
+ "pool_ital": 19530,
+ "class_totals": {
+  "перехват": 5185,
+  "поражение": 6881,
+  "смешано": 6960,
+  "неясно": 435,
+  "опровержение": 69,
+  "дубль": 0
+ },
+ "later_confirm_total": 3129,
+ "base2_total_matched": 16000.0,
+ "ratio_damage_over_attacks": 0.4301,
+ "by_year": {
+  "2022": {
+   "attacks_n": 11,
+   "damage_n": 6,
+   "share": 0.5455,
+   "intercept_share": 0.0,
+   "mixed_share": 0.4545
+  },
+  "2023": {
+   "attacks_n": 1650,
+   "damage_n": 884,
+   "share": 0.5358,
+   "intercept_share": 0.1061,
+   "mixed_share": 0.3097
+  },
+  "2024": {
+   "attacks_n": 3091,
+   "damage_n": 1330,
+   "share": 0.4303,
+   "intercept_share": 0.1394,
+   "mixed_share": 0.397
+  },
+  "2025": {
+   "attacks_n": 5877,
+   "damage_n": 1906,
+   "share": 0.3243,
+   "intercept_share": 0.286,
+   "mixed_share": 0.3578
+  },
+  "2026": {
+   "attacks_n": 8901,
+   "damage_n": 2755,
+   "share": 0.3095,
+   "intercept_share": 0.3256,
+   "mixed_share": 0.3498
+  }
+ }
+}

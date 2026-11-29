@@ -1,0 +1,77 @@
+metric;key;value
+total_all_classes;;77858
+total_ital;;19530
+ital_by_year;2022;3
+ital_by_year;2023;1658
+ital_by_year;2024;3108
+ital_by_year;2025;5916
+ital_by_year;2026;8845
+ital_by_territory;Белгородская область;5715
+ital_by_territory;РФ (федеральный);3208
+ital_by_territory;Москва;2473
+ital_by_territory;Курская область;1474
+ital_by_territory;Ростовская область;889
+ital_by_territory;Воронежская область;773
+ital_by_territory;Краснодарский край;763
+ital_by_territory;Брянская область;673
+ital_by_territory;Калужская область;660
+ital_by_territory;Республика Крым;553
+ital_by_territory;Севастополь;407
+ital_by_territory;Московская область;341
+ital_by_territory;Тульская область;268
+ital_by_territory;Орловская область;191
+ital_by_territory;Республика Коми;117
+ital_by_territory;Рязанская область;108
+ital_by_territory;Нижегородская область;84
+ital_by_territory;Самарская область;70
+ital_by_territory;Волгоградская область;68
+ital_by_territory;Ленинградская область;67
+ital_by_territory;Санкт-Петербург;64
+ital_by_territory;Саратовская область;56
+ital_by_territory;Республика Татарстан;45
+ital_by_territory;Мурманская область;44
+ital_by_territory;Ставропольский край;44
+ital_by_territory;РФ (страховой контур);39
+ital_by_territory;Республика Дагестан;37
+ital_by_territory;Тамбовская область;29
+ital_by_territory;Тверская область;25
+ital_by_territory;Чеченская Республика;24
+ital_by_territory;Липецкая область;21
+ital_by_territory;Республика Башкортостан;16
+ital_by_territory;Оренбургская область;15
+ital_by_territory;Смоленская область;14
+ital_by_territory;Республика Саха (Якутия);13
+ital_by_territory;Пермский край;13
+ital_by_territory;Астраханская область;11
+ital_by_territory;Пензенская область;9
+ital_by_territory;Калининградская область;8
+ital_by_territory;Новгородская область;8
+ital_by_territory;Владимирская область;8
+ital_by_territory;Ярославская область;8
+ital_by_territory;Ульяновская область;8
+ital_by_territory;Челябинская область;7
+ital_by_territory;Омская область;6
+ital_by_territory;Томская область;6
+ital_by_territory;Свердловская область;5
+ital_by_territory;Ивановская область;4
+ital_by_territory;Иркутская область;4
+ital_by_territory;Республика Калмыкия;3
+ital_by_territory;Красноярский край;3
+ital_by_territory;Кабардино-Балкарская Республика;3
+ital_by_territory;Республика Адыгея;3
+ital_by_territory;Республика Северная Осетия;3
+ital_by_territory;Новосибирская область;3
+ital_by_territory;ЯНАО;3
+ital_by_territory;Псковская область;2
+ital_by_territory;Алтайский край;2
+ital_by_territory;Амурская область;2
+ital_by_territory;Хабаровский край;2
+ital_by_territory;Тюменская область;2
+ital_by_territory;Костромская область;2
+ital_by_territory;Приморье;1
+ital_by_territory;Архангельская область;1
+ital_by_territory;Курганская область;1
+ital_by_territory;Северный Кавказ (несколько субъектов);1
+ital_by_class;official;10657
+ital_by_class;other;5591
+ital_by_class;radar;3282
