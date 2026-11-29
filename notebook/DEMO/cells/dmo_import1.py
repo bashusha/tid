@@ -99,4 +99,4 @@ print("пины S1: base_day %d/%d/%d, layer_day %d/%d, ISO-недель %d"
 print("пины S2: base2 %d/%d, индекс %d, sync %d нед, фрагменты %d"
       % (PIN2["base2_events"], PIN2["base2_terr"], PIN2["index_events"],
          PIN2["sync_weeks"], PIN2["fragments"]))
-print("глаз-приор:", [d.isoformat() for d in EYE_PRIOR])
+print("дата-ориентир:", [d.isoformat() for d in EYE_PRIOR])

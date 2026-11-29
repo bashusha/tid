@@ -32,11 +32,12 @@ PLAN = [
     ("md", "dmo_md_plot7_pre.md"), ("code", "dmo_plot7.py"), ("md", "dmo_md_plot7_post.md"),
     # 4. Модели
     ("md", "dmo_md_sec3.md"), ("md", "dmo_md_metrics.md"), ("md", "dmo_md_scale.md"),
-    ("md", "dmo_md_load3_pre.md"), ("code", "dmo_load3.py"), ("md", "dmo_md_load3_post.md"),
-    ("md", "dmo_md_plot4_pre.md"), ("code", "dmo_plot4.py"), ("md", "dmo_md_plot4_post.md"),
-    ("md", "dmo_md_plot5_pre.md"), ("code", "dmo_plot5.py"), ("md", "dmo_md_plot5_post.md"),
-    ("md", "dmo_md_load4_pre.md"), ("code", "dmo_load4.py"), ("md", "dmo_md_load4_post.md"),
-    ("md", "dmo_md_plot6_pre.md"), ("code", "dmo_plot6.py"), ("md", "dmo_md_plot6_post.md"),
+    ("md", "dmo_md_lab_pre.md"),
+    ("code", "dmo_lab0.py"),
+    ("md", "dmo_md_lab1_pre.md"), ("code", "dmo_lab1.py"),
+    ("md", "dmo_md_lab2_pre.md"), ("code", "dmo_lab2.py"),
+    ("md", "dmo_md_lab3_pre.md"), ("code", "dmo_lab3.py"),
+    ("md", "dmo_md_plot21_pre.md"), ("code", "dmo_plot21.py"),
     ("md", "dmo_md_sec10.md"), ("code", "dmo_load10.py"), ("code", "dmo_plot13.py"),
     ("md", "dmo_md_sec4.md"), ("code", "dmo_plot8.py"),
     # 5. Точки изменения
